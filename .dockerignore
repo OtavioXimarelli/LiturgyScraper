@@ -1,0 +1,11 @@
+.git
+.idea
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+tests
+deploy
+docker-compose.yml
+*.md

@@ -1,0 +1,7 @@
+services:
+  scraper:
+    build: .
+    image: liturgy-scraper
+    env_file:
+      - .env
+    restart: "no"
