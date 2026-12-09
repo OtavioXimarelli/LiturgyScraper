@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "scraperVersion": "0.1.0",
+  "scrapedAt": "2026-09-02T00:51:42.794808Z",
+  "period": {
+    "from": "2026-08-25",
+    "to": "2026-08-25"
+  },
+  "days": [
+    {
+      "date": "2026-08-25",
+      "celebration": {
+        "name": "21ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 21
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "2Ts 2,1-3a.14-17",
+            "title": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+            "text": "1 No que se refere à vinda de nosso Senhor Jesus Cristo e à nossa união com ele, nós vos pedimos, irmãos: 2 não deixeis tão facilmente transtornar a vossa cabeça, nem vos alarmeis por causa de alguma revelação, ou carta atribuída a nós, afirmando que o Dia do Senhor está próximo. 3a Que ninguém vos engane de modo algum. 14 Deus vos chamou para que, por meio do nosso evangelho, alcanceis a glória de nosso senhor Jesus Cristo. 15 Assim, portanto, irmãos, ficai firmes e conservai firmemente as tradições que vos ensinamos, de viva voz ou por carta. 16 Nosso Senhor Jesus Cristo e Deus nosso Pai, que nos amou em sua graça e nos proporcionou uma consolação eterna e feliz esperança, 17 animem os vossos corações e vos confirmem em toda a boa ação e palavra. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 95(96),10.11-12a.12b-13 (R. 13b)",
+            "title": "Salmo responsorial",
+            "response": "O Senhor vem julgar nossa terra.",
+            "text": "R. O Senhor vem julgar nossa terra. 10 Publicai entre as nações: \"Reina o Senhor!\" † Ele firmou o universo inabalável, * e os povos ele julga com justiça. R. 11 O céu se rejubile e exulte a terra, † aplauda o mar com o que vive em suas águas; * 12a os campos com seus frutos rejubilem R. b E exultem as florestas e as matas † 13 na presença do Senhor, pois ele vem, * porque vem para julgar a terra inteira. Governará o mundo todo com justiça, * e os povos julgará com lealdade. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 23,23-26",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus: 23 \"Ai de vós, mestres da Lei e fariseus hipócritas! Vós pagais o dízimo da hortelã, da erva-doce e do cominho, e deixais de lado os ensinamentos mais importantes da Lei, como a justiça, a misericórdia e a fidelidade. Vós deveríeis praticar isto, sem contudo deixar aquilo. 24 Guias cegos! Vós filtrais o mosquito, mas engolis o camelo. 25 Aí de vós, mestres da Lei e fariseus hipócritas! Vós limpais o copo e o prato por fora, mas, por dentro, estais cheios de roubo e cobiça. 26 Fariseu cego! Limpa primeiro o copo por dentro, para que também por fora fique limpo\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-08-25",
+          "collectedAt": "2026-09-02T00:51:42.794311Z",
+          "sourceHash": "sha256:8317e899ee6a3d2656ca96d5bee79df9853480dadf529e513a48f9112afd7810",
+          "contentHash": "sha256:131899c520aa06a19374d88eb9551e7aa1851a1a86f0b09909285654ecea890a"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/08/25.html",
+          "collectedAt": "2026-09-02T00:51:42.794459Z",
+          "sourceHash": "sha256:3391a7adaaac8d210b702a0c282286871162e5bbbf3308a8f536685d038d0ccb",
+          "contentHash": "sha256:e5cd5deb582006fd399abbb4b9ba53b0dfd27243058cf4881163addd568a22e6"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    }
+  ]
+}

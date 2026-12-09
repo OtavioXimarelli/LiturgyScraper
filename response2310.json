@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "1.0",
+  "scraperVersion": "0.1.0",
+  "scrapedAt": "2026-10-24T02:23:51.936332Z",
+  "period": {
+    "from": "2026-10-23",
+    "to": "2026-10-29"
+  },
+  "days": [
+    {
+      "date": "2026-10-23",
+      "celebration": {
+        "name": "29ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 29
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 4,1-6",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "Irmãos, 1 eu, prisioneiro no Senhor, vos exorto a caminhardes de acordo com a vocação que recebestes: 2 Com toda a humildade e mansidão, suportai-vos uns aos outros com paciência, no amor. 3 Aplicai-vos a guardar a unidade do espírito pelo vínculo da paz. 4 Há um só Corpo e um só Espírito, como também é uma só a esperança à qual fostes chamados. 5 Há um só Senhor, uma só fé, um só batismo, 6 um só Deus e Pai de todos, que reina sobre todos, age por meio de todos e permanece em todos. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 23(24),1-2.3-4ab.5-6 (R. cf. 6)",
+            "title": "Salmo responsorial",
+            "response": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+            "text": "R. É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel. 1 Ao Senhor pertence a terra e o que ela encerra,* o mundo inteiro com os seres que o povoam; 2 porque ele a tornou firme sobre os mares,* e sobre as águas a mantém inabalável. R. 3 \"Quem subirá até o monte do Senhor,* quem ficará em sua santa habitação?\" 4a \"Quem tem mãos puras e inocente coração,* b quem não dirige sua mente para o crime. R. 5 Sobre este desce a bênção do Senhor* e a recompensa de seu Deus e Salvador\". 6 \"É assim a geração dos que o procuram,* e do Deus de Israel buscam a face\". R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 12,54-59",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 54 Jesus dizia às multidões: \"Quando vedes uma nuvem vinda do ocidente, logo dizeis que vem chuva. E assim acontece. 55 Quando sentis soprar o vento do sul, logo dizeis que vai fazer calor. E assim acontece. 56 Hipócritas! Vós sabeis interpretar o aspecto da terra e do céu. Como é que não sabeis interpretar o tempo presente? 57 Por que não julgais por vós mesmos o que é justo? 58 Quando, pois, tu vais com o teu adversário apresentar-te diante do magistrado, procura resolver o caso com ele enquanto estais a caminho. Senão ele te levará ao juiz, o juiz te entregará ao guarda, e o guarda te jogará na cadeia. 59 Eu te digo: daí tu não sairás, enquanto não pagares o último centavo\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-23",
+          "collectedAt": "2026-10-24T02:23:51.565614Z",
+          "sourceHash": "sha256:1925e49c9293316088781da062fe34b29893b8d9593b322870290cd7907f9cb4",
+          "contentHash": "sha256:3ed313c6387d3ad78b14ab7eee83dd11d16a9c439449360ecadc3ec541b2d7c9"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/23.html",
+          "collectedAt": "2026-10-24T02:23:51.565659Z",
+          "sourceHash": "sha256:566ee16b371e22c66b25346099193fa9f95bb10be44a77072ebd9690f138d3d5"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "celebration": {
+        "name": "29ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 29
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 4,7-16",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "Irmãos, 7 cada um de nós recebeu a graça na medida em que Cristo lha deu. 8 Daí esta palavra: \"Tendo subido às alturas, ele capturou prisioneiros, e distribuiu dons aos homens\". 9 \"Ele subiu\"! Que significa isso, senão que ele desceu também às profundezas da terra? 10 Aquele que desceu é o mesmo que subiu mais alto do que todos os céus, a fim de encher o universo. 11 E foi ele quem instituiu alguns como apóstolos, outros como profetas, outros ainda como evangelistas, outros, enfim, como pastores e mestres. 12 Assim, ele capacitou os santos para o ministério, para edificar o corpo de Cristo, 13 até que cheguemos todos juntos à unidade da fé e do conhecimento do Filho de Deus, ao estado do homem perfeito e à estatura de Cristo em sua plenitude. 14 Assim, não seremos mais crianças ao sabor das ondas, arrastados por todo vento de doutrina, ludibriados pelos homens e induzidos por sua astúcia ao erro. 15 Motivados pelo amor queremos ater-nos à verdade e crescer em tudo até atingirmos aquele que é a Cabeça, Cristo. 16 Graças a ele, o corpo, coordenado e bem unido, por meio de todas as articulações que o servem, realiza o seu crescimento, segundo uma atividade à medida de cada membro, para a sua edificação no amor. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 121(122),1-2.3-4a.4b-5 (R. cf. 1)",
+            "title": "Salmo responsorial",
+            "response": "Que alegria, quando ouvi que me disseram: \"Vamos à casa Senhor!\"",
+            "text": "R. Que alegria, quando ouvi que me disseram: \"Vamos à casa Senhor!\" 1 Que alegria, quando ouvi que me disseram:* \"Vamos à casa do Senhor!\" 2 E agora nossos pés já se detêm,* Jerusalém, em tuas portas. R. 3 Jerusalém, cidade bem edificada * num conjunto harmonioso; 4a para lá sobem as tribos de Israel,* as tribos do Senhor. R. b Para louvar, segundo a lei de Israel,* o nome do Senhor. 5 A sede da justiça lá está * e o trono de Davi. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 13,1-9",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "1 Naquele tempo, vieram algumas pessoas trazendo notícias a Jesus a respeito dos galileus que Pilatos tinha matado, misturando seu sangue com o dos sacrifícios que ofereciam. 2 Jesus lhes respondeu: \"Vós pensais que esses galileus eram mais pecadores do que todos os outros galileus, por terem sofrido tal coisa? 3 Eu vos digo que não. Mas se vós não vos converterdes, ireis morrer todos do mesmo modo. 4 E aqueles dezoito que morreram, quando a torre de Siloé caiu sobre eles? Pensais que eram mais culpados do que todos os outros moradores de Jerusalém? 5 Eu vos digo que não. Mas, se não vos converterdes, ireis morrer todos do mesmo modo\". 6 E Jesus contou esta parábola: \"Certo homem tinha uma figueira plantada na sua vinha. Foi até ela procurar figos e não encontrou. 7 Então disse ao vinhateiro: 'Já faz três anos que venho procurando figos nesta figueira e nada encontro. Corta-a! Por que está ela inutilizando a terra?' 8 Ele, porém, respondeu: 'Senhor, deixa a figueira ainda este ano. Vou cavar em volta dela e colocar adubo. 9 Pode ser que venha a dar fruto. Se não der, então tu a cortarás' \". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-24",
+          "collectedAt": "2026-10-24T02:23:51.626927Z",
+          "sourceHash": "sha256:5c797ed48c50fe6919392b7286ca53cb8b5418a042bed6a74f029ea31d45a8c0",
+          "contentHash": "sha256:8722c1051e51b57b128ecd560819a66d18a1659a115712988beb8cde811f93a5"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/24.html",
+          "collectedAt": "2026-10-24T02:23:51.626976Z",
+          "sourceHash": "sha256:e75911042d508e9e2971dbfef790699b0d28079157fe5a7ad10ee08f3bb8a149"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "celebration": {
+        "name": "30º Domingo do Tempo Comum",
+        "type": "SUNDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ex 22,20-26",
+            "title": "Leitura do Livro do Êxodo",
+            "text": "Assim diz o Senhor: 20 Não oprimas nem maltrates o estrangeiro, pois vós fostes estrangeiros na terra do Egito. 21 Não façais mal algum à viúva nem ao órfão. 22 Se os maltratardes, gritarão por mim, e eu ouvirei o seu clamor. 23 Minha cólera, então, se inflamará e eu vos matarei à espada; vossas mulheres ficarão viúvas e órfãos os vossos filhos. 24 Se emprestares dinheiro a alguém do meu povo, a um pobre que vive ao teu lado, não sejas um usurário, dele cobrando juros. 25 Se tomares como penhor o manto do teu próximo, deverás devolvê-lo antes do pôr do sol. 26 Pois é a única veste que tem para o seu corpo, e coberta que ele tem para dormir. Se clamar por mim, eu o ouvirei, porque sou misericordioso. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 17(18),2-3a.3bc-4.47.51ab (R. 2)",
+            "title": "Salmo responsorial",
+            "response": "Eu vos amo, ó Senhor, sois minha força e salvação.",
+            "text": "R. Eu vos amo, ó Senhor, sois minha força e salvação. 2 Eu vos amo, ó Senhor! Sois minha força, * 3a minha rocha, meu refúgio e Salvador! Ó meu Deus, sois o rochedo que me abriga, * minha força e poderosa salvação. R. 3bc Ó meu Deus, sois o rochedo que me abriga * sois meu escudo e proteção: em vós espero! 4 Invocarei o meu Senhor: a ele a glória! * e dos meus perseguidores serei salvo! R. 47 Viva o Senhor! Bendito seja o meu Rochedo! * E louvado seja Deus, meu Salvador! 51ab Concedeis ao vosso rei grandes vitórias * e mostrais misericórdia ao vosso Ungido. R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "1Ts 1,5c-10",
+            "title": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+            "text": "Irmãos: 5c Sabeis de que maneira procedemos entre vós, para o vosso bem. 6 E vós vos tornastes imitadores nossos e do Senhor, acolhendo a Palavra com a alegria do Espírito Santo, apesar de tantas tribulações. 7 Assim vos tornastes modelo para todos os fiéis da Macedônia e da Acaia. 8 Com efeito, a partir de vós, a Palavra do Senhor não se divulgou apenas na Macedônia e na Acaia, mas a vossa fé em Deus propagou-se por toda parte. Assim, nós já nem precisamos de falar, 9 pois as pessoas mesmas contam como vós nos acolhestes e como vos convertestes, abandonando os falsos deuses, para servir ao Deus vivo e verdadeiro, 10 esperando dos céus o seu Filho, a quem ele ressuscitou dentre os mortos: Jesus, que nos livra do castigo que está por vir. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 22,34-40",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, 34 Os fariseus ouviram dizer que Jesus tinha feito calar os saduceus. Então eles se reuniram em grupo, 35 e um deles perguntou a Jesus, para experimentá-lo: 36 \"Mestre, qual é o maior mandamento da Lei?\" 37 Jesus respondeu: \"'Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, e de todo o teu entendimento!' 38 Esse é o maior e o primeiro mandamento. 39 O segundo é semelhante a esse: 'Amarás ao teu próximo como a ti mesmo'. 40 Toda a Lei e os profetas dependem desses dois mandamentos\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-25",
+          "collectedAt": "2026-10-24T02:23:51.706502Z",
+          "sourceHash": "sha256:9ac8ed7409e313ae47f3fd66fefa2eeccf630493249d5a7d02ba4e71fb383fe7",
+          "contentHash": "sha256:55080cd51622ee1ccbf1dd6876a513a2614c8c7d231b805fdeaf0494e51efc77"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/25.html",
+          "collectedAt": "2026-10-24T02:23:51.706551Z",
+          "sourceHash": "sha256:598f00ad87ab4a8781161e5f31aabb1b13112aa40c377c72fe5a31458141f9a9"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      },
+      "note": "Hoje, omite-se a Memória de Santo Antônio de Sant'Ana Galvão, religioso"
+    },
+    {
+      "date": "2026-10-26",
+      "celebration": {
+        "name": "30ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 4,32-5,8",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "Irmãos, 32 sede bons uns para com os outros, sede compassivos; perdoai-vos mutuamente, como Deus vos perdoou por meio de Cristo. 5,1 Sede imitadores de Deus, como filhos que ele ama. 2 Vivei no amor, como Cristo nos amou e se entregou a si mesmo a Deus por nós, em oblação e sacrifício de suave odor. 3 A devassidão, ou qualquer espécie de impureza ou cobiça sequer sejam mencionadas entre vós, como convém a santos. 4 Nada de palavras grosseiras, insensatas ou obscenas, que são inconvenientes; dedicai-vos antes à ação de graças. 5 Pois, sabei-o bem, o devasso, o impuro, o avarento - que é um idólatra - são excluídos da herança no reino de Cristo e de Deus. 6 Que ninguém vos engane com palavras vazias. Tudo isso atrai a cólera de Deus sobre os que lhe desobedecem. 7 Não sejais seus cúmplices. 8 Outrora éreis trevas, mas agora sois luz no Senhor. Vivei como filhos da luz. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 1,1-2.3.4 e 6 (R: cf. Ef 5,1)",
+            "title": "Salmo responsorial",
+            "response": "Sejamos, pois, imitadores do Senhor, como convém aos amados filhos seus.",
+            "text": "R. Sejamos, pois, imitadores do Senhor, como convém aos amados filhos seus. 1 Feliz é todo aquele que não anda * conforme os conselhos dos perversos; que não entra no caminho dos malvados, * nem junto aos zombadores vai sentar-se; 2 mas encontra seu prazer na lei de Deus * e a medita, dia e noite, sem cessar. R. 3 Eis que ele é semelhante a uma árvore * que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, † e jamais as suas folhas vão murchar. * Eis que tudo o que ele faz vai prosperar, R. 4 mas bem outra é a sorte dos perversos. † Ao contrário, são iguais à palha seca * espalhada e dispersada pelo vento. 6 Pois Deus vigia o caminho dos eleitos, * mas a estrada dos malvados leva à morte. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 13,10-17",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 10 Jesus estava ensinando numa sinagoga, em dia de sábado. 11 Havia aí uma mulher que, fazia dezoito anos, estava com um espírito que a tornava doente. Era encurvada e incapaz de se endireitar. 12 Vendo-a, Jesus chamou-a e lhe disse: \"Mulher, estás livre da tua doença\". 13 Jesus colocou as mãos sobre ela, e imediatamente a mulher se endireitou, e começou a louvar a Deus. 14 O chefe da sinagoga ficou furioso, porque Jesus tinha feito uma cura em dia de sábado. E, tomando a palavra, começou a dizer à multidão: \"Existem seis dias para trabalhar. Vinde, então, nesses dias para serdes curados, mas não em dia de sábado\". 15 O Senhor lhe respondeu: \"Hipócritas! Cada um de vós não solta do curral o boi ou o jumento, para dar-lhe de beber, mesmo que seja dia de sábado? 16 Esta filha de Abraão, que Satanás amarrou durante dezoito anos, não deveria ser libertada dessa prisão, em dia de sábado?\" 17 Esta resposta envergonhou todos os inimigos de Jesus. E a multidão inteira se alegrava com as maravilhas que ele fazia. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-26",
+          "collectedAt": "2026-10-24T02:23:51.765656Z",
+          "sourceHash": "sha256:a4ac653462da2592371ac1e1398bf08dccb035ef5154af0dfc532a1b3d16c900",
+          "contentHash": "sha256:48e8e4ac5f701dc019cc13ab028ae84741ddceef71cc37e7364fa2cf7402b4f8"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/26.html",
+          "collectedAt": "2026-10-24T02:23:51.765691Z",
+          "sourceHash": "sha256:8635ac3417c93bab636e8aff88a0f1547d5d2629fc3c23220fe2732a87dd4fe3"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "celebration": {
+        "name": "30ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 5,21-33",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "Irmãos, 21 vós que temeis a Cristo, sede solícitos uns para com os outros. 22 As mulheres sejam submissas aos seus maridos como ao Senhor. 23 Pois o marido é a cabeça da mulher, do mesmo modo que Cristo é a cabeça da Igreja, ele, o Salvador do seu Corpo. 24 Mas como a Igreja é solícita por Cristo, sejam as mulheres solícitas em tudo pelos seus maridos. 25 Maridos, amai as vossas mulheres, como o Cristo amou a Igreja e se entregou por ela. 26 Ele quis assim torná-la santa, purificando-a com o banho da água unida à Palavra. 27 Ele quis apresentá-la a si mesmo esplêndida, sem mancha nem ruga, nem defeito algum, mas santa e irrepreensível. 28 Assim é que o marido deve amar a sua mulher, como ao seu próprio corpo. Aquele que ama a sua mulher ama-se a si mesmo. 29 Ninguém jamais odiou a sua própria carne. Ao contrário, alimenta-a e cerca-a de cuidados, como o Cristo faz com a sua Igreja; 30 e nós somos membros do seu corpo! 31 Por isso o homem deixará seu pai e sua mãe e se unirá à sua mulher, e os dois serão uma só carne. 32 Este mistério é grande, e eu o interpreto em relação a Cristo e à Igreja. 33 Em todo caso, cada um, no que lhe toca, deve amar a sua mulher como a si mesmo; e a mulher deve respeitar o seu marido. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 127(128),1-2.3.4-5 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Felizes todos que respeitam o Senhor!",
+            "text": "R. Felizes todos que respeitam o Senhor! 1 Feliz és tu se temes o Senhor* e trilhas seus caminhos! 2 Do trabalho de tuas mãos hás de viver,* serás feliz, tudo irá bem! R. 3 A tua esposa é uma videira bem fecunda* no coração da tua casa; os teus filhos são rebentos de oliveira* ao redor de tua mesa. R. 4 Será assim abençoado todo homem* que teme o Senhor. 5 O Senhor te abençoe de Sião,* cada dia de tua vida. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 13,18-21",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 18 Jesus dizia: \"A que é semelhante o Reino de Deus, e com que poderei compará-lo? 19 Ele é como a semente de mostarda, que um homem pega e atira no seu jardim. A semente cresce, torna-se uma grande árvore, e as aves do céu fazem ninhos nos seus ramos\". 20 Jesus disse ainda: \"Com que poderei ainda comparar o Reino de Deus? 21 Ele é como o fermento que uma mulher pega e mistura com três porções de farinha, até que tudo fique fermentado\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-27",
+          "collectedAt": "2026-10-24T02:23:51.826569Z",
+          "sourceHash": "sha256:cf883aa8e6bdc68d67cd6261c7e0a8702269141c21715818b2bc683806958ec8",
+          "contentHash": "sha256:06656fb6e4f4470e551fc77cff87fe15ec7b5da1b8d19030b11af7764a2646a3"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/27.html",
+          "collectedAt": "2026-10-24T02:23:51.826618Z",
+          "sourceHash": "sha256:8b105ccd46211633a726394e6849c0c1f1209fd7bd4dfe545e2aaa21d99a449e"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "celebration": {
+        "name": "Santos Simão e Judas, Apóstolos",
+        "type": "FEAST",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 2,19-22",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "Irmãos, 19 já não sois mais estrangeiros nem migrantes, mas concidadãos dos santos. Sois da família de Deus. 20 Vós fostes integrados no edifício que tem como fundamento os apóstolos e os profetas, e o próprio Jesus Cristo como pedra principal. 21 É nele que toda a construção se ajusta e se eleva para formar um templo Santo no Senhor. 22 E vós também sois integrados nesta construção, para vos tornardes morada de Deus pelo Espírito. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 18(19A),2-3.4-5 (R. 5a)",
+            "title": "Salmo responsorial",
+            "response": "Seu som ressoa e se espalha em toda terra.",
+            "text": "R. Seu som ressoa e se espalha em toda terra. 2 Os céus proclamam a glória do Senhor, * e o firmamento, a obra de suas mãos; 3 o dia ao dia transmite esta mensagem, * a noite à noite publica esta notícia. R. 4 Não são discursos nem frases ou palavras, * nem são vozes que possam ser ouvidas; 5 seu som ressoa e se espalha em toda a terra, * chega aos confins do universo a sua voz. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 6,12-19",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "12 Naqueles dias, Jesus foi à montanha para rezar. E passou a noite toda em oração a Deus. 13 Ao amanhecer, chamou seus discípulos e escolheu doze dentre eles, aos quais deu o nome de apóstolos: 14 Simão, a quem impôs o nome de Pedro, e seu irmão André; Tiago e João; Filipe e Bartolomeu; 15 Mateus e Tomé; Tiago, filho de Alfeu, e Simão, chamado Zelota; 16 Judas, filho de Tiago, e Judas Iscariotes, aquele que se tornou traidor. 17 Jesus desceu da montanha com eles e parou num lugar plano. Ali estavam muitos dos seus discípulos e grande multidão de gente de toda a Judéia e de Jerusalém, do litoral de Tiro e Sidônia. 18 Vieram para ouvir Jesus e serem curados de suas doenças. E aqueles que estavam atormentados por espíritos maus também foram curados. 19 A multidão toda procurava tocar em Jesus, porque uma força saía dele, e curava a todos. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-28",
+          "collectedAt": "2026-10-24T02:23:51.881178Z",
+          "sourceHash": "sha256:5ad4ce44d610226482a2319dac290e32a712f2c760b093bb1595fca5f043b936",
+          "contentHash": "sha256:e5673688f04600baf6bb0fc4ea5f95ee5fa568c7c36dc76174f52568aeba59e4"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/28.html",
+          "collectedAt": "2026-10-24T02:23:51.881224Z",
+          "sourceHash": "sha256:79cc4df0e5a29a801ecaa0cfe5b61fc10bfc08c9e5e5dedba8488893cbf6ad40"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "celebration": {
+        "name": "30ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ef 6,10-20",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "10 Para terminar, irmãos, confortai-vos no Senhor, e no domínio de sua força, 11 revesti-vos da armadura de Deus, para estardes em condições de enfrentar as manobras do diabo. 12 Pois não é a homens que enfrentamos, mas as autoridades, os poderes, as dominações deste mundo de trevas, os espíritos do mal que estão nos céus. 13 Revesti, portanto, a armadura de Deus, a fim de que no dia mau possais resistir e permanecer firmes em tudo. 14 De pé, portanto! Cingi os vossos rins com a verdade, revesti-vos com a couraça da justiça 15 e calçai os vossos pés com a prontidão em anunciar o Evangelho da paz. 16 Tomai o escudo da fé, o qual vos permitirá apagar todas as flechas ardentes do Maligno. 17 Tomai, enfim, o capacete da salvação e o gládio do espírito, isto é, a Palavra de Deus. 18 Com preces e súplicas de vária ordem, orai em todas as circunstâncias, no Espírito, e vigiai com toda a perseverança, intercedendo por todos os santos. 19 Orai também por mim, para que a palavra seja colocada em minha boca para anunciar corajosamente o mistério do Evangelho, 20 do qual sou embaixador acorrentado. Possa eu, como é minha obrigação, proclamá-lo com toda a ousadia. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 143(144),1.2.9-10 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Bendito seja o Senhor, meu rochedo!",
+            "text": "R. Bendito seja o Senhor, meu rochedo! 1 Bendito seja o Senhor, meu rochedo, † que adestrou minhas mãos para a luta, * e os meus dedos treinou para a guerra! R. 2 Ele é meu amor, meu refúgio, * libertador, fortaleza e abrigo; É meu escudo: é nele que espero, * ele submete as nações a meus pés. R. 9 Um canto novo, meu Deus, vou cantar-vos, * nas dez cordas da harpa louvar-vos, 10 a vós que dais a vitória aos reis * e salvais vosso servo Davi. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 13,31-35",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "31 Naquela hora, alguns fariseus aproximaram-se e disseram a Jesus: \"Tu deves ir embora daqui, porque Herodes quer te matar\". 32 Jesus disse: \"Ide dizer a essa raposa: eu expulso demônios e faço curas hoje e amanhã; e no terceiro dia terminarei o meu trabalho. 33 Entretanto, preciso caminhar hoje, amanhã e depois de amanhã, porque não convém que um profeta morra fora de Jerusalém. 34 Jerusalém, Jerusalém! Tu que matas os profetas e apedrejas os que te foram enviados! Quantas vezes eu quis reunir teus filhos, como a galinha reúne os pintainhos debaixo das asas, mas tu não quiseste! 35 Eis que vossa casa ficará abandonada. Eu vos digo: não me vereis mais, até que chegue o tempo em que vós mesmos direis: 'Bendito aquele que vem em nome do Senhor' \". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-29",
+          "collectedAt": "2026-10-24T02:23:51.936112Z",
+          "sourceHash": "sha256:0190f0086673e7c09de5cdbd8249821f2a98ca297be517c3cf79fd4eabbc0bb8",
+          "contentHash": "sha256:63892352d6e356a6709f22317d0bcf18653dd290e6d0a8dbae2cc5ff0c6767a3"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/29.html",
+          "collectedAt": "2026-10-24T02:23:51.936147Z",
+          "sourceHash": "sha256:2abf3ebb7d8c3cbf7f9bc65441885643f1aa14a188dc84a1334db6194949e42c"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    }
+  ]
+}

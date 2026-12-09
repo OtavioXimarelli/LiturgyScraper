@@ -1,0 +1,848 @@
+{
+  "schemaVersion": "1.0",
+  "scraperVersion": "0.1.0",
+  "scrapedAt": "2026-10-31T01:27:46.862210Z",
+  "period": {
+    "from": "2026-10-30",
+    "to": "2026-11-12"
+  },
+  "days": [
+    {
+      "date": "2026-10-30",
+      "celebration": {
+        "name": "30ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 1,1-11",
+            "title": "Início da Carta de São Paulo aos Filipenses",
+            "text": "1 Paulo e Timóteo, servos de Cristo Jesus, a todos os santos em Cristo Jesus que estão em Filipos, com os seus bispos e diáconos: 2 graça e paz a vós da parte de Deus nosso Pai e do Senhor Jesus Cristo. 3 Dou graças ao meu Deus, todas as vezes que me lembro de vós. 4 Sempre em todas as minhas orações rezo por vós, com alegria, 5 por causa da vossa comunhão conosco na divulgação do evangelho, desde o primeiro dia até agora. 6 Tenho a certeza de que aquele que começou em vós uma boa obra, há de levá-la à perfeição até ao dia de Cristo Jesus. 7 É justo que eu pense assim a respeito de vós todos, pois a todos trago no coração, porque, tanto na minha prisão como na defesa e confirmação do Evangelho, participais na graça que me foi dada. 8 Deus é testemunha de que tenho saudade de todos vós, com a ternura de Cristo Jesus. 9 E isto eu peço a Deus: que o vosso amor cresça sempre mais, em todo o conhecimento e experiência, 10 para discernirdes o que é o melhor. E assim ficareis puros e sem defeito para o dia de Cristo, 11 cheios do fruto da justiça que nos vem por Jesus Cristo, para a glória e o louvor de Deus. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 110(111),1-2.3-4.5-6 (R. 2a)",
+            "title": "Salmo responsorial",
+            "response": "Grandiosas são as obras do Senhor! Ou: Aleluia, Aleluia, Aleluia.",
+            "text": "R. Grandiosas são as obras do Senhor! Ou: Aleluia, Aleluia, Aleluia. 1 Eu agradeço a Deus de todo o coração * junto com todos os seus justos reunidos! 2 Que grandiosas são as obras do Senhor, * elas merecem todo o amor e admiração! R. 3 Que beleza e esplendor são os seus feitos! * Sua justiça permanece eternamente! 4 O Senhor bom e clemente nos deixou * a lembrança de suas grandes maravilhas. R. 5 Ele dá o alimento aos que o temem * e jamais esquecerá sua Aliança. 6 Ao seu povo manifesta seu poder, * dando a ele a herança das nações. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 14,1-6",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "1 Aconteceu que, num dia de sábado, Jesus foi comer na casa de um dos chefes dos fariseus. E eles o observavam. 2 Diante de Jesus, havia um hidrópico. 3 Tomando a palavra, Jesus falou aos mestres da Lei e aos fariseus: \"A Lei permite curar em dia de sábado, ou não?\" 4 Mas eles ficaram em silêncio. Então Jesus tomou o homem pela mão, curou-o e despediu-o. 5 Depois lhes disse: \"Se algum de vós tem um filho ou um boi que caiu num poço, não o tira logo, mesmo em dia de sábado?\" 6 E eles não foram capazes de responder a isso. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-30",
+          "collectedAt": "2026-10-31T01:27:44.518691Z",
+          "sourceHash": "sha256:3cbe88851113ad1f88bfacc79ab55a9304a0929248ed4f7f97afba2b32157348",
+          "contentHash": "sha256:4c6331c786b9efdd5a4339bf34066d823e954f561edb16049dd938aa8efa4ab1"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/30.html",
+          "collectedAt": "2026-10-31T01:27:44.518763Z",
+          "sourceHash": "sha256:64d485960863069e3eef8e2fa5320d766db93de03ba8fc35cb8d1284ad3ef3ed"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "celebration": {
+        "name": "30ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 30
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 1,18b-26",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "Irmãos, 18b de qualquer maneira, com segundas intenções ou com sinceridade, Cristo é anunciado. E eu me alegro com isso, e sempre me alegrarei. 19 Pois eu sei que isso resultará na minha salvação graças à vossa oração e à assistência do Espírito de Jesus Cristo. 20 Segundo a minha viva expectativa e a minha esperança, não terei de corar de vergonha. Se a minha firmeza continuar total, como sempre, então Cristo vai ser glorificado no meu corpo, seja pela minha vida, seja pela minha morte. 21 Pois para mim, o viver é Cristo e o morrer é lucro. 22 Entretanto, se o viver na carne significa que meu trabalho será frutuoso, neste caso, não sei o que escolher. 23 Sinto-me atraído para os dois lados: tenho o desejo de partir, para estar com Cristo - o que para mim seria de longe o melhor - 24 mas para vós é mais necessário que eu continue minha vida neste mundo. 25 Por isso, sei com certeza que vou ficar e continuar com vós todos, para que possais progredir e alegrar-vos na fé. 26 Assim, com a minha volta para junto de vós, vai aumentar ainda a razão de vos gloriardes em Cristo Jesus. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 41(42),2.3.5bcd (R. 3a)",
+            "title": "Salmo responsorial",
+            "response": "Minha alma tem sede de Deus, do Deus vivo!",
+            "text": "R. Minha alma tem sede de Deus, do Deus vivo! 2 Assim como a corça suspira * pelas águas correntes, suspira igualmente minh'alma * por vós, ó meu Deus! R. 3 Minha alma tem sede de Deus, * e deseja o Deus vivo. Quando terei a alegria de ver * a face de Deus? R. 5b Peregrino e feliz caminhando * c para a casa de Deus, d entre gritos, louvor e alegria * da multidão jubilosa. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 14,1.7-11",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "1 Aconteceu que, num dia de sábado, Jesus foi comer na casa de um dos chefes dos fariseus. E eles o observavam. 7 Jesus notou como os convidados escolhiam os primeiros lugares. Então contou-lhes uma parábola: 8 \"Quando tu fores convidado para uma festa de casamento, não ocupes o primeiro lugar. Pode ser que tenha sido convidado alguém mais importante do que tu, 9 e o dono da casa, que convidou os dois, venha te dizer: 'Dá o lugar a ele'. Então tu ficarás envergonhado e irás ocupar o último lugar. 10 Mas, quando tu fores convidado, vai sentar-te no último lugar. Assim, quando chegar quem te convidou, te dirá: 'Amigo, vem mais para cima'. E isto vai ser uma honra para ti diante de todos os convidados. 11 Porque quem se eleva, será humilhado e quem se humilha, será elevado\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-10-31",
+          "collectedAt": "2026-10-31T01:27:44.845144Z",
+          "sourceHash": "sha256:888d65d7653224be0c0320cac080d125a1368049c1bdacf7a6ca5ce3a6a946fd",
+          "contentHash": "sha256:2c4e1f7383c3547b822ceda3eac65d1423b927f2f25ee88670e7bdc52a619d83"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/10/31.html",
+          "collectedAt": "2026-10-31T01:27:44.845225Z",
+          "sourceHash": "sha256:1de6939d5631c57f919350b55e9e9b77c38e6208de0921d7ceb43113534f72be"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "celebration": {
+        "name": "Todos os Santos",
+        "type": "SOLEMNITY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 7,2-4.9-14",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 2 vi um outro anjo, que subia do lado onde nasce o sol. Ele trazia a marca do Deus vivo e gritava, em alta voz, aos quatro anjos que tinham recebido o poder de danificar a terra e o mar, dizendo-lhes: 3 \"Não façais mal à terra, nem ao mar nem às arvores, até que tenhamos marcado na fronte os servos do nosso Deus\". 4 Ouvi então o número dos que tinham sido marcados: eram cento e quarenta e quatro mil, de todas as tribos dos filhos de Israel. 9 Depois disso, vi uma multidão imensa de gente de todas as nações, tribos, povos e línguas, e que ninguém podia contar. Estavam de pé diante do trono e do Cordeiro; trajavam vestes brancas e traziam palmas na mão. 10 Todos proclamavam com voz forte: \"A salvação pertence ao nosso Deus, que está sentado no trono, e ao Cordeiro\". 11 Todos os anjos estavam de pé, em volta do trono e dos Anciãos e dos quatro Seres vivos e prostravam-se, com o rosto por terra, diante do trono. E adoravam a Deus, dizendo: 12 \"Amém. O louvor, a glória e a sabedoria, a ação de graças, a honra, o poder e a força pertencem ao nosso Deus para sempre. Amém\" 13 E um dos Anciãos falou comigo e perguntou: \"Quem são esses vestidos com roupas brancas? De onde vieram?\" 14 Eu respondi: \"Tu é que sabes, meu senhor\". E então ele me disse: \"Esses são os que vieram da grande tribulação. Lavaram e alvejaram as suas roupas no sangue do Cordeiro\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 23(24),1-2.3-4ab.5-6 (R. cf. 6)",
+            "title": "Salmo responsorial",
+            "response": "É assim a geração dos que procuram o Senhor!",
+            "text": "R. É assim a geração dos que procuram o Senhor! 1 Ao Senhor pertence a terra e o que ela encerra, * o mundo inteiro com os seres que o povoam; 2 porque ele a tornou firme sobre os mares, * e sobre as águas a mantém inabalável. R. 3 \"Quem subirá até o monte do Senhor, * quem ficará em sua santa habitação?\" 4a \"Quem tem mãos puras e inocente coração, * 4b quem não dirige sua mente para o crime. R . 5 Sobre este desce a bênção do Senhor * e a recompensa de seu Deus e Salvador\". 6 \"É assim a geração dos que o procuram, * e do Deus de Israel buscam a face\". R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "1Jo 3,1-3",
+            "title": "Leitura da Primeira Carta de São João",
+            "text": "Caríssimos, 1 vede que grande presente de amor o Pai nos deu: de sermos chamados filhos de Deus! E nós o somos! Se o mundo não nos conhece, é porque não conheceu o Pai. 2 Caríssimos, desde já somos filhos de Deus, mas nem sequer se manifestou o que seremos! Sabemos que, quando Jesus se manifestar, seremos semelhantes a ele, porque o veremos tal como ele é. 3 Todo o que espera nele, purifica-se a si mesmo, como também ele é puro. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 5,1-12a (Bem-aventuranças)",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, 1 vendo Jesus as multidões, subiu ao monte e sentou-se. Os discípulos aproximaram-se, 2 e Jesus começou a ensiná-los: 3 \"Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus. 4 Bem-aventurados os aflitos, porque serão consolados. 5 Bem-aventurados os mansos, porque possuirão a terra. 6 Bem-aventurados os que têm fome e sede de justiça, porque serão saciados. 7 Bem-aventurados os misericordiosos, porque alcançarão misericórdia. 8 Bem-aventurados os puros de coração, porque verão a Deus. 9 Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. 10 Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o Reino dos Céus. 11 Bem-aventurados sois vós, quando vos injuriarem e perseguirem, e mentindo, disserem todo tipo de mal contra vós, por causa de mim. 12 Alegrai-vos e exultai, porque será grande a vossa recompensa nos céus\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-01",
+          "collectedAt": "2026-10-31T01:27:45.031897Z",
+          "sourceHash": "sha256:5e09cd08e67d18f1475960d7f89c5449e09feb44ab8f0be76d48d92732f8d078",
+          "contentHash": "sha256:ff6f3b96dc04fa0a94bfa1e4634308121202520ff1d13a8f8f5e01cb59006efb"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/01.html",
+          "collectedAt": "2026-10-31T01:27:45.031983Z",
+          "sourceHash": "sha256:523230316a122d897f8a6fdfaec6082d0b87cdbf4a1f92cdee93381d4f6a2cdb"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "celebration": {
+        "name": "Comemoração de Todos os Fiéis Defuntos",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "PSALM",
+            "reference": "Jó 19,1.23-27a",
+            "title": "Salmo responsorial",
+            "response": "O Senhor é o pastor que me conduz, não me falta coisa alguma. Ou: Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei.",
+            "text": "R. O Senhor é o pastor que me conduz, não me falta coisa alguma. Ou: Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. 1 O Senhor é o pastor que me conduz; * não me falta coisa alguma. 2 Pelos prados e campinas verdejantes * ele me leva a descansar. R. Para as águas repousantes me encaminha, * 3 e restaura as minhas forças. Ele me guia no caminho mais seguro, * pela honra do seu nome. R. 4 Mesmo que eu passe pelo vale tenebroso, * nenhum mal eu temerei. Estais comigo com bastão e com cajado, * eles me dão a segurança! R. 5 Preparais à minha frente uma mesa, * bem à vista do inimigo; com óleo vós ungis minha cabeça, * e o meu cálice transborda. R. 6 Felicidade e todo bem hão de seguir-me, * por toda a minha vida; e, na casa do Senhor, habitarei * pelos tempos infinitos. R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "Sl 23(24),1-2.3-4ab.5-6 (R. cf. 6)",
+            "title": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+            "text": "Irmãos: 20 Cristo ressuscitou dos mortos como primícias dos que morreram. 21 Com efeito, por um homem veio a morte e é também por um homem que vem a ressurreição dos mortos. 22 Como em Adão todos morrem, assim também em Cristo todos reviverão. 23 Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. 24a A seguir, será o fim, quando ele entregar a realeza a Deus-Pai. 25 Pois é preciso que ele reine até que todos os seus inimigos estejam debaixo de seus pés. 26 O último inimigo a ser destruído é a morte. 27 Com efeito, \"Deus pôs tudo debaixo de seus pés\". Mas, quando ele disser: \"Tudo está submetido\", é claro que estará excluído dessa submissão aquele que submeteu tudo a Cristo. 28 E, quando todas as coisas estiverem submetidas a ele, então o próprio Filho se submeterá àquele que lhe submeteu todas as coisas, para que Deus seja tudo em todos. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "1Cor 15,20-24a.25-28",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, disse Jesus a seus discípulos: 35 Que vossos rins estejam cingidos e as lâmpadas acesas. 36 Sede como homens que estão esperando seu senhor voltar de uma festa de casamento, para lhe abrir, imediatamente, a porta, logo que ele chegar e bater. 37 Felizes os empregados que o senhor encontrar acordados quando chegar. Em verdade eu vos digo: Ele mesmo vai cingir-se, fazê-los sentar-se à mesa e, passando, os servirá. 38 E caso ele chegue à meia-noite ou às três da madrugada, felizes serão, se assim os encontrar! 39 Mas ficai certos: se o dono da casa soubesse a hora em que o ladrão iria chegar, não deixaria que arrombasse a sua casa. 40 Vós também, ficai preparados! Porque o Filho do Homem vai chegar na hora em que menos o esperardes\". Palavra da Salvação. Outras leituras próprias à escolha PRIMEIRA LEITURA 2Mc 12,43-46 Ação justa e nobre, inspirada na sua crença na ressurreição. Leitura do Segundo Livro dos Macabeus Naqueles dias, 43 Judas, mandou fazer uma coleta, recolhendo cerca de dez mil dracmas, que enviou a Jerusalém para que se oferecesse um sacrifício pelo pecado. Ação justa e nobre, inspirada na sua crença na ressurreição. 44 Pois, se ele não esperasse que os soldados mortos haviam de ressuscitar, teria sido vão e supérfluo rezar por eles. 45 Considerava, porém, que aos que morrem piedosamente está reservada uma bela recompensa. 46 Santo e piedoso pensamento, este de orar pelos mortos. Por isso ele ofereceu um sacrifício expiatório pelos defuntos, para que fossem livres dos seus pecados. Palavra do Senhor. Sb 3,1-9 (mais longa) Foram aceitos como ofertas de holocausto. Leitura do Livro da Sabedoria 1 A vida dos justos está nas mãos de Deus, e nenhum tormento os atingirá. 2 Aos olhos dos insensatos parecem ter morrido; sua saída do mundo foi considerada uma desgraça, 3 e sua partida do meio de nós, uma destruição; mas eles estão em paz. 4 Aos olhos dos homens parecem ter sido castigados, mas sua esperança é cheia de imortalidade; 5 tendo sofrido leves correções, serão cumulados de grandes bens, porque Deus os pôs à prova e os achou dignos de si. 6 Provou-os como se prova o ouro no fogo e aceitou-os como ofertas de holocausto; 7 no dia do seu julgamento hão de brilhar, correndo como centelhas no meio da palha; 8 vão julgar as nações e dominar os povos, e o Senhor reinará sobre eles para sempre. 9 Os que nele confiam compreenderão a verdade, e os que perseveram no amor ficarão junto dele, porque a graça e a misericórdia são para seus eleitos. Palavra do Senhor. Ou: Sb 3,1-6.9 (mais breve) Foram aceitos como ofertas de holocausto. Leitura do Livro da Sabedoria 1 A vida dos justos está nas mãos de Deus, e nenhum tormento os atingirá. 2 Aos olhos dos insensatos parecem ter morrido; sua saída do mundo foi considerada uma desgraça, 3 e sua partida do meio de nós, uma destruição; mas eles estão em paz. 4 Aos olhos dos homens parecem ter sido castigados, mas sua esperança é cheia de imortalidade; 5 tendo sofrido leves correções, serão cumulados de grandes bens, porque Deus os pôs à prova e os achou dignos de si. 6 Provou-os como se prova o ouro no fogo e aceitou-os como ofertas de holocausto. 9 Os que nele confiam compreenderão a verdade, e os que perseveram no amor ficarão junto dele, porque a graça e a misericórdia são para seus eleitos. Palavra do Senhor. Sb 4,7-15 A verdadeira velhice é uma vida sem mancha. Leitura do Livro da Sabedoria 7 O justo, ainda que morra jovem, encontrará descanso. 8 A honra da velhice não consiste numa longa vida, e não se mede pelo número de anos; 9 mas os cabelos brancos são uma vida sensata, e a idade avançada, uma vida sem mancha. 10 O justo agradou a Deus e é amado por ele; vivia entre pecadores, e Deus o transferiu para outro lugar; 11 foi arrebatado, para que a maldade não lhe pervertesse a consciência, nem o engano seduzisse a sua alma. 12 Pois a atração dos vícios obscurece os valores verdadeiros, e a vertigem das paixões corrompe a mente sem malícia. 13 Tendo alcançado em pouco tempo a perfeição, completou uma longa carreira; 14 pois sua alma era agradável ao Senhor, que por isso se apressou em tirá-Ia do meio da maldade. As pessoas vêem isso e não compreendem, e não lhes vem à mente 15 que a graça e a misericórdia são para os eleitos do Senhor, e que ele intervém em favor dos seus santos. Palavra do Senhor. Is 25,6a.7-9 O Senhor Deus eliminará para sempre a morte. Leitura do Livro do Profeta Isaías Naquele dia, 6a O Senhor dos exércitos dará neste monte, para todos os povos, um banquete de ricas iguarias. 7 Ele removerá, neste monte, a ponta da cadeia que ligava todos os povos, a teia em que tinha envolvido todas as nações. 8 O Senhor Deus eliminará para sempre a morte e enxugará as lágrimas de todas as faces e acabará com a desonra do seu povo em toda a terra; o Senhor o disse. 9 Naquele dia, se dirá: \"Este é o nosso Deus, esperamos nele, até que nos salvou; este é o Senhor, nele temos confiado: vamos alegrar-nos e exultar por nos ter salvo\". Palavra do Senhor. Lm 3,17-26 É bom aguardar em silêncio a salvação que vem de Deus. Leitura do Livro das Lamentações 17 Minha vida distanciou-se da paz, estou esquecido de seus bens. 18 Disse para mim mesmo: \"Acabou-se o meu vigor, minha esperança ausentou-se do Senhor\". 19 Lembra-te de minha miséria e de meus extravios, amargos como fel e absinto. 20 Remorde-me a memória, vai-se consumindo a minh'alma. 21 Revolverei essas coisas no espírito, por isso continuo esperando. 22 É pela bondade do Senhor que não fomos destruídos, não se esgotou a sua misericórdia; 23 cada manhã ela se renova; grande é tua fidelidade, Senhor. 24 Diz minh'alma: \"O Senhor é minha herança, por isso, espero por ele\". 25 O Senhor é bondoso para quem nele confia, para a alma que o procura. 26 É bom aguardar em silêncio a salvação que vem de Deus. Palavra do Senhor. Dn 12,1-3 Os que dormem no pó da terra, despertarão. Leitura do Profeta Daniel Eu, Daniel, ouvi a palavra do Senhor: 1 Naquele tempo, se levantará Miguel, o grande príncipe; defensor dos filhos de teu povo; e será um tempo de angústia, como nunca houve até então, desde que começaram a existir nações. Mas, nesse tempo, teu povo será salvo, todos os que se acharem inscritos no livro. 2 Muitos dos que dormem no pó da terra, despertarão, uns para a vida eterna, outros para o opróbrio eterno. 3 Mas os que tiverem sido sábios, brilharão como o firmamento; e os que tiverem ensinado a muitos homens os caminhos da virtude, brilharão como as estrelas, por toda a eternidade. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Lc 12,35-40",
+            "title": "Salmo responsorial",
+            "response": "Senhor meu Deus, a vós elevo a minha alma. Ou: Não se envergonha quem em vós põe a esperança.",
+            "text": "R. Senhor meu Deus, a vós elevo a minha alma. Ou: Não se envergonha quem em vós põe a esperança. 6 Recordai, Senhor meu Deus, vossa ternura * e a vossa compaixão que são eternas! 7b De mim lembrai-vos, porque sois misericórdia * c e sois bondade sem limites, ó Senhor! R. 17 Aliviai meu coração de tanta angústia, * e libertai-me das minhas aflições! 18 Considerai minha miséria e sofrimento * e concedei vosso perdão aos meus pecados! R. 20 Defendei a minha vida e libertai-me; * em vós confio, que eu não seja envergonhado! 21 Que a retidão e a inocência me protejam, * pois em vós eu coloquei minha esperança! R. Sl 26(27),1.4.7-8b.9a.13-14 (R: 1a ou 13) R. O Senhor é minha luz e salvação. Ou: Sei que a bondade do Senhor eu hei de ver na terra dos viventes. 1 O Senhor é minha luz e salvação; * de quem eu terei medo? O Senhor é a proteção da minha vida; * perante quem eu tremerei? R. 4 Ao Senhor eu peço apenas uma coisa, * e é só isto que eu desejo: habitar no santuário do Senhor * por toda a minha vida; saborear a suavidade do Senhor * e contemplá-lo no seu templo. R. 7 Ó Senhor, ouvi a voz do meu apelo, * atendei por compaixão! 8b É vossa face que eu procuro. † 9a Não afasteis em vossa ira o vosso servo, * sois vós o meu auxílio! R. 13 Sei que a bondade do Senhor eu hei de ver * na terra dos viventes. 14 Espera no Senhor e tem coragem, * espera no Senhor! R. Sl 102(103),8.10.13-14.15-16.17-18 (R. 8a ou 36,39a) R. O Senhor é indulgente, é favorável. Ou: A salvação dos justos vem de Deus. 8 O Senhor é indulgente, é favorável, * é paciente, é bondoso e compassivo. 10 Não nos trata como exigem nossas faltas, * nem nos pune em proporção às nossas culpas. R. 13 Como um pai se compadece de seus filhos, * o Senhor tem compaixão dos que o temem. 14 Porque sabe de que barro somos feitos, * e se lembra que apenas somos pó. R. 15 Os dias do homem se parecem com a erva, * ela floresce como a flor dos verdes campos; 16 mas apenas sopra o vento ela se esvai, * já nem sabemos onde era o seu lugar. R. 17 Mas o amor do Senhor Deus por quem o teme * é de sempre e perdura para sempre; e também sua justiça se estende * por gerações até os filhos de seus filhos, 18 aos que guardam fielmente sua Aliança * e se lembram de cumprir os seus preceitos. R. Sl 114(116A),5.6; SI 115,10-11.15-16ac (R. 114,9) R. Andarei na presença de Deus, junto a ele, na terra dos vivos. Ou: Aleluia, Aleluia, Aleluia. 5 O Senhor é justiça e bondade, * nosso Deus é amor-compaixão. 6 É o Senhor quem defende os humildes: * eu estava oprimido, e salvou-me. R. 115. 10 Guardei a minha fé, mesmo dizendo: * \"É demais o sofrimento em minha vida!\" 11 Confiei, quando dizia na aflição: * \"Todo homem é mentiroso! Todo homem!\" R. 15 É sentida por demais pelo Senhor * a morte de seus santos, seus amigos. 16a Eis que sou o vosso servo, ó Senhor * c mas me quebrastes os grilhões da escravidão! R. SEGUNDA LEITURA Rm 5,5-11 Justificados pelo sangue de Cristo, seremos salvos da ira por ele. Leitura da Carta de São Paulo aos Romanos Irmãos: 5 A esperança não decepciona, porque o amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado. 6 Com efeito, quando éramos ainda fracos, Cristo morreu pelos ímpios, no tempo marcado. 7 Dificilmente alguém morrerá por um justo; por uma pessoa muito boa, talvez alguém se anime a morrer. 8 Pois bem, a prova de que Deus nos ama é que Cristo morreu por nós, quando éramos ainda pecadores. 9 Muito mais agora, que já estamos justificados pelo sangue de Cristo, seremos salvos da ira por ele. 10 Quando éramos inimigos de Deus, fomos reconciliados com ele pela morte do seu Filho; quanto mais agora, estando já reconciliados, seremos salvos por sua vida! 11 Ainda mais: Nós nos gloriamos em Deus, por nosso Senhor Jesus Cristo. É por ele que, já desde o tempo presente, recebemos a reconciliação. Palavra do Senhor. Rm 5,17-21 Onde se multiplicou o pecado, aí superabundou a graça. Leitura da Carta de São Paulo aos Romanos Irmãos: 17 Por um só homem, pela falta de um só homem, a morte começou a reinar. Muito mais reinarão na vida, pela mediação de um só, Jesus Cristo, os que recebem o dom gratuito e superabundante da justiça. 18 Como a falta de um só acarretou condenação para todos os homens, assim o ato de justiça de um só trouxe, para todos os homens, a justificação que dá a vida. 19 Com efeito, como pela desobediência de um só homem a humanidade toda foi estabelecida numa situação de pecado, assim também, pela obediência de um só, toda a humanidade passará para uma situação de justiça. 20 Quanto à Lei, ela interveio para que se multiplicasse a transgressão. Porém, onde se multiplicou o pecado, aí superabundou a graça. 21 Enfim, como o pecado tem reinado pela morte, que a graça reine pela justiça, para a vida eterna, por Jesus Cristo, Senhor nosso. Palavra do Senhor. Rm 6,3-9 (mais longa) Caminhemos numa vida nova. Leitura da Carta de São Paulo aos Romanos Irmãos: 3 Será que ignorais que todos nós, batizados em Jesus Cristo, é na sua morte que fomos batizados? 4 Pelo batismo na sua morte, fomos sepultados com ele, para que, como Cristo ressuscitou dos mortos pela glória do Pai, assim também nós levemos uma vida nova. 5 Pois, se fomos, de certo modo, identificados a Jesus Cristo por uma morte semelhante à sua, seremos semelhantes a ele também pela ressurreição. 6 Sabemos que o nosso velho homem foi crucificado com Cristo, para que seja destruído o corpo de pecado, de maneira a não mais servirmos ao pecado. 7 Com efeito, aquele que morreu está livre do pecado. 8 Se, pois, morremos com Cristo, cremos que também viveremos com ele. 9 Sabemos que Cristo ressuscitado dos mortos não morre mais; a morte já não tem poder sobre ele. Palavra do Senhor. Ou: Rm 6,3-4.8-9 (mais breve) Caminhemos numa vida nova. Leitura da Carta de São Paulo aos Romanos Irmãos: 3 Será que ignorais que todos nós, batizados em Jesus Cristo, é na sua morte que fomos batizados? 4 Pelo batismo na sua morte, fomos sepultados com ele, para que, como Cristo ressuscitou dos mortos pela glória do Pai, assim também nós levemos uma vida nova. 8 Se, pois, morremos com Cristo, cremos que também viveremos com ele. 9 Sabemos que Cristo ressuscitado dos mortos não morre mais; a morte já não tem poder sobre ele. Palavra do Senhor. Rm 8,14-23 Aguardamos a libertação para o nosso corpo. Leitura da Carta de São Paulo aos Romanos Ir mãos: 14 Todos aqueles que se deixam conduzir pelo Espírito de Deus são filhos de Deus. 15 De fato, vós não recebestes um espírito de escravos, para recairdes no medo, mas recebestes um espírito de filhos adotivos, no qual todos nós clamamos: Abá - ó Pai! 16 O próprio Espírito se une ao nosso espírito para nos atestar que somos filhos de Deus. 17 E, se somos filhos, somos também herdeiros - herdeiros de Deus e co-herdeiros de Cristo; - se realmente sofremos com ele, é para sermos também glorificados com ele. 18 Eu entendo que os sofrimentos do tempo presente nem merecem ser comparados com a glória que deve ser revelada em nós. 19 De fato, toda a criação está esperando ansiosamente o momento de se revelarem os filhos de Deus. 20 Pois a criação ficou sujeita à vaidade, não por sua livre vontade, mas por sua dependência daquele que a sujeitou; 21 também ela espera ser libertada da escravidão da corrupção e, assim, participar da liberdade e da glória dos filhos de Deus. 22 Com efeito, sabemos que toda a criação, até ao tempo presente, está gemendo como que em dores de parto. 23 E não somente ela, mas nós também, que temos os primeiros frutos do Espírito, estamos interiormente gemendo, aguardando a adoção filial e a libertação para o nosso corpo. Palavra do Senhor. Rm 8,31b-35.37-39 Quem nos separará do amor de Cristo? Leitura da Carta de São Paulo aos Romanos Irmãos: 31b Se Deus é por nós, quem será contra nós? 32 Deus que não poupou seu próprio filho, mas o entregou por todos nós, como não nos daria tudo junto com ele? 33 Quem acusará os escolhidos de Deus? Deus, que os declara justos? 34 Quem condenará? Jesus Cristo, que morreu, mais ainda, que ressuscitou, e está, à direita de Deus, intercedendo por nós? 35 Quem nos separará do amor de Cristo? Tribulação? Angústia? Perseguição? Fome? Nudez? Perigo? Espada? 37 Mas, em tudo isso, somos mais que vencedores, graças àquele que nos amou! 38 Tenho a certeza que nem a morte, nem a vida, nem os anjos, nem os poderes celestiais, nem o presente nem o futuro, nem as forças cósmicas, 39 nem a altura, nem a profundeza, nem outra criatura qualquer será capaz de nos separar do amor de Deus por nós, manifestado em Cristo Jesus, nosso Senhor. Palavra do Senhor. Rm 14,7-9.10c-12 Quer vivamos, quer morramos, pertencemos ao Senho r. Leitura da Carta de São Paulo aos Romanos Irmãos: 7 Ninguém dentre nós vive para si mesmo ou morre para si mesmo. 8 Se estamos vivos, é para o Senhor que vivemos; se morremos, é para o Senhor que morremos. Portanto, vivos ou mortos, pertencemos ao Senhor. 9 Cristo morreu e ressuscitou exatamente para isto, para ser o Senhor dos mortos e dos vivos. 10c Pois é diante do tribunal de Deus que todos compareceremos. 11 Com efeito, está escrito: \"Por minha vida, diz o Senhor, todo joelho se dobrará diante de mim e toda língua glorificará a Deus\". 12 Assim, cada um de nós prestará contas de si mesmo a Deus. Palavra do Senhor. 1Cor 15,20-24a.25-28 (mais longa) Em Cristo todos reviverão. Leitura da Primeira Carta de São Paulo aos Coríntios Irmãos: 20 Cristo ressuscitou dos mortos como primícias dos que morreram. 21 Com efeito, por um homem veio a morte e é também por um homem que vem a ressurreição dos mortos. 22 Como em Adão todos morrem, assim também em Cristo todos reviverão. 23 Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. 24a A seguir, será o fim, quando ele entregar a realeza a Deus-Pai. 25 Pois é preciso que ele reine até que todos os seus inimigos estejam debaixo de seus pés. 26 O último inimigo a ser destruído é a morte. 27 Com efeito, \"Deus pôs tudo debaixo de seus pés\". Mas, quando ele disser: \"Tudo está submetido\", é claro que estará excluído dessa submissão aquele que submeteu tudo a Cristo. 28 E, quando todas as coisas estiverem submetidas a ele, então o próprio Filho se submeterá àquele que lhe submeteu todas as coisas, para que Deus seja tudo em todos. Palavra do Senhor. Ou: 1Cor 15,20-23 (mais breve) Em Cristo todos reviverão. Leitura da Primeira Carta de São Paulo aos Coríntios Irmãos: 20 Cristo ressuscitou dos mortos como primícias dos que morreram. 21 Com efeito, por um homem veio a morte e é também por um homem . que vem a ressurreição dos mortos. 22 Como em Adão todos morrem, assim também em Cristo todos reviverão. 23 Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. Palavra do Senhor. 2Tm 2,8-13 Se com ele morremos, com ele viveremos. Leitura da Segunda Carta de São Paulo a Timóteo Caríssimo: 8 Lembra-te de Jesus Cristo, da descendência de Davi, ressuscitado dentre os mortos, segundo o meu evangelho. 9 Por ele eu estou sofrendo até às algemas, como se eu fosse um malfeitor; mas a palavra de Deus não está algemada. 10 Por isso suporto qualquer coisa pelos eleitos, para que eles também alcancem a salvação, que está em Cristo Jesus, com a glória eterna. 11 Merece fé esta palavra: se com ele morremos, com ele viveremos. 12 Se com ele ficamos firmes, com ele reinaremos. Se nós o negamos, também ele nos negará. 13 Se lhe somos infiéis, ele permanece fiel, pois não pode negar-se a si mesmo. Palavra do Senhor. ALELUIA E ACLAMAÇÃO AO EVANGELHO cf. Mt 11,25 R. Aleluia, Aleluia, Aleluia. V. Eu te louvo, ó Pai Santo, Deus do céu, Senhor da terra os mistérios do teu Reino aos pequenos, Pai, revelas! Mt 25,34 R. Aleluia, Aleluia, Aleluia. V. Benditos do Pai, se apossai-vos do Reino, que foi preparado, bem desde o começo! Jo 3,16 R. Aleluia, Aleluia, Aleluia. V. Deus o mundo,tanto amou, que seu seu Filho entregou! Quem no Filho crê e confia, nele encontra eterna vida! Jo 6,40 R. Aleluia, Aleluia, Aleluia. V. Quem vê o Filho e nele crê esse tem a vida eterna, e eu o farei ressuscitar n'último dia, diz Jesus. Jo 6,51 R. Aleluia, Aleluia, Aleluia. V. Eu sou o pão da vida que, do céu desceu ao mundo; quem come deste pão, viverá eternamente. Jo 11,25a.26 R. Aleluia, Aleluia, Aleluia. V. Eu sou a ressurreição, eu sou a vida, eu sou; não morrerá para sempre quem crê em mim, seu Senhor! cf. Fl 3,20 R. Aleluia, Aleluia, Aleluia. V. A nossa cidade é nos céus de onde, também, esperamos o Cristo Jesus, Senhor nosso. 2Tm 2,11-12a R. Aleluia, Aleluia, Aleluia. V. Se com Cristo nós morremos com Cristo viveremos. Se com ele nós sofremos, com ele reinaremos. Ap 1,5a.6b R. Aleluia, Aleluia, Aleluia. V. Jesus Cristo, o Primogênito dos mortos, a ele a glória e o domínio pelos séculos! EVANGELHO Mt 5,1-12a Alegrai-vos e exultai, porque será grande a vossa recompensa nos céus. Proclamação do Evangelho de Jesus Cristo segundo Mateus Naquele tempo, 1 Vendo Jesus as multidões, subiu ao monte e sentou-se. Os discípulos aproximaram-se, 2 e Jesus começou a ensiná-Ios: 3 \"Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus. 4 Bem-aventurados os aflitos, porque serão consolados. 5 Bem-aventurados os mansos, porque possuirão a terra. 6 Bem-aventurados os que têm fome e sede de justiça, porque serão saciados. 7 Bem-aventurados os misericordiosos, porque alcançarão misericórdia. 8 Bem-aventurados os puros de coração, porque verão a Deus. 9 Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. 10 Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o Reino dos Céus. 11 Bem-aventurados sais vós, quando vos injuriarem e perseguirem, e, mentindo, disserem todo tipo de mal contra vós, por causa de mim. 12a Alegrai-vos e exultai, porque será grande a vossa recompensa nos céus. Palavra da Salvação. Mt 11,25-30 Vinde a mim todos vós que estais cansados e eu vos darei descanso. Proclamação do Evangelho de Jesus Cristo segundo Mateus 25 Naquele tempo, Jesus pôs-se a dizer: \"Eu te louvo, ó Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. 26 Sim, Pai, porque assim foi do teu agrado. 27 Tudo me foi entregue por meu Pai, e ninguém conhece o Filho, senão o Pai, e ninguém conhece o Pai, senão o Filho e aquele a quem o Filho o quiser revelar. 28 Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29 Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30 Pois o meu jugo é suave e o meu fardo é leve. Palavra da Salvação. Mt 25,1-13 O noivo está chegando. Ide ao seu encontro! Proclamação do Evangelho de Jesus Cristo segundo Mateus Naquele tempo, disse Jesus a seus discípulos esta parábola: 1 \"O Reino dos Céus é como a história das dez jovens que pegaram suas lâmpadas de óleo e saíram ao encontro do noivo. 2 Cinco delas eram imprevidentes, e as outras cinco eram previdentes. 3 As imprevidentes pegaram as suas lâmpadas, mas não levaram óleo consigo. 4 As previdentes, porém, levaram vasilhas com óleo junto com as lâmpadas. 5 O noivo estava demorando e todas elas acabaram cochilando e dormindo. 6 No meio da noite, ouviu-se um grito: 'O noivo está chegando. Ide ao seu encontro!' 7 Então as dez jovens se levantaram e prepararam as lâmpadas. 8 As imprevidentes disseram às previdentes: 'Dai-nos um pouco de óleo, porque nossas lâmpadas estão se apagando'. 9 As previdentes responderam: 'De modo nenhum, porque o óleo pode ser insuficiente para nós e para vós. É melhor irdes comprar aos vendedores'. 10 Enquanto elas foram comprar óleo, o noivo chegou, e as que estavam preparadas entraram com ele para a festa de casamento. E a porta se fechou. 11 Por fim, chegaram também as outras jovens e disseram: 'Senhor! Senhor! Abre-nos a porta!' 12 Ele, porém, respondeu: 'Em verdade eu vos digo: Não vos conheço!' 13 Portanto, ficai vigiando, pois não sabeis qual será o dia, nem a hora\". Palavra da Salvação. Mc 15,33-39;16,1-6 (mais longo) Então Jesus deu um forte grito e expirou. Proclamação do Evangelho de Jesus Cristo segundo Marcos 33 Quando chegou o meio-dia, houve escuridão sobre toda a terra, até as três horas da tarde. 34 Pelas três da tarde, Jesus gritou com voz forte: \"Eloi, Eloi, lamá sabactâni?\", que quer dizer: \"Meu Deus, meu Deus, por que me abandonaste?\" 35 Alguns dos que estavam ali perto, ouvindo-o, disseram: \"Vejam, ele está chamando Elias!\" 36 Alguém correu e embebeu uma esponja em vinagre, colocou-a na ponta de uma vara e lhe deu de beber, dizendo: \"Deixai! Vamos ver se Elias vem tirá-lo da cruz\". 37 Então Jesus deu um forte grito e expirou. 38 Neste momento a cortina do santuário rasgou-se de alto a baixo, em duas partes. 39 Quando o oficial do exército, que estava bem em frente dele, viu corno Jesus havia expirado, disse: \"Na verdade, este homem era Filho de Deus!\" 16,1 Quando passou o sábado, Maria Madalena e Maria, a mãe de Tiago, e Salomé, compraram perfumes para ungir o corpo de Jesus. 2 E bem cedo, no primeiro dia da semana, ao nascer do sol, elas foram ao túmulo. 3 E diziam entre si: \"Quem rolará para nós a pedra da entrada do túmulo?\" 4 Era uma pedra muito grande. Mas, quando olharam, viram que a pedra já tinha sido retirada. 5 Entraram, então, no túmulo e viram um jovem, sentado do lado direito, vestido de branco. E ficaram muito assustadas. 6 Mas o jovem lhes disse: \"Não vos assusteis! Vós procurais Jesus de Nazaré, que foi crucificado? Ele ressuscitou. Não está aqui. Vede o lugar onde o puseram\". Palavra da Salvação. Lc 7,11-17 \"Jovem, eu te ordeno, levanta-te!\" Proclamação do Evangelho de Jesus Cristo segundo Lucas Naquele tempo, 11 Jesus dirigiu-se a uma cidade chamada Naim. Com ele iam seus discípulos e uma grande multidão. 12 Quando chegou à porta da cidade, eis que levavam um defunto, filho único; e sua mãe era viúva. Grande multidão da cidade a acompanhava. 13 Ao vê-la, o Senhor sentiu compaixão para com ela e lhe disse: \"Não chores!\" 14 Aproximou-se, tocou o caixão, e os que o carregavam pararam. Então, Jesus disse: \"Jovem, eu te ordeno, levanta-te!\" 15 O que estava morto sentou-se e começou a falar. E Jesus o entregou à sua mãe. 16 Todos ficaram com muito medo e glorificavam a Deus, dizendo: \"Um grande profeta apareceu entre nós e Deus veio visitar o seu povo\". 17 E a notícia do fato espalhou-se pela Judéia inteira, e por toda a redondeza. Palavra da Salvação. Jo 11,17-27 (mais longo) Eu sou a ressurreição e a vida. Proclamação do Evangelho de Jesus Cristo segundo João 17 Quando Jesus chegou, a Betânia, encontrou Lázaro sepultado havia quatro dias. 18 Betânia ficava a uns três quilômetros de Jerusalém. 19 Muitos judeus tinham vindo à casa de Marta e Maria para as consolar por causa do irmão. 20 Quando Marta soube que Jesus tinha chegado, foi ao encontro dele. Maria ficou sentada em casa. 21 Então Marta disse a Jesus: \"Senhor, se tivesses estado aqui, meu irmão não teria morrido. 22 Mas mesmo assim, eu sei que o que pedires a Deus, ele to concederá\". 23 Respondeu-lhe Jesus: \"Teu irmão ressuscitará\". 24 Disse Marta: \"Eu sei que ele ressuscitará na ressurreição, no último dia\". 25 Então Jesus disse: \"Eu sou a ressurreição e a vida. Quem crê em mim, mesmo que morra, viverá. 26 E todo aquele que vive e crê em mim, não morrerá jamais. Crês isto?\" 27 Respondeu ela: \"Sim, Senhor, eu creio firmemente que tu és o Messias, o Filho de Deus, que devia vir ao mundo\". Palavra da Salvação. Jo 12,23-28 (mais longo) Se o grão de trigo morre, produz muito fruto. Proclamação do Evangelho de Jesus Cristo segundo João Naquele tempo disse Jesus a seus discípulos: 23 \"Chegou a hora em que o Filho do Homem vai ser glorificado. 24 Em verdade, em verdade vos digo: Se o grão de trigo que cai na terra não morre, ele continua só um grão de trigo; mas se morre, então produz muito fruto. 25 Quem se apega à sua vida, perde-a; mas quem faz pouca conta de sua vida neste mundo conservá-la-á para a vida eterna. 26 Se alguém me quer servir, siga-me, e onde eu estou estará também o meu servo. Se alguém me serve, meu Pai o honrará. 27 Agora sinto-me angustiado. E que direi? 'Pai, livra-me desta hora!'? Mas foi precisamente para esta hora que eu vim. 28 'Pai, glorifica o teu nome'\" Então, veio uma voz do céu: \"Eu o glorifiquei e o glorificarei de novo! Palavra da Salvação. Jo 14,1-6 Na casa de meu Pai há muitas moradas Proclamação do Evangelho de Jesus Cristo segundo João Naquele tempo, disse Jesus a seus discípulos: 1 \"Não se perturbe o vosso coração. Tendes fé em Deus, tende fé em mim também. 2 Na casa de meu Pai há muitas moradas. Se assim não fosse, eu vos teria dito. Vou preparar um lugar para vós, 3 e quando eu tiver ido preparar-vos um lugar, voltarei e vos levarei comigo, a fim de que onde eu estiver estejais também vós. 4 E para onde eu vou, vós conheceis o caminho\". 5 Tomé disse a Jesus: \"Senhor, nós não sabemos para onde vais. Como podemos conhecer o caminho?\" 6 Jesus respondeu: \"Eu sou o Caminho, a Verdade e a Vida. Ninguém vai ao Pai senão por mim\". Palavra da Salvação. Jo 17,24-26 Quero que estejam comigo onde eu estiver. Proclamação do Evangelho de Jesus Cristo segundo João Naquele tempo, levantando os olhos para o céu, Jesus orou, dizendo: 24 \"Pai, aqueles que me deste, quero que estejam comigo onde eu estiver, para que eles contemplem a minha glória, glória que tu me deste, porque me amaste, antes da fundação do universo. 25 Pai justo, o mundo não te conheceu, mas eu te conheci, e estes também conheceram que tu me enviaste. 26 Eu lhes fiz conhecer o teu nome, e o tornarei conhecido ainda mais, para que o amor com que me amaste esteja neles, e eu mesmo esteja neles\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-02",
+          "collectedAt": "2026-10-31T01:27:45.615440Z",
+          "sourceHash": "sha256:343d86778d61a15a37858c8d3e2e2087fc4e4efb643f7f351e207e3715007384",
+          "contentHash": "sha256:68d77e77ece98889e7ddcf724924b07023a126c8f2ec10d8e17d8dd8e3d87bbf"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/02.html",
+          "collectedAt": "2026-10-31T01:27:45.616084Z",
+          "sourceHash": "sha256:20d876ab937623294ff80532ce28e25bea1342478637b323a4cac272e9d68ef2"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "celebration": {
+        "name": "31ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 2,5-11",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "Irmãos, 5 tende entre vós o mesmo sentimento que existe em Cristo Jesus. 6 Jesus Cristo, existindo em condição divina, não fez do ser igual a Deus uma usurpação, 7 mas ele esvaziou-se a si mesmo, assumindo a condição de escravo e tornando-se igual aos homens. Encontrado com aspecto humano, 8 humilhou-se a si mesmo, fazendo-se obediente até a morte, e morte de cruz. 9 Por isso, Deus o exaltou acima de tudo e lhe deu o Nome que está acima de todo nome. 10 Assim, ao nome de Jesus, todo o joelho se dobre no céu, na terra e abaixo da terra, 11 e toda língua proclame : \"Jesus Cristo é o Senhor\" - para a glória de Deus Pai. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 21(22),26b-27.28-30a.31-32 (R. 26a)",
+            "title": "Salmo responsorial",
+            "response": "Ó Senhor, sois meu louvor em meio à grande assembleia!",
+            "text": "R. Ó Senhor, sois meu louvor em meio à grande assembleia! 26b Cumpro meus votos ante aqueles que vos temem! * 27 Vossos pobres vão comer e saciar-se, e os que procuram o Senhor o louvarão: * \"Seus corações tenham a vida para sempre!\" R. 28 Lembrem-se disso os confins de toda a terra, * para que voltem ao Senhor e se convertam, e se prostrem, adorando, diante dele * todos os povos e as famílias das nações. 29 Pois ao Senhor é que pertence a realeza; † ele domina sobre todas as nações. * 30a Somente a ele adorarão os poderosos. R. 31 Toda a minha descendência há de servi-lo; † às futuras gerações anunciará, * 32 o poder e a justiça do Senhor; ao povo novo que há de vir, ela dirá: * \"Eis a obra que o Senhor realizou!\" R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 14,15-24",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 15 um homem que estava à mesa, disse a Jesus: \"Feliz aquele que come o pão no Reino de Deus!\" 16 Jesus respondeu: \"Um homem deu um grande banquete e convidou muitas pessoas. 17 Na hora do banquete, mandou seu empregado dizer aos convidados: 'Vinde, pois tudo está pronto'. 18 Mas todos, um a um, começaram a dar desculpas. O primeiro disse: 'Comprei um campo, e preciso ir vê-lo. Peço-te que aceites minhas desculpas'. 19 Um outro disse: 'Comprei cinco juntas de bois, e vou experimentá-las. Peço-te que aceites minhas desculpas'. 20 Um terceiro disse: 'Acabo de me casar e, por isso, não posso ir'. 21 O empregado voltou e contou tudo ao patrão. Então o dono da casa ficou muito zangado e disse ao empregado: 'Sai depressa pelas praças e ruas da cidade. Traze para cá os pobres, os aleijados, os cegos e os coxos'. 22 O empregado disse: 'Senhor, o que tu mandaste fazer foi feito, e ainda há lugar'. 23 O patrão disse ao empregado: 'Sai pelas estradas e atalhos, e obriga as pessoas a virem aqui, para que minha casa fique cheia'. 24 Pois eu vos digo: nenhum daqueles que foram convidados provará do meu banquete'\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-03",
+          "collectedAt": "2026-10-31T01:27:45.734735Z",
+          "sourceHash": "sha256:369d2d4c49dbe9cb7b658eefb7134d9d56b9cd7a5c835c6c21e0155cc94f84e8",
+          "contentHash": "sha256:c15e0d286bc6526c5fa6d046f6d9b756ce2174a9c5339e262c8d1f37bee6a6df"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/03.html",
+          "collectedAt": "2026-10-31T01:27:45.734918Z",
+          "sourceHash": "sha256:9ef7cc773a6e9b1e85b1d370e21bab6b12bc14693301900ad718a9d4b251ce65",
+          "contentHash": "sha256:2ac1ec7303ec082e6d9090f5aab58be46dbe781c48a50377bf60200d75bc9a46"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "celebration": {
+        "name": "São Carlos Borromeu, bispo",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 2,12-18",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "12 Meus queridos, como sempre fostes obedientes, não só em minha presença, mas ainda mais agora na minha ausência, trabalhai para a vossa salvação, com temor e tremor. 13 Pois é Deus que realiza em vós tanto o querer como o fazer, conforme o seu desígnio benevolente. 14 Fazei tudo sem reclamar ou murmurar, 15 para que sejais livres de repreensão e ambiguidade, filhos de Deus sem defeito, no meio desta geração depravada e pervertida, na qual brilhais como os astros no universo. 16 Conservai com firmeza a palavra da vida. Assim, no dia de Cristo, terei a glória de não ter corrido em vão, nem trabalhado inutilmente. 17 E ainda que eu seja oferecido em libação, no sacrifício que é o sagrado serviço de vossa fé, fico feliz e alegro-me com todos vós. 18 Vós também, alegrai-vos pelo mesmo motivo e congratulai-vos comigo. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 26(27),1.4.13-14 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "O Senhor é minha luz e salvação!",
+            "text": "R. O Senhor é minha luz e salvação! 1 O Senhor é minha luz e salvação; * de quem eu terei medo? O Senhor é a proteção da minha vida; * perante quem eu tremerei? R. 4 Ao Senhor eu peço apenas uma coisa, * e é só isto que eu desejo: habitar no santuário do Senhor * por toda a minha vida; saborear a suavidade do Senhor * e contemplá-lo no seu templo. R. 13 Sei que a bondade do Senhor eu hei de ver * na terra dos viventes. 14 Espera no Senhor e tem coragem, * espera no Senhor! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 14,25-33",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 25 grandes multidões acompanhavam Jesus. Voltando-se, ele lhes disse: 26 \"Se alguém vem a mim, mas não se desapega de seu pai e sua mãe, sua mulher e seus filhos, seus irmãos e suas irmãs e até da sua própria vida, não pode ser meu discípulo. 27 Quem não carrega sua cruz e não caminha atrás de mim, não pode ser meu discípulo. 28 Com efeito: qual de vós, querendo construir uma torre, não se senta primeiro e calcula os gastos, para ver se tem o suficiente para terminar? Caso contrário, 29 ele vai lançar o alicerce e não será capaz de acabar. E todos os que virem isso começarão a caçoar, dizendo: 30 'Este homem começou a construir e não foi capaz de acabar!' 31 Ou ainda: Qual o rei que ao sair para guerrear com outro, não se senta primeiro e examina bem se com dez mil homens poderá enfrentar o outro que marcha contra ele com vinte mil? 32 Se ele vê que não pode, enquanto o outro rei ainda está longe, envia mensageiros para negociar as condições de paz. 33 Do mesmo modo, portanto, qualquer um de vós, se não renunciar a tudo o que tem, não pode ser meu discípulo!\" Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-04",
+          "collectedAt": "2026-10-31T01:27:45.852349Z",
+          "sourceHash": "sha256:bbbc455bbe8c837edccc229c1fc1347d7694846d5cabc44548e07ad9fc6d56e2",
+          "contentHash": "sha256:80da660eb6258c91b188582629b470f46b722375bfac3288ad40765214fa8522"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/04.html",
+          "collectedAt": "2026-10-31T01:27:45.852539Z",
+          "sourceHash": "sha256:734ff1bd9bf855115e96885a08cd0384c0e6c374d0cc693616fcf9c19575fb98",
+          "contentHash": "sha256:88c329e900cad3259efe799f1be3d9d9a2f08f6cbb6fb321dd6c7d310ddb4410"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "celebration": {
+        "name": "31ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 3,3-8a",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "Irmãos, 3 os verdadeiros circuncidados somos nós, que prestamos culto pelo Espírito de Deus, colocamos a nossa glória em Cristo Jesus e não pomos confiança na carne. 4 Aliás, também eu poderia pôr minha confiança na carne. Pois, se algum outro pensa que pode confiar na carne, eu mais ainda. 5 Fui circuncidado no oitavo dia, sou da raça de Israel, da tribo de Benjamim, hebreu filho de hebreus. Em relação à Lei, fariseu, 6 pelo zelo, perseguidor da Igreja de Deus; quanto à justiça que vem da Lei, sempre irrepreensível. 7 Mas essas coisas, que eram vantagens para mim, considerei-as como perda, por causa de Cristo. 8a Na verdade, considero tudo como perda diante da vantagem suprema que consiste em conhecer a Cristo Jesus, meu Senhor. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 104(105),2-3.4-5.6-7 (R. 3b)",
+            "title": "Salmo responsorial",
+            "response": "Exulte o coração dos que buscam o Senhor! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Exulte o coração dos que buscam o Senhor! Ou: Aleluia, Aleluia, Aleluia 2 Cantai, entoai salmos para ele, * publicai todas as suas maravilhas! 3 Gloriai-vos em seu nome que é santo, * exulte o coração que busca a Deus! R. 4 Procurai o Senhor Deus e seu poder, * buscai constantemente a sua face! 5 Lembrai as maravilhas que ele fez, * seus prodígios e as palavras de seus lábios! R. 6 Descendentes de Abraão, seu servidor, * e filhos de Jacó, seu escolhido, 7 ele mesmo, o Senhor, é nosso Deus, * vigoram suas leis em toda a terra. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 15,1-10",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 1 os publicanos e pecadores aproximavam-se de Jesus para o escutar. 2 Os fariseus, porém, e os mestres da Lei criticavam Jesus. \"Este homem acolhe os pecadores e faz refeição com eles\". 3 Então Jesus contou-lhes esta parábola: 4 \"Se um de vós tem cem ovelhas e perde uma, não deixa as noventa e nove no deserto, e vai atrás daquela que se perdeu, até encontrá-la? 5 Quando a encontra, coloca-a nos ombros com alegria, 6 e, chegando a casa, reúne os amigos e vizinhos, e diz: 'Alegrai-vos comigo! Encontrei a minha ovelha que estava perdida!' 7 Eu vos digo: Assim haverá no céu mais alegria por um só pecador que se converte, do que por noventa e nove justos que não precisam de conversão. 8 E se uma mulher tem dez moedas de prata e perde uma, não acende uma lâmpada, varre a casa e a procura cuidadosamente, até encontrá-la? 9 Quando a encontra, reúne as amigas e vizinhas, e diz: 'Alegrai-vos comigo! Encontrei a moeda que tinha perdido!' 10 Por isso, eu vos digo, haverá alegria entre os anjos de Deus por um só pecador que se converte\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-05",
+          "collectedAt": "2026-10-31T01:27:45.955933Z",
+          "sourceHash": "sha256:e3a01bf019dac65f4cd00f9a8fe4d5936e4e176468a320a3f45adc1b9b7b4e87",
+          "contentHash": "sha256:80421c4d155a33fe89863ac0314af29739d22317d9fca3d1c3854a82f4d8e01e"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/05.html",
+          "collectedAt": "2026-10-31T01:27:45.956096Z",
+          "sourceHash": "sha256:7a01e4097cae7d87c8fb885ef9df12aefa98de67512393d5dc4727e417eaaa99",
+          "contentHash": "sha256:0a33073f16e0679a2fdefab929922645931b7612f1492901ebf8345e4a7f21ac"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "celebration": {
+        "name": "31ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 3,17-4,1",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "17 Sede meus imitadores, irmãos, e observai os que vivem de acordo com o exemplo que nós damos. 18 Já vos disse muitas vezes, e agora o repito, chorando: há muitos por aí que se comportam como inimigos da cruz de Cristo. 19 O fim deles é a perdição, o deus deles é o estômago, a glória deles está no que é vergonhoso e só pensam nas coisas terrenas. 20 Nós, porém, somos cidadãos do céu. De lá aguardamos o nosso Salvador, o Senhor, Jesus Cristo. 21 Ele transformará o nosso corpo humilhado e o tornará semelhante ao seu corpo glorioso, com o poder que tem de sujeitar a si todas as coisas. 4,1 Assim, meus irmãos, a quem quero bem e dos quais sinto saudade, minha alegria, minha coroa, meus amigos, continuai firmes no Senhor. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 121(122),1-2.3-4a.4b-5 (R. 1)",
+            "title": "Salmo responsorial",
+            "response": "Que alegria, quando me disseram: Vamos à casa Senhor! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Que alegria, quando me disseram: Vamos à casa Senhor! Ou: Aleluia, Aleluia, Aleluia 1 Que alegria, quando ouvi que me disseram:* \"Vamos à casa do Senhor!\" 2 E agora nossos pés já se detêm,* Jerusalém, em tuas portas. R. 3 Jerusalém, cidade bem edificada * num conjunto harmonioso; 4a para lá sobem as tribos de Israel,* as tribos do Senhor. R. b Para louvar, segundo a lei de Israel,* o nome do Senhor. 5 A sede da justiça lá está * e o trono de Davi. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 16,1-8",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 1 Jesus disse aos discípulos: \"Um homem rico tinha um administrador que foi acusado de esbanjar os seus bens. 2 Ele o chamou e lhe disse: 'Que é isto que ouço a teu respeito? Presta contas da tua administração, pois já não podes mais administrar meus bens'. 3 O administrador então começou a refletir: 'O senhor vai me tirar a administração. Que vou fazer? Para cavar, não tenho forças; de mendigar, tenho vergonha. 4 Ah! Já sei o que fazer, para que alguém me receba em sua casa quando eu for afastado da administração'. 5 Então ele chamou cada um dos que estavam devendo ao seu patrão. E perguntou ao primeiro: 'Quanto deves ao meu patrão?' 6 Ele respondeu: 'Cem barris de óleo!' O administrador disse: 'Pega a tua conta, senta-te, depressa, e escreve cinquenta!' 7 Depois ele perguntou a outro: 'E tu, quanto deves?' Ele respondeu: 'Cem medidas de trigo'. O administrador disse: 'Pega tua conta e escreve oitenta'. 8 E o senhor elogiou o administrador desonesto, porque ele agiu com esperteza. Com efeito, os filhos deste mundo são mais espertos em seus negócios do que os filhos da luz\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-06",
+          "collectedAt": "2026-10-31T01:27:46.072756Z",
+          "sourceHash": "sha256:6e8d9a355caa9e68d5ff7696af9fdd84146b9977ad6bffc53a62bceb8cad93d7",
+          "contentHash": "sha256:079ea86636d800680e89c3509a2220c726a73ef03e254d5861ae8c2208064feb"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/06.html",
+          "collectedAt": "2026-10-31T01:27:46.072945Z",
+          "sourceHash": "sha256:80f0066a6f6ed56da84802681609f26754653d98976214b4567b9f060cd3fa2c",
+          "contentHash": "sha256:10a4054288b846a201f8efc1604a36a15b6dcda95373b9721ec165f938e059c9"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "celebration": {
+        "name": "31ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 31
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fl 4,10-19",
+            "title": "Leitura da Carta de São Paulo aos Filipenses",
+            "text": "Irmãos, 10 Grande foi minha alegria no Senhor, porque afinal vi florescer vosso afeto por mim. Na verdade estava sempre vivo mas faltava-lhe oportunidade de manifestar-se. 11 Não é por necessidade minha que vos digo, pois aprendi muito bem a contentar-me em qualquer situação. 12 Sei viver na miséria e sei viver na abundância. Eu aprendi o segredo de viver em toda e qualquer situação, estando farto ou passando fome, tendo de sobra ou sofrendo necessidade. 13 Tudo posso naquele que me dá força. 14 No entanto, fizestes bem em compartilhar as minhas dificuldades. 15 Filipenses, bem sabeis que, no início da pregação do evangelho, quando parti da Macedônia, nenhuma igreja, a não ser a vossa, se juntou a mim numa relação de crédito. 16 Já em Tessalônica, mais de uma vez, me enviastes o que eu precisava. 17 Não que eu procure presentes, porém, o que eu busco é o fruto que cresça no vosso crédito. 18 Agora, tenho tudo em abundância. Tenho até de sobra, desde que recebi de Epafrodito o vosso donativo, qual perfume suave, sacrifício aceito e agradável a Deus. 19 O meu Deus proverá esplendidamente com sua riqueza a todas as vossas necessidades, em Cristo Jesus. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 111(112),1-2.5-6.8a e 9 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Feliz aquele que respeita o Senhor! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Feliz aquele que respeita o Senhor! Ou: Aleluia, Aleluia, Aleluia 1 Feliz o homem que respeita o Senhor * e que ama com carinho a sua lei! 2 Sua descendência será forte sobre a terra, * abençoada a geração dos homens retos! R. 5 Feliz o homem caridoso e prestativo, * que resolve seus negócios com justiça. 6 Porque jamais vacilará o homem reto, * sua lembrança permanece eternamente! R. 8a Seu coração está tranquilo e nada teme, * e confusos há de ver seus inimigos. 9 Ele reparte com os pobres os seus bens, † permanece para sempre o bem que fez, * e crescerão a sua glória e seu poder. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 16,9-15",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, disse Jesus aos seus discípulos: 9 \"Usai o dinheiro injusto para fazer amigos, pois, quando acabar, eles vos receberão nas moradas eternas. 10 Quem é fiel nas pequenas coisas também é fiel nas grandes, e quem é injusto nas pequenas também é injusto nas grandes. 11 Por isso, se vós não sois fiéis no uso do dinheiro injusto, quem vos confiará o verdadeiro bem? 12 E se não sois fiéis no que é dos outros, quem vos dará aquilo que é vosso? 13 Ninguém pode servir a dois senhores. porque ou odiará um e amará o outro, ou se apegará a um e desprezará o outro. Vós não podeis servir a Deus e ao dinheiro\". 14 Os fariseus, que eram amigos do dinheiro, ouviam tudo isso e riam de Jesus. 15 Então, Jesus lhes disse: \"Vós gostais de parecer justos diante dos homens, mas Deus conhece vossos corações. Com efeito, o que é importante para os homens, é detestável para Deus\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-07",
+          "collectedAt": "2026-10-31T01:27:46.208505Z",
+          "sourceHash": "sha256:e047107ba3bc1a577ebd9319d3cfe3c321e1662a94978f854c19b57eceb84cfb",
+          "contentHash": "sha256:0d4fa655725fb0d815475b72f53cad3ea3d95508b238dc33be1b58fbb5025c8a"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/07.html",
+          "collectedAt": "2026-10-31T01:27:46.208663Z",
+          "sourceHash": "sha256:de260bfb1ca7b1fb58aa0025113bf6f91464010dd44002197ca1f4fcfd8a5fae",
+          "contentHash": "sha256:947860efbab2280d6572237ccb5f6f055e9480180c90ce1efc8f80e73f94ced6"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "celebration": {
+        "name": "32º Domingo do Tempo Comum",
+        "type": "SUNDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Sb 6,12-16",
+            "title": "Leitura do Livro da Sabedoria",
+            "text": "12 A Sabedoria é resplandecente e sempre viçosa. Ela é facilmente contemplada por aqueles que a amam, e é encontrada por aqueles que a procuram. 13 Ela até se antecipa, dando-se a conhecer aos que a desejam. 14 Quem por ela madruga não se cansará, pois a encontrará sentada à sua porta. 15 Meditar sobre ela é a perfeição da prudência; e quem ficar acordado por causa dela em breve há de viver despreocupado. 16 Pois ela mesma sai à procura dos que a merecem, cheia de bondade, aparece-lhes nas estradas e vai ao seu encontro em todos os seus projetos. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 62(63),2.3-4.5-6.7-8 (R. 2b)",
+            "title": "Salmo responsorial",
+            "response": "A minh'alma tem sede de vós, e vos deseja, ó Senhor.",
+            "text": "R. A minh'alma tem sede de vós, e vos deseja, ó Senhor. 2 Sois vós, ó Senhor, o meu Deus! * Desde a aurora ansioso vos busco! A minh'alma tem sede de vós, † minha carne também vos deseja, * como terra sedenta e sem água! R. 3 Venho, assim, contemplar-vos no templo, * para ver vossa glória e poder. 4 Vosso amor vale mais do que a vida: * e por isso meus lábios vos louvam. R. 5 Quero, pois, vos louvar pela vida, * e elevar para vós minhas mãos! 6 A minh'alma será saciada, † como em grande banquete de festa; * cantará a alegria em meus lábios. R. 7 Penso em vós no meu leito, de noite, * nas vigílias suspiro por vós! 8 Para mim fostes sempre um socorro; * de vossas asas à sombra eu exulto! R. SEGUNDA LEITURA (mais longa) Deus trará de volta, com Cristo, os que através dele entraram no sono da morte. Leitura da Primeira Carta de São Paulo aos Tessalonicenses 4,13-18 13 Irmãos: não queremos deixar-vos na incerteza a respeito dos mortos, para que não fiqueis tristes como os outros, que não têm esperança. 14 Se Jesus morreu e ressuscitou — e esta é nossa fé — de modo semelhante Deus trará de volta, com Cristo, os que através dele entraram no sono da morte. 15 Isto vos declaramos, segundo a palavra do Senhor: nós que formos deixados com vida para a vinda do Senhor não levaremos vantagem em relação aos que morreram. 16 Pois o Senhor mesmo, quando for dada a ordem, à voz do arcanjo e ao som da trombeta, descerá do céu, e os que morreram em Cristo ressuscitarão primeiro. 17 Em seguida, nós que formos deixados com vida seremos arrebatados com eles nas nuvens, para o encontro com o Senhor, nos ares. E assim estaremos sempre com o Senhor. 18 Exortai-vos, pois, uns aos outros, com essas palavras. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "1Ts 4,13-18 ou mais breve 4,13-14",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus a seus discípulos esta parábola: 1 \"O Reino dos Céus é como a história das dez jovens que pegaram suas lâmpadas de óleo e saíram ao encontro do noivo. 2 Cinco delas eram imprevidentes, e as outras cinco eram previdentes. 3 As imprevidentes pegaram as suas lâmpadas, mas não levaram óleo consigo. 4 As previdentes, porém, levaram vasilhas com óleo junto com as lâmpadas. 5 O noivo estava demorando, e todas elas acabaram cochilando e dormindo. 6 No meio da noite, ouviu-se um grito: 'O noivo está chegando. Ide ao seu encontro!' 7 Então as dez jovens se levantaram e prepararam as lâmpadas. 8 As imprevidentes disseram às previdentes: 'Dai-nos um pouco de óleo, porque nossas lâmpadas estão se apagando'. 9 As previdentes responderam: 'De modo nenhum, porque o óleo pode ser insuficiente para nós e para vós. É melhor irdes comprar dos vendedores'. 10 Enquanto elas foram comprar óleo, o noivo chegou, e as que estavam preparadas entraram com ele para a festa de casamento. E a porta se fechou. 11 Por fim, chegaram também as outras jovens e disseram: 'Senhor! Senhor! Abre-nos a porta!' 12 Ele, porém, respondeu: 'Em verdade eu vos digo: Não vos conheço!' 13 Portanto, ficai vigiando, pois não sabeis qual será o dia, nem a hora\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-08",
+          "collectedAt": "2026-10-31T01:27:46.333619Z",
+          "sourceHash": "sha256:c96cb4956950ed91bae7706bf24d15dbba839525ae90e4c6ac214ddd6be3cc2d",
+          "contentHash": "sha256:2b124e98de1b092b537c2a31fe282b8fc1dfbf13d8ae12d2d36f74d3c2e2c94d"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/08.html",
+          "collectedAt": "2026-10-31T01:27:46.333808Z",
+          "sourceHash": "sha256:fffc04b408b89f91d7c5b4a2636920766a9801bbda40b09edf2b6695750a3839",
+          "contentHash": "sha256:94145b58899795f905b9af33a63df248c787bf1ef275110096176663fb9dd9eb"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "GOSPEL_REFERENCE_MISMATCH: CNBB=1Ts 4,13-18 ou mais breve 4,13-14 Vatican=Mt 25,1-13"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "celebration": {
+        "name": "Dedicação da Basílica do Latrão",
+        "type": "FEAST",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "PSALM",
+            "reference": "Ez 47,1-2.8-9.12",
+            "title": "Salmo responsorial",
+            "response": "Os braços de um rio vêm trazer alegria à Cidade de Deus, à morada do Altíssimo.",
+            "text": "R. Os braços de um rio vêm trazer alegria à Cidade de Deus, à morada do Altíssimo. 2 O Senhor para nós é refúgio e vigor, * sempre pronto, mostrou-se um socorro na angústia; 3 assim não tememos, se a terra estremece, * se os montes desabam, caindo nos mares. R. 5 Os braços de um rio vêm trazer alegria * à Cidade de Deus, à morada do Altíssimo. 6 Quem a pode abalar? Deus está no seu meio! * Já bem antes da aurora, ele vem ajudá-la. R. 8 Conosco está o Senhor do universo! * O nosso refúgio é o Deus de Jacó! 9 Vinde ver, contemplai os prodígios de Deus † e a obra estupenda que fez no universo: * reprime as guerras na face da terra. R. 9c 10 11 16 17"
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "Sl 45(46),2-3.5-6.8-9 (R. 5)",
+            "title": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+            "text": "Irmãos, 9c vós sois lavoura de Deus, construção de Deus. 10 Segundo a graça que Deus me deu, eu coloquei — como experiente mestre de obra — o alicerce, sobre o qual outros se põem a construir. Mas cada qual veja bem como está construindo. 11 De fato, ninguém pode colocar outro alicerce diferente do que está aí, já colocado: Jesus Cristo. 16 Acaso não sabeis que sois santuário de Deus e que o Espírito de Deus mora em vós? 17 Se alguém destruir o santuário de Deus, Deus o destruirá, pois o santuário de Deus é santo, e vós sois esse santuário. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Jo 2,13-22",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo João",
+            "text": "13 Estava próxima a Páscoa dos judeus e Jesus subiu a Jerusalém. 14 No Templo, encontrou os vendedores de bois, ovelhas e pombas e os cambistas que estavam aí sentados. 15 Fez então um chicote de cordas e expulsou todos do Templo, junto com as ovelhas e os bois; espalhou as moedas e derrubou as mesas dos cambistas. 16 E disse aos que vendiam pombas: \"Tirai isto daqui! Não façais da casa de meu Pai uma casa de comércio!\" 17 Seus discípulos lembraram-se, mais tarde, que a Escritura diz: \"O zelo por tua casa me consumirá\". 18 Então os judeus perguntaram a Jesus: \"Que sinal nos mostras para agir assim?\" 19 Ele respondeu: \"Destruí, este Templo, e em três dias o levantarei\". 20 Os judeus disseram: \"Quarenta e seis anos foram precisos para a construção deste santuário e tu o levantarás em três dias?\" 21 Mas Jesus estava falando do Templo do seu corpo. 22 Quando Jesus ressuscitou, os discípulos lembraram-se do que ele tinha dito e acreditaram na Escritura e na palavra dele. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-09",
+          "collectedAt": "2026-10-31T01:27:46.492774Z",
+          "sourceHash": "sha256:3af21d54318ad9fc83ce51069134e5e318d2de0bc311e201dc8d29f49dd86207",
+          "contentHash": "sha256:041a2e0ed57385ac56bac3370c86e8d05faad64fe52ccf69039c153d7c9a0c52"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/09.html",
+          "collectedAt": "2026-10-31T01:27:46.492977Z",
+          "sourceHash": "sha256:70098d6e8c5365f1886d8d0ef91940dc3ace73a70e553c60ecf3f9706b7e6b2c",
+          "contentHash": "sha256:93360ef2452c630ad15a647e1a074e4f265cf580718606144e0b89bc364150f9"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "FIRST_READING_MISSING_IN_CNBB",
+          "SECOND_READING_REFERENCE_MISMATCH: CNBB=Sl 45(46),2-3.5-6.8-9 (R. 5) Vatican=1Cor 3,9c-11.16-17"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "celebration": {
+        "name": "São Leão Magno, papa e doutor da Igreja",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Tt 2,1-8.11-14",
+            "title": "Leitura da Carta de São Paulo a Tito",
+            "text": "Caríssimo, 1 o teu ensino seja conforme à sã doutrina. 2 Os mais velhos sejam sóbrios, ponderados, prudentes, fortes na fé, na caridade, na paciência. 3 Assim também as mulheres idosas observem uma conduta santa, não sejam caluniadoras nem escravas do vinho, mas mestras do bem. 4 Saibam ensinar as jovens a amarem seus maridos, a cuidarem dos filhos, 5 a serem prudentes, castas, boas donas-de-casa, dóceis para os maridos, bondosas, para que a palavra de Deus não seja difamada. 6 Exorta igualmente os jovens a serem moderados 7 e mostra-te em tudo exemplo de boas obras, de integridade na doutrina, de ponderação, 8 de palavra sã e irrepreensível, para que os adversários se confundam, não tendo nada de mal para dizer de nós. 11 Pois a graça de Deus se manifestou trazendo salvação para todos os homens. 12 Ela nos ensina a abandonar a impiedade e as paixões mundanas e a viver neste mundo com equilíbrio, justiça e piedade, 13 aguardando a feliz esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo. 14 Ele se entregou por nós, para nos resgatar de toda a maldade e purificar para si um povo que lhe pertença e que se dedique a praticar o bem. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 36(37),3-4.18-23.27 e 29 (R. 39a)",
+            "title": "Salmo responsorial",
+            "response": "A salvação de quem é justo, vem de Deus!",
+            "text": "R. A salvação de quem é justo, vem de Deus! 3 Confia no Senhor e faze o bem, * e sobre a terra habitarás em segurança. 4 Coloca no Senhor tua alegria, * e ele dará o que pedir teu coração. R. 18 O Senhor cuida da vida dos honestos, * e sua herança permanece eternamente. 23 É o Senhor quem firma os passos dos mortais * e dirige o caminhar dos que lhe agradam. R. 27 Afasta-te do mal e faze o bem, * e terás tua morada para sempre. 29 mas os justos herdarão a nova terra * e nela habitarão eternamente. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 17,7-10",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, disse Jesus: 7 \"Se algum de vós tem um empregado que trabalha a terra ou cuida dos animais, por acaso vai dizer-lhe, quando ele volta do campo: 'Vem depressa para a mesa?' 8 Pelo contrário, não vai dizer ao empregado: 'Prepara-me o jantar, cinge-te e serve-me, enquanto eu como e bebo; depois disso tu poderás comer e beber?' 9 Será que vai agradecer ao empregado, porque fez o que lhe havia mandado? 10 Assim também vós: quando tiverdes feito tudo o que vos mandaram, dizei: 'Somos servos inúteis; fizemos o que devíamos fazer' \". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-10",
+          "collectedAt": "2026-10-31T01:27:46.616015Z",
+          "sourceHash": "sha256:12ca292f63b2670feb76fe4142caa1a6c9a8b35848482f5475f63fc559426510",
+          "contentHash": "sha256:c358dcae0105c0b0f6b8d8f70c51e41bd34f1af4deeca88282094684089c9a4a"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/10.html",
+          "collectedAt": "2026-10-31T01:27:46.616192Z",
+          "sourceHash": "sha256:a0127e277554ecc9fd59eee9bc2731da46c8e99536fa8e3514af61bdc4e924a5",
+          "contentHash": "sha256:df48d3b298941f27a175173ff0558ef53466a4fcd27fa9696954d1440d08d066"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "celebration": {
+        "name": "São Martinho de Tours, bispo",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Tt 3,1-7",
+            "title": "Leitura da Carta de São Paulo a Tito",
+            "text": "Caríssimo, 1 admoesta a todos que vivam submissos aos príncipes e às autoridades, que lhes obedeçam e estejam prontos para qualquer boa obra. 2 Não injuriem a ninguém, sejam pacíficos, afáveis e deem provas de mansidão para com todos os homens. 3 Porque nós outrora éramos insensatos, rebeldes, extraviados, escravos de toda sorte de paixões e prazeres, vivendo na maldade e na inveja, dignos de ódio e odiando uns aos outros. 4 Mas um dia manifestou-se a bondade de Deus, nosso Salvador, e o seu amor pelos homens: 5 Ele salvou-nos não por causa dos atos de justiça que tivéssemos praticado, mas por sua misericórdia; quando renascemos e fomos renovados no batismo pelo Espírito Santo, 6 que ele derramou abundantemente sobre nós por meio de nosso Salvador Jesus Cristo. 7 Justificados, assim, pela sua graça, nos tornamos na esperança herdeiros da vida eterna. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)",
+            "title": "Salmo responsorial",
+            "response": "O Senhor é o pastor que me conduz, não me falta coisa alguma.",
+            "text": "R. O Senhor é o pastor que me conduz, não me falta coisa alguma. 1 O Senhor é o pastor que me conduz; * não me falta coisa alguma. 2 Pelos prados e campinas verdejantes * ele me leva a descansar. Para as águas repousantes me encaminha, * 3a e restaura as minhas forças. R. b Ele me guia no caminho mais seguro, * pela honra do seu nome. 4 Mesmo que eu passe pelo vale tenebroso, * nenhum mal eu temerei. Estais comigo com bastão e com cajado, * eles me dão a segurança! R. 5 Preparais à minha frente uma mesa, * bem à vista do inimigo; com óleo vós ungis minha cabeça, * e o meu cálice transborda. R. 6 Felicidade e todo bem hão de seguir-me, * por toda a minha vida; e, na casa do Senhor, habitarei * pelos tempos infinitos. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 17,11-19",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "11 Aconteceu que, caminhando para Jerusalém, Jesus passava entre a Samaria e a Galileia. 12 Quando estava para entrar num povoado, dez leprosos vieram ao seu encontro. Pararam à distância, 13 e gritaram: \"Jesus, Mestre, tem compaixão de nós!\" 14 Ao vê-los, Jesus disse: \"Ide apresentar-vos aos sacerdotes\". Enquanto caminhavam, aconteceu que ficaram curados. 15 Um deles, ao perceber que estava curado, voltou glorificando a Deus em alta voz; 16 atirou-se aos pés de Jesus, com o rosto por terra, e lhe agradeceu. E este era um samaritano. 17 Então Jesus lhe perguntou: \"Não foram dez os curados? E os outro nove, onde estão? 18 Não houve quem voltasse para dar glória a Deus, a não ser este estrangeiro?\" 19 E disse-lhe: \"Levanta-te e vai! Tua fé te salvou\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-11",
+          "collectedAt": "2026-10-31T01:27:46.747323Z",
+          "sourceHash": "sha256:5f97c8e91b813d5bf7318e460674020b01783f2ad03571c3517a7a774260855b",
+          "contentHash": "sha256:c1f16390da032f3d6a6dd889015ee6dbd0b0d4d546eee34d5f211bed0989d6ef"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/11.html",
+          "collectedAt": "2026-10-31T01:27:46.747486Z",
+          "sourceHash": "sha256:bddd2985985f5aac28a94185ed294d571e5a5441406ac460edf49e1573794e87",
+          "contentHash": "sha256:cae31dc039ee78e317fec703586820163080a7c5547a43325bf326b65ac154de"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "celebration": {
+        "name": "São Josafá, bispo e mártir",
+        "type": "MEMORIAL",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fm 1,7-20",
+            "title": "Leitura da Carta de São Paulo a Filêmon",
+            "text": "Caríssimo, 7 grande alegria e consolo tive por causa de tua caridade. Os corações dos santos foram reanimados por ti, irmão. 8 Por este motivo, se bem que tenha plena autoridade em Cristo para prescrever-te tua obrigação, 9 prefiro fazer apenas um apelo à tua caridade. Eu, Paulo, velho como estou e agora também prisioneiro de Cristo Jesus, 10 faço-te um pedido em favor do meu filho que fiz nascer para Cristo na prisão, Onésimo. 11 Antes, ele era inútil para ti; agora, ele é valioso para ti e para mim. 12 Eu o estou mandando de volta para ti. Ele é como se fosse o meu próprio coração. 13 Gostaria de tê-lo comigo, a fim de que fosse teu representante para cuidar de mim nesta prisão, que eu devo ao evangelho. 14 Mas, eu não quis fazer nada sem o teu parecer, para que a tua bondade não seja forçada, mas espontânea. 15 Se ele te foi retirado por algum tempo, talvez seja para que o tenhas de volta para sempre, 16 já não como escravo, mas, muito mais do que isso, como um irmão querido, muitíssimo querido para mim quanto mais ele o for para ti, tanto como pessoa humana quanto como irmão no Senhor. 17 Assim, se estás em comunhão de fé comigo, recebe-o como se fosse a mim mesmo. 18 Se em alguma coisa te prejudicou ou se alguma coisa te deve, põe em minha conta. 19 Eu, Paulo, de meu punho o escrevo; eu o pagarei, para não dizer que tu mesmo me deves a própria vida. 20 Sim, irmão, deixa que eu te explore no Senhor. Conforta em Cristo meu coração. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 145(146),7.8-9a.9bc-10 (R. 5a)",
+            "title": "Salmo responsorial",
+            "response": "Feliz quem se apoia no Deus de Jacó! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Feliz quem se apoia no Deus de Jacó! Ou: Aleluia, Aleluia, Aleluia 7 O Senhor faz justiça aos que são oprimidos; † ele dá alimento aos famintos, * é o Senhor quem liberta os cativos. R. 8 O Senhor abre os olhos aos cegos, + o Senhor faz erguer-se o caído, * o Senhor ama aquele que é justo. 9a É o Senhor quem protege o estrangeiro; R. b É ele quem ampara a viúva e o órfão, * c mas confunde os caminhos dos maus. 10 O Senhor reinará para sempre! † Ó Sião, o teu Deus reinará * para sempre e por todos os séculos! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 17,20-25",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 20 os fariseus perguntaram a Jesus sobre o momento em que chegaria o Reino de Deus. Jesus respondeu: \"O Reino de Deus não vem ostensivamente. 21 Nem se poderá dizer: 'Está aqui' ou 'Está ali', porque o Reino de Deus está entre vós\". 22 E Jesus disse aos discípulos: \"Dias virão em que desejareis ver um só dia do Filho do Homem e não podereis ver. 23 As pessoas vos dirão: 'Ele está ali' ou 'Ele está aqui'. Não deveis ir, nem correr atrás. 24 Pois, como o relâmpago brilha de um lado até ao outro do céu, assim também será o Filho do Homem, no seu dia. 25 Antes, porém, ele deverá sofrer muito e ser rejeitado por esta geração\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-12",
+          "collectedAt": "2026-10-31T01:27:46.861814Z",
+          "sourceHash": "sha256:4ec2b0446e3b5e3b7222626c81eef2e17e2d2a09563b8aea396f6bc391f80ed2",
+          "contentHash": "sha256:7f1bb8fcb2cf87e3da3a0d3115031851ee27db6c0e3966ad28444806a8876dcb"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/12.html",
+          "collectedAt": "2026-10-31T01:27:46.861962Z",
+          "sourceHash": "sha256:30399374e635a471a8bd43b3d23b955b3294b7360c49d330a0fb8afc644b3fba",
+          "contentHash": "sha256:2ed9bcf36befed28baeb7cdcf88ada01935dc3f4e737249e493959bc8b912e36"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    }
+  ]
+}

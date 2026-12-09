@@ -1,0 +1,862 @@
+{
+  "schemaVersion": "1.0",
+  "scraperVersion": "0.1.0",
+  "scrapedAt": "2026-12-09T01:19:57.767774Z",
+  "period": {
+    "from": "2026-12-08",
+    "to": "2026-12-21"
+  },
+  "days": [
+    {
+      "date": "2026-12-08",
+      "celebration": {
+        "name": "Imaculada Conceição da Bem-aventurada Virgem Maria",
+        "type": "SOLEMNITY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 2,
+        "liturgicalYear": "B"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Gn 3,9-15.20",
+            "title": "Leitura do Livro do Gênesis",
+            "text": "9 O Senhor Deus chamou Adão, dizendo: \"Onde estás?\" 10 E ele respondeu: \"Ouvi tua voz no jardim, e fiquei com medo porque estava nu; e me escondi\". 11 Disse-lhe o Senhor Deus: \"E quem te disse que estavas nu? Então comeste da árvore, de cujo fruto te proibi comer?\" 12 Adão disse: \"A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi\". 13 Disse o Senhor Deus à mulher: \"Por que fizeste isso?\" E a mulher respondeu: \"A serpente enganou-me e eu comi\". 14 Então o Senhor Deus disse à serpente: \"Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15 Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça e tu lhe ferirás o calcanhar\". 20 E Adão chamou à sua mulher \"Eva\", porque ela é a mãe de todos os viventes. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 97(98),1.2-3ab.3cd-4 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+            "text": "R. Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! 1 Cantai ao Senhor Deus um canto novo, * porque ele fez prodígios! Sua mão e o seu braço forte e santo * alcançaram-lhe a vitória. R. 2 O Senhor fez conhecer a salvação, * e às nações, sua justiça; 3a recordou o seu amor sempre fiel * 3b pela casa de Israel. R. 3c Os confins do universo contemplaram * 3d a salvação do nosso Deus. 4 Aclamai o Senhor Deus, ó terra inteira, * alegrai-vos e exultai! R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "Ef 1,3-6.11-12",
+            "title": "Leitura da Carta de São Paulo aos Efésios",
+            "text": "3 Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4 Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5 Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6 para o louvor da sua glória e da graça com que ele nos cumulou no seu Bem-amado. 11 Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12 a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 1,26-38 (Anunciação)",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 26 no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27 a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria. 28 O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\" 29 Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação. 30 O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31 Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32 Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33 Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\". 34 Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\" 35 O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36 Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37 porque para Deus nada é impossível\". 38 Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-08",
+          "collectedAt": "2026-12-09T01:19:54.523286Z",
+          "sourceHash": "sha256:197c65fc748c3c91d7505a4cb5d6267a49906b90bd3d07f97d9e7d0fa6d1bbde",
+          "contentHash": "sha256:83145e5715d687086dc9b0d59e4e28f555f00c05dd8e0f9f333f5acb1d0a280b"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/08.html",
+          "collectedAt": "2026-12-09T01:19:54.523627Z",
+          "sourceHash": "sha256:c578a8ddd2e2cbc190e71b5b435a279d25f5bb028f4434c5ff5cba5e799c4f24",
+          "contentHash": "sha256:11eb7e6de9898a64bd6e2bb469b517d4f9996a542b8539580caf2ac709db04eb"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "GOSPEL_REFERENCE_MISMATCH: CNBB=Lc 1,26-38 (Anunciação) Vatican=Lc 1,26-38"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "celebration": {
+        "name": "2ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 2
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Is 40,25-31",
+            "title": "Leitura do Livro do Profeta Isaías",
+            "text": "25 \"Com quem haveis de me comparar, e a quem seria eu igual?\" - fala o Santo. 26 Levantai os olhos para o alto e vede: Quem criou tudo isto? - Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus que nenhuma delas falta à chamada. 27 Então, por que dizes, Jacó, e por que falas, Israel: \"Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus?\" 28 Acaso ignoras, ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria; 29 ele dá coragem ao desvalido e aumenta o vigor do mais fraco. 30 Cansam-se as crianças e param, os jovens tropeçam e caem, 31 mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 102(103),1-2.3-4.8.10 (R. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Bendize, ó minha alma ao Senhor.",
+            "text": "R. Bendize, ó minha alma ao Senhor. 1 Bendize, ó minha alma, ao Senhor, * e todo o meu ser, seu santo nome! 2 Bendize, ó minha alma, ao Senhor, * não te esqueças de nenhum de seus favores! R. 3 Pois ele te perdoa toda culpa, * e cura toda a tua enfermidade; 4 da sepultura ele salva a tua vida * e te cerca de carinho e compaixão; R. 8 O Senhor é indulgente, é favorável, * é paciente, é bondoso e compassivo. 10 Não nos trata como exigem nossas faltas, * nem nos pune em proporção às nossas culpas. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 11,28-30",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, tomou Jesus a palavra e disse: 28 \"Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29 Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30 Pois o meu jugo é suave e o meu fardo é leve\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-09",
+          "collectedAt": "2026-12-09T01:19:54.622788Z",
+          "sourceHash": "sha256:26c40daa5da13738c334bac5e9ebebbfb49afc5f62d6db2e2b53ab778a4437ef",
+          "contentHash": "sha256:eb428e052762ca3a26e36a7017eec03dc95b4878f1527b67060c606b68eb32bd"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/09.html",
+          "collectedAt": "2026-12-09T01:19:54.622991Z",
+          "sourceHash": "sha256:e6ea347cd8b106b0ffe4da26c2fb9e9d5620b4b7fb4e95dd97fe1477a88c6459",
+          "contentHash": "sha256:ded4956cf7d9ef375de526bd7b5f8dff85d32c28a5e7c662abce9b86d1ff7163"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "celebration": {
+        "name": "2ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 2
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Is 41,13-20",
+            "title": "Leitura do Livro do Profeta Isaías",
+            "text": "13 Eu sou o Senhor, teu Deus, que te tomo pela mão e te digo: \"Não temas; eu te ajudarei\". 14 Não tenhas medo, Jacó, pobre verme, não temais, homens de Israel. Eu vos ajudarei, diz o Senhor e Salvador, o Santo de Israel. 15 Eis que te transformei num carro novo de triturar, guarnecido de dentes de serra. Hás de triturar e despedaçar os montes, e reduzirás as colinas a poeira. 16 Ao expô-los ao vento, o vento os levará e o temporal os dispersará; exultarás no Senhor e te alegrarás no Santo de Israel. 17 Pobres e necessitados procuram água, mas não há, estão com a língua seca de sede. Eu, o Senhor, os atenderei, eu, Deus de Israel, não os abandonarei. 18 Farei nascer rios nas colinas escalvadas e fontes no meio dos vales; transformarei o deserto em lagos e a terra seca em nascentes d'água. 19 Plantarei no deserto o cedro, a acácia e a murta e a oliveira; crescerão no ermo o pinheiro, o olmo e o cipreste juntamente, 20 para que os homens vejam e saibam, considerem e compreendam que a mão do Senhor fez essas coisas e o Santo de Israel tudo criou. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 144(145),1.9.10-11.12-13ab (R. 8)",
+            "title": "Salmo responsorial",
+            "response": "Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão.",
+            "text": "R. Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão. 1 Ó meu Deus, quero exaltar-vos, ó meu Rei, * e bendizer o vosso nome pelos séculos. 9 O Senhor é muito bom para com todos, * sua ternura abraça toda criatura. R. 10 Que vossas obras, ó Senhor, vos glorifiquem, * e os vossos santos com louvores vos bendigam! 11 Narrem a glória e o esplendor do vosso reino * e saibam proclamar vosso poder! R. 12 Para espalhar vossos prodígios entre os homens * e o fulgor de vosso reino esplendoroso. 13a O vosso reino é um reino para sempre, * b vosso poder, de geração em geração. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 11,11-15",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus à multidão: 11 Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele. 12 Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam. 13 Com efeito, todos os profetas e a Lei profetizaram até João. 14 E se quereis aceitar, ele é o Elias que há de vir. 15 Quem tem ouvidos, ouça\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-10",
+          "collectedAt": "2026-12-09T01:19:54.873642Z",
+          "sourceHash": "sha256:22ee38bc5daafe89afe0f7de9107cb486037ab23bfdcf580d38bdf9cfc55eb31",
+          "contentHash": "sha256:41b16062e39d93f6b5a516d31d82ba835d4d5b0cbe732cd7592b22d7fff613ab"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/10.html",
+          "collectedAt": "2026-12-09T01:19:54.873854Z",
+          "sourceHash": "sha256:e4fab9dfa4fda7fbee57563e9658ff8ab09d69d2481c31f9d4c1a9bcd153e8d4",
+          "contentHash": "sha256:1af64179aa518654f331232153a6bae4714497992d4ec5f69ab0f502d3bc77cf"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "celebration": {
+        "name": "2ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 2
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Is 48,17-19",
+            "title": "Leitura do Livro do Profeta Isaías",
+            "text": "17 Isto diz o Senhor, o teu libertador, o Santo de Israel: \"Eu, o Senhor teu Deus, te ensino coisas úteis, te conduzo pelo caminho em que andas. 18 Ah, se tivesses observado os meus mandamentos! Tua paz teria sido como um rio e tua justiça como as ondas do mar; 19 tua descendência seria como a areia do mar e os filhos do teu ventre como os grãos de areia; este nome não teria desaparecido nem teria sido cancelado de minha presença\". Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 1,1-2.3.4 e 6 (R. cf. Jo 8,12)",
+            "title": "Salmo responsorial",
+            "response": "Senhor, quem vos seguir, terá a luz da vida.",
+            "text": "R. Senhor, quem vos seguir, terá a luz da vida. 1 Feliz é todo aquele que não anda* conforme os conselhos dos perversos; que não entra no caminho dos malvados,* nem junto aos zombadores vai sentar-se; 2 mas encontra seu prazer na lei de Deus* a medita, dia e noite, sem cessar. R. 3 Eis que ele é semelhante a uma árvore,* que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, † e jamais as suas folhas vão murchar.* Eis que tudo o que ele faz vai prosperar. R. 4 Mas bem outra é a sorte dos perversos. † Ao contrário, são iguais à palha seca* espalhada e dispersada pelo vento. 6 Pois Deus vigia o caminho dos eleitos,* mas a estrada dos malvados leva à morte. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 11,16-19",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus às multidões: 16 \"Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17 'Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!' 18 Veio João, que não come nem bebe, e dizem: 'Ele está com um demônio'. 19 Veio o Filho do Homem, que come e bebe, e dizem: 'É um comilão e beberrão, amigo de cobradores de impostos e de pecadores'. Mas a sabedoria foi reconhecida com base em suas obras\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-11",
+          "collectedAt": "2026-12-09T01:19:54.993601Z",
+          "sourceHash": "sha256:68341922cb17da94632971470e0793195cd9a9310bb2c302141a0b148c5460e3",
+          "contentHash": "sha256:a7720d76900df9433ee12dd284bf709ee1d736756141f094d7eec4a50c80eed5"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/11.html",
+          "collectedAt": "2026-12-09T01:19:54.993797Z",
+          "sourceHash": "sha256:5989716505adefcd655c1fb7b167c16bec42cf7cced3cd9abc794ba06d1e7ced",
+          "contentHash": "sha256:5e69d14ed1aad1aee47b9df7e6beac5ea8e220d399a81be7d3af89d0d6212189"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "celebration": {
+        "name": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América",
+        "type": "FEAST",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 2,
+        "liturgicalYear": "B"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Gl 4,4-7",
+            "title": "Leitura da Carta de São Paulo aos Gálatas",
+            "text": "Irmãos, 4 quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei, 5 a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva. 6 E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá - ó Pai! 7 Assim já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 95(96),1-2a.2b-3.10 (R. 3a)",
+            "title": "Salmo responsorial",
+            "response": "Manifestai a sua glória entre as nações.",
+            "text": "R. Manifestai a sua glória entre as nações. 1 Cantai ao Senhor Deus um canto novo, † cantai ao Senhor Deus, ó terra inteira! * 2a Cantai e bendizei seu santo nome! R. 2b Dia após dia anunciai sua salvação, † 3 manifestai a sua glória entre as nações, * e entre os povos do universo seus prodígios! R. 10 Publicai entre as nações: \"Reina o Senhor! † Ele firmou o universo inabalável, * e os povos ele julga com justiça\". R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 1,39-47",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "39 Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judéia. 40 Entrou na casa de Zacarias e cumprimentou Isabel. 41 Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42 Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43 Como posso merecer que a mãe do meu Senhor me venha visitar? 44 Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45 Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\". 46 Então Maria disse: \"A minha alma engrandece o Senhor, 47 e se alegrou o meu espírito em Deus, meu Salvador\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-12",
+          "collectedAt": "2026-12-09T01:19:55.180845Z",
+          "sourceHash": "sha256:c7e3bc887ee9e6901b83dd9692904c029469316164b6988fb3d04377b39b944b",
+          "contentHash": "sha256:e06439cdc2da0dfee9c5883314d79b488fa943d23c459234a6dbd07888c81d18"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/12.html",
+          "collectedAt": "2026-12-09T01:19:55.180974Z",
+          "sourceHash": "sha256:cf19ca11aa75352778a705558b5c640734bee14f184b8d5f79a23feb3e61f0f6"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "celebration": {
+        "name": "3º Domingo do Advento",
+        "type": "SUNDAY",
+        "liturgicalColor": "ROSE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3,
+        "liturgicalYear": "B"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Is 61,1-2a.10-11",
+            "title": "Leitura do Livro do Profeta Isaías",
+            "text": "1 O espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu; enviou-me para dar a boa-nova aos humildes, curar as feridas da alma, pregar a redenção para os cativos e a liberdade para os que estão presos; 2a para proclamar o tempo da graça do Senhor. 10 Exulto de alegria no Senhor e minh'alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa, ou uma noiva com suas joias. 11 Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+            "title": "Salmo responsorial",
+            "response": "A minh'alma se alegra no meu Deus.",
+            "text": "R. A minh'alma se alegra no meu Deus. 46 A minha alma engrandece ao Senhor, * 47 e se alegrou o meu espírito em Deus, meu Salvador, 48 pois, ele viu a pequenez de sua serva, * desde agora as gerações hão de chamar-me de bendita. R. 49 O Poderoso fez por mim maravilhas, * e Santo é o seu nome! 50 Seu amor, de geração em geração,* chega a todos os que o respeitam. R. 53 De bens saciou os famintos, * e despediu, sem nada os ricos. 54 Acolheu Israel, seu servidor, * fiel ao seu amor. R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "1Ts 5,16-24",
+            "title": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+            "text": "Irmãos: 16 Estai sempre alegres! 17 Rezai sem cessar. 18 Dai graças em todas as circunstâncias, porque essa é a vosso respeito a vontade de Deus em Jesus Cristo. 19 Não apagueis o espírito! 20 Não desprezeis as profecias, 21 mas examinai tudo e guardai o que for bom. 22 Afastai-vos de toda espécie de maldade! 23 Que o próprio Deus da paz vos santifique totalmente, e que tudo aquilo que sois — espírito, alma, corpo — seja conservado sem mancha alguma para a vinda de nosso Senhor Jesus Cristo! 24 Aquele que vos chamou é fiel; ele mesmo realizará isso. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Jo 1,6-8.19-28",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo João",
+            "text": "6 Surgiu um homem enviado por Deus; Seu nome era João. 7 Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8 Ele não era a luz, mas veio para dar testemunho da luz. 19 Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: \"Quem és tu?\" 20 João confessou e não negou. Confessou: \"Eu não sou o Messias\". 21 Eles perguntaram: \"Quem és, então? És tu Elias?\" João respondeu: \"Não sou\". Eles perguntaram: \"És o Profeta?\" Ele respondeu: \"Não\". 22 Perguntaram então: \"Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?\" 23 João declarou: \"Eu sou a voz que grita no deserto: 'Aplainai o caminho do Senhor'\" — conforme disse o profeta Isaías. 24 Ora, os que tinham sido enviados pertenciam aos fariseus 25 e perguntaram: \"Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?\" 26 João respondeu: \"Eu batizo com água; mas no meio de vós está aquele que vós não conheceis, 27 e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias\". 28 Isso aconteceu em Betânia além do Jordão, onde João estava batizando. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-13",
+          "collectedAt": "2026-12-09T01:19:55.479458Z",
+          "sourceHash": "sha256:e90064c3d777396a9b5c0c7288ed62dccce8c7f331fec3190613554fe0f47abd",
+          "contentHash": "sha256:5ef56543accb4d9c47be00c885359fa30ef1f32d4dd0fb36077fc11fe1844a9e"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/13.html",
+          "collectedAt": "2026-12-09T01:19:55.479603Z",
+          "sourceHash": "sha256:b729e0d3210e78570dcce53d3beb121c1a42c835c3d9ca7f49519d84656bc657"
+        }
+      ],
+      "validation": {
+        "status": "WARNING",
+        "sourcesCompared": 1,
+        "warnings": [
+          "VATICAN_READINGS_UNAVAILABLE"
+        ]
+      },
+      "note": "Hoje, omite-se a Memória de Santa Luzia, virgem e mártir"
+    },
+    {
+      "date": "2026-12-14",
+      "celebration": {
+        "name": "São João da Cruz, presbítero e doutor da Igreja",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Nm 24,2-7.15-17a",
+            "title": "Leitura do Livro dos Números",
+            "text": "Naqueles dias, 2 Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele, 3 e Balaão pronunciou seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos; 4 oráculo daquele que ouve as palavras de Deus, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 5 Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel! 6 Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas. 7 A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão\". 15 E Balaão continuou pronunciando o seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos, 16 oráculo daquele que ouve as palavras de Deus, e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 17a Eu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+            "title": "Salmo responsorial",
+            "response": "Fazei-me conhecer a vossa estrada, ó Senhor!",
+            "text": "R. Fazei-me conhecer a vossa estrada, ó Senhor! 4b Mostrai-me, ó Senhor, vossos caminhos, * c e fazei-me conhecer a vossa estrada! 5a Vossa verdade me oriente e me conduza, * b porque sois o Deus da minha salvação. R. 6 Recordai, Senhor meu Deus, vossa ternura * e a vossa compaixão que são eternas! 7b De mim lembrai-vos, porque sois misericórdia * c e sois bondade sem limites, ó Senhor! R. 8 O Senhor é piedade e retidão, * e reconduz ao bom caminho os pecadores. 9 Ele dirige os humildes na justiça, * e aos pobres ele ensina o seu caminho. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 21,23-27",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, 23 Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: \"Com que autoridade fazes estas coisas? Quem te deu tal autoridade?\" 24 Jesus respondeu-lhes: \"Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas. 25 Donde vinha o batismo de João? Do céu ou dos homens?\" Eles refletiam entre si: \"Se dissermos: 'Do céu', ele nos dirá: 'Por que não acreditastes nele?' 26 Se dissermos: 'Dos homens', temos medo do povo, pois todos têm João Batista na conta de profeta\". 27 Eles então responderam a Jesus: \"Não sabemos\". Ao que Jesus também respondeu: \"Eu também não vos direi com que autoridade faço estas coisas\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-14",
+          "collectedAt": "2026-12-09T01:19:55.598783Z",
+          "sourceHash": "sha256:72c8ed460f351f2679b5790150ad76eaa6ac77a9a401c30ea93c16f258e9caf9",
+          "contentHash": "sha256:607367bdb22fcff39286bf97830959a6a4ba9c555ae649bbd15fe3cffd072157"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/14.html",
+          "collectedAt": "2026-12-09T01:19:55.599014Z",
+          "sourceHash": "sha256:c502f1be3b6d1fa3cd5c6f83d8e0098793fbf2bbf057214e668858c949018064",
+          "contentHash": "sha256:2e2032b316109a9de804c5c8a6161f2203bfcf3f9231785f78e394e3ca047751"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "celebration": {
+        "name": "3ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Sf 3,1-2.9-13",
+            "title": "Leitura da Profecia de Sofonias",
+            "text": "Assim fala o Senhor: 1 \"Ai de ti, rebelde e desonrada, cidade desumana. 2 Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor, nem se aproximou de seu Deus. 9 Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços. 10 Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas. 11 Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias. 12 E deixarei entre vós um punhado de homens humildes e pobres\". E no nome do Senhor porá sua esperança o resto de Israel. 13 Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)",
+            "title": "Salmo responsorial",
+            "response": "Este infeliz gritou a Deus e foi ouvido.",
+            "text": "R. Este infeliz gritou a Deus e foi ouvido. 2 Bendirei o Senhor Deus em todo o tempo, * seu louvor estará sempre em minha boca. 3 Minha alma se gloria no Senhor; * que ouçam os humildes e se alegrem! R. 6 Contemplai a sua face e alegrai-vos, * e vosso rosto não se cubra de vergonha! 7 Este infeliz gritou a Deus, e foi ouvido, * e o Senhor o libertou de toda angústia. R. 17 Mas ele volta a sua face contra os maus, * para da terra apagar sua lembrança. 18 Clamam os justos, e o Senhor bondoso escuta * e de todas as angústias os liberta. R. 19 Do coração atribulado ele está perto * e conforta os de espírito abatido. 23 Mas o Senhor liberta a vida dos seus servos, * e castigado não será quem nele espera. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 21,28-32",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo: 28 \"Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: 'Filho, vai trabalhar hoje na vinha!' 29 O filho respondeu: 'Não quero'. Mas depois mudou de opinião e foi. 30 O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: `Sim, senhor, eu vou'. Mas não foi. 31 Qual dos dois fez a vontade do pai?' Os sumos sacerdotes e os anciãos do povo responderam: \"O primeiro\". Então Jesus lhes disse: \"Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus. 32 Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-15",
+          "collectedAt": "2026-12-09T01:19:56.184206Z",
+          "sourceHash": "sha256:fe627ad7b1ba8fe5502924b10250a7f7a668fcaa644633b27bb46f81f685d4b3",
+          "contentHash": "sha256:d282c12fe71f182a70282fbc45ac89c2ae8e6ae17d319d948744e58202e78516"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/15.html",
+          "collectedAt": "2026-12-09T01:19:56.184431Z",
+          "sourceHash": "sha256:f30f462c9832e85065e48ba2a218201fe77c8e6485c82ed297e1b200765f8eca",
+          "contentHash": "sha256:54b8aa9b981c456c0f778d79362df7d5ecbf33e61c1d4ef52db3108251b5152f"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "celebration": {
+        "name": "3ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Is 45,6b-8.18.21b-25",
+            "title": "Leitura do Livro do Profeta Isaías",
+            "text": "6b \"Eu sou o Senhor, não há outro, 7 eu formei a luz e criei as trevas, crio o bem-estar e as condições de mal-estar: sou o Senhor que faço todas estas coisas. 8 Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a justiça: eu, o Senhor, a criei.\" 18 Isto diz o Senhor que criou os céus, o próprio Deus que fez a terra, a conformou e consolidou; não a criou para ficar vazia, formou-a para ser habitada: \"Sou eu o Senhor, e não há outro. 21b Acaso não sou eu o Senhor? E não há deus além de mim. Não há um Deus justo, e que salve, a não ser eu. 22 Povos de todos os confins da terra, voltai-vos para mim e sereis salvos, eu sou Deus e não há outro. 23 Juro por mim mesmo: de minha boca sai o que é justo, a palavra que não volta atrás; todo joelho há de dobrar-se para mim, por mim há de jurar toda língua, 24 dizendo: Somente no Senhor residem justiça e força\". Comparecerão perante ele, envergonhados, todos os que lhe resistem; 25 no Senhor será justificada e glorificada toda a descendência de Israel. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 84(85),9ab-1O.11-12.13-14 (R. cf. Is 45,8)",
+            "title": "Salmo responsorial",
+            "response": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado!",
+            "text": "R. Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado! 9a Quero ouvir o que o Senhor irá falar:* é a paz que ele vai anunciar; b a paz para o seu povo e seus amigos,* para os que voltam ao Senhor seu coração. 10 Está perto a salvação dos que o temem,* e a glória habitará em nossa terra. R. 11 A verdade e o amor se encontrarão,* a justiça e a paz se abraçarão; 12 da terra brotará a fidelidade,* e a justiça olhará dos altos céus. R. 13 O Senhor nos dará tudo o que é bom,* e a nossa terra nos dará suas colheitas; 14 a justiça andará na sua frente* e a salvação há de seguir os passos seus. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 7,19-23",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, João convocou dois de seus discípulos, 19 e mandou-os perguntar ao Senhor: \"És tu aquele que há de vir, ou devemos esperar outro?\" 20 Eles foram ter com Jesus, e disseram: \"João Batista nos mandou a ti para perguntar: 'És tu aquele que há de vir, ou devemos esperar outro?' '' 21 Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista. 22 Então, Jesus lhes respondeu: \"Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres. 23 E feliz é aquele que não se escandaliza por causa de mim!\" Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-16",
+          "collectedAt": "2026-12-09T01:19:56.437861Z",
+          "sourceHash": "sha256:b5776deb4eb97348430eb11fbcd7eb8215edfa169e65e8d1215426b36aa7a86e",
+          "contentHash": "sha256:294c8df05c185d519f3884803086f408e28e01168566bc947e8921685d3ee10b"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/16.html",
+          "collectedAt": "2026-12-09T01:19:56.438076Z",
+          "sourceHash": "sha256:051976ad1028d32a2bb932e6d27dc2d95ba321e145cb938ac2b616591c9ae397",
+          "contentHash": "sha256:ef0e92a2c038e4f90dd1c5ca7c39ede0bf42eb1b44171c29bcbf4c64d76a331e"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "celebration": {
+        "name": "3ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Gn 49,2.8-10",
+            "title": "Leitura do Livro do Gênesis",
+            "text": "Naqueles dias, Jacó chamou seus filhos e disse: 2 \"Juntai-vos e ouvi, filhos de Jacó, ouvi Israel, vosso pai! 8 Judá, teus irmãos te louvarão; pesará tua mão sobre a nuca de teus inimigos, se prostrarão diante de ti os filhos de teu pai. 9 Judá, filhote de leão: subiste, meu filho, da pilhagem; ele se agacha e se deita como um leão, e como uma leoa; quem o despertará? 10 O cetro não será tirado de Judá, nem o bastão de comando dentre seus pés, até que venha Aquele a quem pertencem, e a quem obedecerão os povos\". Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 71(72),1-2.3-4ab.7-8.17 (R. cf. 7)",
+            "title": "Salmo responsorial",
+            "response": "Nos seus dias a justiça florirá e paz em abundância, para sempre.",
+            "text": "R. Nos seus dias a justiça florirá e paz em abundância, para sempre. 1 Dai ao Rei vossos poderes, Senhor Deus, * vossa justiça ao descendente da realeza! 2 Com justiça ele governe o vosso povo, * com equidade ele julgue os vossos pobres. R. 3 Das montanhas venha a paz a todo o povo, * e desça das colinas a justiça! 4a Este Rei defenderá os que são pobres, * 4b os filhos dos humildes salvará R. 7 Nos seus dias a justiça florirá * e grande paz, até que a lua perca o brilho! 8 De mar a mar estenderá o seu domínio, * e desde o rio até os confins de toda a terra! R. 17 Seja bendito o seu nome para sempre! * E que dure como o sol sua memória! Todos os povos serão nele abençoados, * todas as gentes cantarão o seu louvor! R"
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 1,1-17",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "1 Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão. 2 Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos. 3 Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram; 4 Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; 5 Salmon gerou Booz, cuja mãe era Raab. Booz gerou Obed, cuja mãe era Rute. Obed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias. 7 Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; 8 Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; 9 Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; 10 Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias. 11 Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia. 12 Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; 13 Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor; 14 Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud; 15 Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó. 16 Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo. 17 Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-17",
+          "collectedAt": "2026-12-09T01:19:56.699989Z",
+          "sourceHash": "sha256:897b4070d4dafb139d75fbcac2f3e2b28657b2bbd5476e4c6d21a695afe71d90",
+          "contentHash": "sha256:e2cb26ecf15b444208d614602e5753f4fd0c12e836001ec92e2f2c13f67a4f7a"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/17.html",
+          "collectedAt": "2026-12-09T01:19:56.700203Z",
+          "sourceHash": "sha256:d8605fa5e958f9de6a18f4660ca8c79e4b6396e81edbc60f7a137caa02fbe456",
+          "contentHash": "sha256:d4a2b37d0beedfc7f869af565c361e700d8729c018e7678ada364b84a583146d"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "celebration": {
+        "name": "3ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Jr 23,5-8",
+            "title": "Leitura do Livro do Profeta Jeremias",
+            "text": "5 \"Eis que virão dias, diz o Senhor, em que farei nascer um descendente de Davi; reinará como rei e será sábio, fará valer a justiça e a retidão na terra. 6 Naqueles dias, Judá será salvo e Israel viverá tranquilo; este é o nome com que o chamarão: 'Senhor, nossa Justiça'. 7 Eis que virão dias, diz o Senhor, em que já não se usará jurar 'Pela vida do Senhor que tirou os filhos de Israel do Egito' 8 — mas sim: 'Pela vida do Senhor que tirou e reconduziu os descendentes da casa de Israel desde o país do norte e todos os outros países, para onde os expulsará; eles então irão habitar em sua terra'\". Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 71(72),1-2.12-13.18-19 (R. cf. 7)",
+            "title": "Salmo responsorial",
+            "response": "Nos seus dias a justiça florirá e paz em abundância, para sempre.",
+            "text": "R. Nos seus dias a justiça florirá e paz em abundância, para sempre. 1 Dai ao Rei vossos poderes, Senhor Deus, * vossa justiça ao descendente da realeza! 2 Com justiça ele governe o vosso povo, * com equidade ele julgue os vossos pobres. R. 12 Libertará o indigente que suplica, * e o pobre ao qual ninguém quer ajudar. 13 Terá pena do indigente e do infeliz, * e a vida dos humildes salvará. R. 18 Bendito seja o Senhor Deus de Israel, * porque só ele realiza maravilhas! 19 Bendito seja o seu nome glorioso! * Bendito seja eternamente! Amém, amém! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 1,18-24",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "18 A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19 José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria, em segredo. 20 Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: \"José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21 Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados\". 22 Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23 \"Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco\". 24 Quando acordou, José fez conforme o anjo do Senhor havia mandado, e aceitou sua esposa. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-18",
+          "collectedAt": "2026-12-09T01:19:56.982296Z",
+          "sourceHash": "sha256:ceb5baf2746b893d68d6dab98d5c164a45dc3a0ae61803bdd349607bc4d9a91d",
+          "contentHash": "sha256:3d1f528b2b4c5758e207733361972a787fd56255e12e5f5e10e94568ceefbf62"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/18.html",
+          "collectedAt": "2026-12-09T01:19:56.982515Z",
+          "sourceHash": "sha256:5205dd500094589c4dc11d8f733d390efb0f8e1fd51b20fbd787127689aab720",
+          "contentHash": "sha256:5f63bccd87c7de957ed204a109f6cd066a5f1bcfc23e9aba881d4c8fa1b107ea"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "celebration": {
+        "name": "3ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 3
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Jz 13,2-7.24-25a",
+            "title": "Leitura do Livro dos Juízes",
+            "text": "Naqueles dias, 2 havia um homem de Saraá, da tribo de Dã, chamado Manué, cuja mulher era estéril. 3 O anjo do Senhor apareceu à mulher e disse-lhe: \"Tu és estéril e não tiveste filhos, mas conceberás e darás à luz um filho. 4 Toma cuidado de não beberes vinho nem licor, de não comeres coisa alguma impura, 5 pois conceberás e darás à luz um filho. Sua cabeça não será tocada por navalha, porque ele será consagrado ao Senhor desde o ventre materno, e começará a libertar Israel das mãos dos filisteus\". 6 A mulher foi dizer ao seu marido: \"Veio visitar-me um homem de Deus, cujo aspecto era terrível como o de um anjo do Senhor. Não lhe perguntei de onde vinha nem ele me revelou o seu nome. 7 Ele disse-me: 'Conceberás e darás à luz um filho. De hoje em diante, toma cuidado para não beberes vinho nem licor, e não comeres nada de impuro, pois o menino será consagrado a Deus, desde o ventre materno até ao dia da sua morte' \". 24 Ela deu à luz um filho e deu-lhe o nome de Sansão. O menino cresceu e o Senhor o abençoou. 25a O espírito do Senhor começou a agir nele no Campo de Dã. Palavra do Senhor. </div"
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 70(71),3-4a.5-6ab.16-17 (R. cf. 8a)",
+            "title": "Salmo responsorial",
+            "response": "Minha boca se encha de louvor, para que eu cante vossa glória.",
+            "text": "R. Minha boca se encha de louvor, para que eu cante vossa glória. 3 Sede uma rocha protetora para mim, * um abrigo bem seguro que me salve! Porque sois a minha força e meu amparo,† o meu refúgio, proteção e segurança!* 4a Libertai-me, ó meu Deus, das mãos do ímpio R. 5 Porque sois, ó Senhor Deus, minha esperança, * em vós confio desde a minha juventude! 6a Sois meu apoio desde antes que eu nascesse, * b desde o seio maternal, o meu amparo R. 16 Cantarei vossos portentos, ó Senhor, * lembrarei vossa justiça sem igual! 17 Vós me ensinastes desde a minha juventude, * e até hoje canto as vossas maravilhas. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 1,5-25",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "5 Nos dias de Herodes, rei da Judeia, vivia um sacerdote chamado Zacarias, do grupo de Abia. Sua esposa era descendente de Aarão e chamava-se Isabel. 6 Ambos eram justos diante de Deus e obedeciam fielmente a todos os mandamentos e ordens do Senhor. 7 Não tinham filhos, porque Isabel era estéril, e os dois já eram de idade avançada. 8 Em certa ocasião, Zacarias estava exercendo as funções sacerdotais no Templo, pois era a vez do seu grupo. 9 Conforme o costume dos sacerdotes, ele foi sorteado para entrar no Santuário, e fazer a oferta do incenso. 10 Toda a assembleia do povo estava do lado de fora rezando, enquanto o incenso estava sendo oferecido. 11 Então apareceu-lhe o anjo do Senhor, de pé, à direita do altar do incenso. 12 Ao vê-lo, Zacarias ficou perturbado e o temor apoderou-se dele. 13 Mas o anjo disse: \"Não tenhas medo, Zacarias, porque Deus ouviu tua súplica. Tua esposa, Isabel, vai ter um filho, e tu lhe darás o nome de João. 14 Tu ficarás alegre e feliz, e muita gente se alegrará com o nascimento do menino, 15 porque ele vai ser grande diante do Senhor. Não beberá vinho nem bebida fermentada e, desde o ventre materno, ficará repleto do Espírito Santo. 16 Ele reconduzirá muitos do povo de Israel ao Senhor seu Deus. 17 E há de caminhar à frente deles, com o espírito e o poder de Elias, a fim de converter os corações dos pais aos filhos, e os rebeldes à sabedoria dos justos, preparando para o Senhor um povo bem disposto\". 18 Então Zacarias perguntou ao anjo: \"Como terei certeza disto? Sou velho e minha mulher é de idade avançada\". 19 O anjo respondeu-lhe: \"Eu sou Gabriel. Estou sempre na presença de Deus, e fui enviado para dar-te esta boa notícia. 20 Eis que ficarás mudo e não poderás falar, até ao dia em que essas coisas acontecerem, porque tu não acreditaste nas minhas palavras, que hão de se cumprir no tempo certo\". 21 O povo estava esperando Zacarias, e admirava-se com a sua demora no Santuário. 22 Quando saiu, não podia falar-lhes. E compreenderam que ele tinha tido uma visão no Santuário. Zacarias falava com sinais e continuava mudo. 23 Depois que terminou seus dias de serviço no Santuário, Zacarias voltou para casa. 24 Algum tempo depois, sua esposa Isabel ficou grávida, e escondeu-se durante cinco meses. 25 Ela dizia: \"Eis o que o Senhor fez por mim, nos dias em que ele se dignou tirar-me da humilhação pública!\" Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-19",
+          "collectedAt": "2026-12-09T01:19:57.323891Z",
+          "sourceHash": "sha256:cf59ba2bf457bc7a5fd23f78cafdcf253a38e9bfcfa13542153b17a2a90f9910",
+          "contentHash": "sha256:db32482362739f4958b01c2169e08fdd70cd11611f824c9974389f5b68c80001"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/19.html",
+          "collectedAt": "2026-12-09T01:19:57.324148Z",
+          "sourceHash": "sha256:8c5a5aeaa716e376cbc41c467a8a601a96eb44602e94a4897410b0f5b6173356",
+          "contentHash": "sha256:d2cf7c393bc75f7a263960261c8079dbf3c36e87a29be68a418a2fe04f976771"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "GOSPEL_REFERENCE_MISMATCH: CNBB=Lc 1,5-25 Vatican=Lc 1,5-255"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "celebration": {
+        "name": "4º Domingo do Advento",
+        "type": "SUNDAY",
+        "liturgicalColor": "PURPLE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 4,
+        "liturgicalYear": "B"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "2Sm 7,1-5.8b-12.14a.16",
+            "title": "Leitura do Segundo Livro de Samuel",
+            "text": "1 Tendo-se o rei Davi instalado já em sua casa e tendo-lhe o Senhor dado a paz, livrando-o de todos os seus inimigos, 2 ele disse ao profeta Natã: \"Vê: eu resido num palácio de cedro, e a arca de Deus está alojada numa tenda!\" 3 Natã respondeu ao rei: \"Vai e faze tudo o que diz o teu coração, pois o Senhor está contigo\". 4 Mas, nessa mesma noite, a palavra do Senhor foi dirigida a Natã nestes termos: 5 \"Vai dizer ao meu servo Davi: 'Assim fala o Senhor: Porventura és tu que me construirás uma casa para eu habitar? 8b Fui eu que te tirei do pastoreio, do meio das ovelhas, para que fosses o chefe do meu povo, Israel. 9 Estive contigo em toda a parte por onde andaste, e exterminei diante de ti todos os teus inimigos, fazendo o teu nome tão célebre como o dos homens mais famosos da terra. 10 Vou preparar um lugar para o meu povo, Israel: eu o implantarei, de modo que possa morar lá sem jamais ser inquietado. Os homens violentos não tornarão a oprimi-lo como outrora, 11 no tempo em que eu estabelecia juízes sobre o meu povo, Israel. Concedo-te uma vida tranquila, livrando-te de todos os teus inimigos. E o Senhor te anuncia que te fará uma casa. 12 Quando chegar o fim dos teus dias e repousares com teus pais, então, suscitarei, depois de ti, um filho teu, e confirmarei a sua realeza. 14a Eu serei para ele um pai e ele será para mim um filho. 16 Tua casa e teu reino serão estáveis para sempre diante de mim, e teu trono será firme para sempre\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 88(89),2-3.4-5.27.29 (R. 2a)",
+            "title": "Salmo responsorial",
+            "response": "Ó Senhor, eu cantarei eternamente o vosso amor!",
+            "text": "R. Ó Senhor, eu cantarei eternamente o vosso amor! 2 Ó Senhor, eu cantarei eternamente o vosso amor, * de geração em geração eu cantarei vossa verdade! 3 Porque dissestes: \"O amor é garantido para sempre!\" * E a vossa lealdade é tão firme como os céus. R. 4 \"Eu firmei uma Aliança com meu servo, meu eleito, * e eu fiz um juramento a Davi, meu servidor. 5 Para sempre, no teu trono, firmarei tua linhagem, * de geração em geração garantirei o teu reinado! R. 27 Ele, então, me invocará: † 'Ó Senhor, vós sois meu Pai, sois meu Deus, * sois meu Rochedo onde encontro a salvação!' 29 Guardarei eternamente para ele a minha graça * e com ele firmarei minha Aliança indissolúvel\". R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "Rm 16,25-27",
+            "title": "Leitura da Carta de São Paulo aos Romanos",
+            "text": "Irmãos: 25 Glória seja dada àquele que tem o poder de vos confirmar na fidelidade ao meu evangelho e à pregação de Jesus Cristo, de acordo com a revelação do mistério mantido em sigilo desde sempre. 26 Agora este mistério foi manifestado e, mediante as Escrituras proféticas, conforme determinação do Deus eterno, foi levado ao conhecimento de todas as nações, para trazê-las à obediência da fé. 27 A ele, o único Deus, o sábio, por meio de Jesus Cristo, a glória, pelos séculos dos séculos. Amém! Palavra do Senhor"
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 1,26-38",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 26 o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27 a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da virgem era Maria 28 O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\" 29 Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30 O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31 Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32 Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33 Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\". 34 Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\" 35 O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36 Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37 porque para Deus nada é impossível\". 38 Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-20",
+          "collectedAt": "2026-12-09T01:19:57.448928Z",
+          "sourceHash": "sha256:4147cb053674bfc7c8b8ec38beafe0704ab542410f34638d64f1549cf10b5983",
+          "contentHash": "sha256:6eba478b00c33701ecadf5d96fa33f220ec80ac98b8a8e2c4e5b60b98440aaef"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/20.html",
+          "collectedAt": "2026-12-09T01:19:57.449198Z",
+          "sourceHash": "sha256:df70dc69b1618bb9278e2141da6db6498ce67946b89bf8b84f91115088590620",
+          "contentHash": "sha256:27eec0cf3a443caae3743a7603043f6698290a06df5ade1d25c0a0a30ab52279"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "celebration": {
+        "name": "4ª Semana do Advento",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo do Advento",
+        "week": 4
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "title": "Leitura do Cântico dos Cânticos",
+            "options": [
+              {
+                "type": "FIRST_READING",
+                "reference": "Ct 2,8-14",
+                "title": "Leitura do Cântico dos Cânticos",
+                "text": "8 É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9 O meu amado parece uma gazela, ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10 O meu amado me fala dizendo: \"Levanta-te, minha amada, minha rola, formosa minha, e vem! 11 O inverno já passou, as chuvas pararam e já se foram. 12 No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13 Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14 Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante\". Palavra do Senhor. Ou: O rei de Israel, o Senhor, está no meio de ti. Leitura da Profecia de Sofonias 3,14-18a 14 Canta de alegria, cidade de Sião; rejubila, povo de Israel! Alegra-te e exulta de todo o coração, cidade de Jerusalém! 15 O Senhor revogou a sentença contra ti, afastou teus inimigos; o rei de Israel é o Senhor, ele está no meio de ti, nunca mais temerás o mal. 16 Naquele dia, se dirá a Jerusalém: \"Não temas, Sião, não te deixes levar pelo desânimo! 17 O Senhor, teu Deus, está no meio de ti, o valente guerreiro que te salva; ele exultará de alegria por ti, movido por amor; exultará por ti, entre louvores 18a como nos dias de festa\". Palavra do Senhor. </div"
+              },
+              {
+                "type": "FIRST_READING",
+                "reference": "Sf 3,14-18a"
+              }
+            ]
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 32(33),2-3.11-12.20-21 (R. 1a e 3a)",
+            "title": "Salmo responsorial",
+            "response": "Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!",
+            "text": "R. Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo! 2 Dai graças ao Senhor ao som da harpa, * na lira de dez cordas celebrai-o! 3 Cantai para o Senhor um canto novo, * com arte sustentai a louvação! R. 11 Mas os desígnios do Senhor são para sempre, † e os pensamentos que ele traz no coração, * de geração em geração, vão perdurar. 12 Feliz o povo cujo Deus é o Senhor, * e a nação que escolheu por sua herança! R. 20 No Senhor nós esperamos confiantes, * porque ele é nosso auxílio e proteção! 21 Por isso o nosso coração se alegra nele, * seu santo nome é nossa única esperança. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 1,39-45",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "39 Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40 Entrou na casa de Zacarias e cumprimentou Isabel. 41 Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42 Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43 Como posso merecer que a mãe do meu Senhor me venha visitar? 44 Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45 Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-12-21",
+          "collectedAt": "2026-12-09T01:19:57.767149Z",
+          "sourceHash": "sha256:c8d3fc304bf32a03d788f16292eb0853e328a347b79bbed428110632bbb7b5a6",
+          "contentHash": "sha256:98fdc57e7e94eb623a7d8f2767759f6e90fa9aedd5c36c5758ab44c25ed2dbc0"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/21.html",
+          "collectedAt": "2026-12-09T01:19:57.767374Z",
+          "sourceHash": "sha256:a422147c7c99551b1035a9cc49ebac83a073247fa75b6180218c15dee23564a3",
+          "contentHash": "sha256:1f585cf079784151c84db1af83fae5e31c65b1dbaff593d068dc3c7f45535500"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    }
+  ]
+}

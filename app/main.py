@@ -6,8 +6,11 @@ Cron triggers it weekly: 0 3 * * 0  (Sunday 03:00)
 Java analogy: Spring Boot CommandLineRunner / main() - no web server, just a job.
 """
 
+import argparse
 import os
-from datetime import date, timedelta, timezone, datetime
+from datetime import date, timedelta
+import json
+import logging
 
 import httpx
 
@@ -18,25 +21,93 @@ from app.sources.cnbb import CnbbSource
 from app.sources.vatican import VaticanSource
 
 
-def main() -> None:
-    """Main job: read env, scrape 14 days, POST to Spring."""
+def main(
+    *,
+    dry_run: bool = False,
+    start_date: date | None = None,
+    days_ahead: int | None = None,
+) -> None:
+    """Scrape a period and either print it or POST it to Spring."""
     # Config from .env / env vars (see .env.example)
     import_url = os.getenv("LITURGY_IMPORT_URL", "http://localhost:8080/internal/v1/liturgy/import")
-    import_token = os.getenv("LITURGY_IMPORT_TOKEN", "change-me")
-    days_ahead = int(os.getenv("SCRAPER_DAYS_AHEAD", "14"))
+    import_token = os.getenv("LITURGY_IMPORT_TOKEN", "")
+    configured_days = (
+        days_ahead
+        if days_ahead is not None
+        else int(os.getenv("SCRAPER_DAYS_AHEAD", "14"))
+    )
     timeout = int(os.getenv("HTTP_TIMEOUT_SECONDS", "30"))
+    if configured_days < 1:
+        raise ValueError("days must be at least 1")
+    if timeout < 1:
+        raise ValueError("HTTP_TIMEOUT_SECONDS must be at least 1")
+    if not dry_run and (not import_token or import_token == "change-me"):
+        raise ValueError("LITURGY_IMPORT_TOKEN must be configured")
 
-    # TODO:
-    # 1. Create httpx.Client(timeout=timeout)
-    # 2. Instantiate sources + parsers
-    # 3. Create ScraperService
-    # 4. Calculate period: today -> today + days_ahead
-    # 5. batch = service.scrape_period(start, end)
-    # 6. result = service.send_to_spring(batch, import_url, import_token)
-    # 7. print(result), handle errors, exit code 0/1
+    with httpx.Client(
+        timeout=timeout,
+        follow_redirects=True,
+        headers={"User-Agent": "LiturgyScraper/0.1.0 (+https://liturgiadiaria.edicoescnbb.com.br/)"},
+    ) as client:
+        service = ScraperService(
+            CnbbSource(client),
+            VaticanSource(client),
+            CnbbParser(),
+            VaticanParser(),
+            http_client=client,
+        )
+        start = start_date or date.today()
+        end = start + timedelta(days=configured_days - 1)
+        batch = service.scrape_period(start, end)
+        if not batch.days:
+            raise RuntimeError("scraping produced no importable days; batch was not sent")
+        if dry_run:
+            output = batch.model_dump_json(
+                by_alias=True,
+                exclude_none=True,
+                indent=2,
+            )
+        else:
+            result = service.send_to_spring(batch, import_url, import_token)
+            output = json.dumps(result, ensure_ascii=False, sort_keys=True)
 
-    raise NotImplementedError
+    print(output)
+
+
+def parse_args() -> argparse.Namespace:
+    """Parse command-line options for production and read-only runs."""
+    parser = argparse.ArgumentParser(description="Fetch and validate daily liturgies")
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="print the batch JSON without requiring a token or calling Spring",
+    )
+    parser.add_argument(
+        "--start-date",
+        type=date.fromisoformat,
+        help="first date to scrape in YYYY-MM-DD format (default: today)",
+    )
+    parser.add_argument(
+        "--days",
+        type=int,
+        dest="days_ahead",
+        help="number of consecutive days to scrape (default: SCRAPER_DAYS_AHEAD or 14)",
+    )
+    return parser.parse_args()
 
 
 if __name__ == "__main__":
-    main()
+    logging.basicConfig(
+        level=os.getenv("LOG_LEVEL", "INFO").upper(),
+        format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+    )
+    try:
+        args = parse_args()
+        main(
+            dry_run=args.dry_run,
+            start_date=args.start_date,
+            days_ahead=args.days_ahead,
+        )
+    except Exception:
+        logging.exception("Liturgy scraper failed")
+        raise SystemExit(1)

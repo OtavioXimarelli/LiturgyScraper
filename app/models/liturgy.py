@@ -9,7 +9,7 @@ Spec: "Welcome to Markdown.md" §9-§13, §19, §23.
 from datetime import date, datetime
 from enum import Enum
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 from pydantic.alias_generators import to_camel
 
 
@@ -83,6 +83,18 @@ class Reading(CamelModel):
     text: str | None = None
     options: list["Reading"] | None = None  # forward reference
 
+    @model_validator(mode="after")
+    def validate_alternatives(self) -> "Reading":
+        """Keep normal readings and groups of alternative readings distinct."""
+        if self.options is not None:
+            if not self.options:
+                raise ValueError("options must contain at least one reading")
+            if self.text is not None:
+                raise ValueError("a reading cannot contain both text and options")
+            if any(option.type != self.type for option in self.options):
+                raise ValueError("all options must have the same reading type")
+        return self
+
 
 class Celebration(CamelModel):
     """What is celebrated on the day."""
@@ -125,7 +137,7 @@ class Validation(CamelModel):
 
     status: ValidationStatus
     sources_compared: int
-    warnings: list[str] = []  # or Field(default_factory=list)
+    warnings: list[str] = Field(default_factory=list)
 
 
 class Period(CamelModel):

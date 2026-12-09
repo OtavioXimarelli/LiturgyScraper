@@ -1,0 +1,835 @@
+{
+  "schemaVersion": "1.0",
+  "scraperVersion": "0.1.0",
+  "scrapedAt": "2026-11-12T03:57:31.889193Z",
+  "period": {
+    "from": "2026-11-12",
+    "to": "2026-11-25"
+  },
+  "days": [
+    {
+      "date": "2026-11-12",
+      "celebration": {
+        "name": "São Josafá, bispo e mártir",
+        "type": "MEMORIAL",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Fm 1,7-20",
+            "title": "Leitura da Carta de São Paulo a Filêmon",
+            "text": "Caríssimo, 7 grande alegria e consolo tive por causa de tua caridade. Os corações dos santos foram reanimados por ti, irmão. 8 Por este motivo, se bem que tenha plena autoridade em Cristo para prescrever-te tua obrigação, 9 prefiro fazer apenas um apelo à tua caridade. Eu, Paulo, velho como estou e agora também prisioneiro de Cristo Jesus, 10 faço-te um pedido em favor do meu filho que fiz nascer para Cristo na prisão, Onésimo. 11 Antes, ele era inútil para ti; agora, ele é valioso para ti e para mim. 12 Eu o estou mandando de volta para ti. Ele é como se fosse o meu próprio coração. 13 Gostaria de tê-lo comigo, a fim de que fosse teu representante para cuidar de mim nesta prisão, que eu devo ao evangelho. 14 Mas, eu não quis fazer nada sem o teu parecer, para que a tua bondade não seja forçada, mas espontânea. 15 Se ele te foi retirado por algum tempo, talvez seja para que o tenhas de volta para sempre, 16 já não como escravo, mas, muito mais do que isso, como um irmão querido, muitíssimo querido para mim quanto mais ele o for para ti, tanto como pessoa humana quanto como irmão no Senhor. 17 Assim, se estás em comunhão de fé comigo, recebe-o como se fosse a mim mesmo. 18 Se em alguma coisa te prejudicou ou se alguma coisa te deve, põe em minha conta. 19 Eu, Paulo, de meu punho o escrevo; eu o pagarei, para não dizer que tu mesmo me deves a própria vida. 20 Sim, irmão, deixa que eu te explore no Senhor. Conforta em Cristo meu coração. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 145(146),7.8-9a.9bc-10 (R. 5a)",
+            "title": "Salmo responsorial",
+            "response": "Feliz quem se apoia no Deus de Jacó! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Feliz quem se apoia no Deus de Jacó! Ou: Aleluia, Aleluia, Aleluia 7 O Senhor faz justiça aos que são oprimidos; † ele dá alimento aos famintos, * é o Senhor quem liberta os cativos. R. 8 O Senhor abre os olhos aos cegos, + o Senhor faz erguer-se o caído, * o Senhor ama aquele que é justo. 9a É o Senhor quem protege o estrangeiro; R. b É ele quem ampara a viúva e o órfão, * c mas confunde os caminhos dos maus. 10 O Senhor reinará para sempre! † Ó Sião, o teu Deus reinará * para sempre e por todos os séculos! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 17,20-25",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 20 os fariseus perguntaram a Jesus sobre o momento em que chegaria o Reino de Deus. Jesus respondeu: \"O Reino de Deus não vem ostensivamente. 21 Nem se poderá dizer: 'Está aqui' ou 'Está ali', porque o Reino de Deus está entre vós\". 22 E Jesus disse aos discípulos: \"Dias virão em que desejareis ver um só dia do Filho do Homem e não podereis ver. 23 As pessoas vos dirão: 'Ele está ali' ou 'Ele está aqui'. Não deveis ir, nem correr atrás. 24 Pois, como o relâmpago brilha de um lado até ao outro do céu, assim também será o Filho do Homem, no seu dia. 25 Antes, porém, ele deverá sofrer muito e ser rejeitado por esta geração\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-12",
+          "collectedAt": "2026-11-12T03:57:27.890784Z",
+          "sourceHash": "sha256:4ec2b0446e3b5e3b7222626c81eef2e17e2d2a09563b8aea396f6bc391f80ed2",
+          "contentHash": "sha256:7f1bb8fcb2cf87e3da3a0d3115031851ee27db6c0e3966ad28444806a8876dcb"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/12.html",
+          "collectedAt": "2026-11-12T03:57:27.890903Z",
+          "sourceHash": "sha256:6ba7e87165440d10b3b419cf56958712973ac9acea95d0a5f99d8c61fb51d577",
+          "contentHash": "sha256:2ed9bcf36befed28baeb7cdcf88ada01935dc3f4e737249e493959bc8b912e36"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "celebration": {
+        "name": "32ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "2Jo 1,4-9",
+            "title": "Leitura da Segunda Carta de São João",
+            "text": "4 Muito me alegrei, Senhora, por ter encontrado alguns dos teus filhos que caminham conforme a verdade, segundo o mandamento que recebemos do Pai. 5 E agora, Senhora, eu te peço - não que te esteja escrevendo a respeito de um novo mandamento, pois trata-se daquele que temos desde o princípio - : amemo-nos uns aos outros. 6 E amar consiste no seguinte: em viver conforme os seus mandamentos. Este é o mandamento que ouvistes desde o início para guiar o vosso proceder. 7 Acontece que se espalharam pelo mundo muitos sedutores, que não confessam a Jesus Cristo encarnado. Está aí o Sedutor, o Anticristo. 8 Tomai cuidado, se não quereis perder o fruto do vosso trabalho, mas sim, receber a plena recompensa. 9 Todo o que não permanece na doutrina de Cristo, mas passa além, não possui a Deus. Aquele que permanece na doutrina é o que possui o Pai e o Filho. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 118(119),1.2.10.11.17.18 (R. 1b)",
+            "title": "Salmo responsorial",
+            "response": "Feliz é quem na lei do Senhor Deus vai progredindo!",
+            "text": "R. Feliz é quem na lei do Senhor Deus vai progredindo! 1 Feliz o homem sem pecado em seu caminho, * que na lei do Senhor Deus vai progredindo! R. 2 Feliz o homem que observa seus preceitos, * e de todo o coração procura a Deus! R. 10 De todo o coração eu vos procuro, * não deixeis que eu abandone a vossa lei! R. 11 Conservei no coração vossas palavras, * a fim de que eu não peque contra vós. R. 17 Sede bom com vosso servo, e viverei, * e guardarei vossa palavra, ó Senhor. R. 18 Abri meus olhos, e então contemplarei * as maravilhas que encerra a vossa lei! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 17,26-37",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, disse Jesus aos seus discípulos: 26 \"Como aconteceu nos dias de Noé, assim também acontecerá nos dias do Filho do Homem. 27 Eles comiam, bebiam, casavam-se e se davam em casamento, até ao dia em que Noé entrou na arca. Então chegou o dilúvio e fez morrer todos eles. 28 Acontecerá como nos dias de Ló: comiam e bebiam, compravam e vendiam, plantavam e construíam. 29 Mas no dia em que Ló saiu de Sodoma, Deus fez chover fogo e enxofre do céu e fez morrer todos. 30 O mesmo acontecerá no dia em que o Filho do Homem for revelado. 31 Nesse dia, quem estiver no terraço, não desça para apanhar os bens que estão em sua casa. E quem estiver nos campos não volte para trás. 32 Lembrai-vos da mulher de Ló. 33 Quem procura ganhar a sua vida, vai perdê-la; e quem a perde, vai conservá-la. 34 Eu vos digo: nessa noite, dois estarão numa cama; um será tomado e o outro será deixado. 35 Duas mulheres estarão moendo juntas; uma será tomada e a outra será deixada. 36 Dois homens estarão no campo; um será levado e o outro será deixado\". 37 Os discípulos perguntaram: \"Senhor, onde acontecerá isso?\" Jesus respondeu: \"Onde estiver o cadáver, aí se reunirão os abutres\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-13",
+          "collectedAt": "2026-11-12T03:57:27.958191Z",
+          "sourceHash": "sha256:0c7428f16a4690eb8d4f438001f238c123b2c3772a3155f5ad90ad03d3d349ce",
+          "contentHash": "sha256:84b5d8536c81336fe5b6e613403650151649cd056d0825bd3a9f64eead62fbdc"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/13.html",
+          "collectedAt": "2026-11-12T03:57:27.958282Z",
+          "sourceHash": "sha256:8bb3638f4c8a351e92074695db87ebe0189999b1eb21d76aa7450e7fb4727f10",
+          "contentHash": "sha256:e63014a4e97beb3e2ebe7721d688d60ace1474d026d97663893cbeab4c24699e"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "celebration": {
+        "name": "32ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 32
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "3Jo 1,5-8",
+            "title": "Leitura da Terceira Carta de São João",
+            "text": "5 Caríssimo Gaio, é muito leal o teu proceder, agindo assim com teus irmãos, ainda que estrangeiros. 6 Eles deram testemunho da tua caridade diante da Igreja. Farás bem em provê-los para a viagem de um modo digno de Deus. 7 Pois, por amor do Nome, eles empreenderam a viagem, sem aceitar nada da parte dos pagãos. 8 A nós, portanto, cabe acolhê-los, para sermos cooperadores da Verdade. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 111(112),1-2.3-4.5-6 (R. 1)",
+            "title": "Salmo responsorial",
+            "response": "Feliz aquele que respeita o Senhor! Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Feliz aquele que respeita o Senhor! Ou: Aleluia, Aleluia, Aleluia 1 Feliz o homem que respeita o Senhor * e que ama com carinho a sua lei! 2 Sua descendência será forte sobre a terra, * abençoada a geração dos homens retos! R. 3 Haverá glória e riqueza em sua casa, * e permanece para sempre o bem que fez. 4 Ele é correto, generoso e compassivo, * como luz brilha nas trevas para os justos. R. 5 Feliz o homem caridoso e prestativo, * que resolve seus negócios com justiça. 6 Porque jamais vacilará o homem reto, * sua lembrança permanece eternamente! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 18,1-8",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 1 Jesus contou aos discípulos uma parábola, para mostrar-lhes a necessidade de rezar sempre, e nunca desistir, dizendo: 2 \"Numa cidade havia um juiz que não temia a Deus, e não respeitava homem algum. 3 Na mesma cidade havia uma viúva, que vinha à procura do juiz, pedindo: 'Faze-me justiça contra o meu adversário!' 4 Durante muito tempo, o juiz se recusou. Por fim, ele pensou: 'Eu não temo a Deus, e não respeito homem algum. 5 Mas esta viúva já me está aborrecendo. Vou fazer-lhe justiça, para que ela não venha a agredir-me!' '' 6 E o Senhor acrescentou: \"Escutai o que diz este juiz injusto. 7 E Deus, não fará justiça aos seus escolhidos, que dia e noite gritam por ele? Será que vai fazê-los esperar? 8 Eu vos digo que Deus lhes fará justiça bem depressa. Mas o Filho do homem, quando vier, será que ainda vai encontrar fé sobre a terra?\" Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-14",
+          "collectedAt": "2026-11-12T03:57:28.225892Z",
+          "sourceHash": "sha256:b1a029c67065878390ce7299c024f1769cb78b3d3b60505e44f3ba7f66188d45",
+          "contentHash": "sha256:f92ce2029522a6c9c6e6ebf98329b25a6d6e4dedf8c54fd67bd7169bfcf79b11"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/14.html",
+          "collectedAt": "2026-11-12T03:57:28.225966Z",
+          "sourceHash": "sha256:42b1bce97d43326e07fc19108eb973b2aab023ffa2cad997889ca00eb6061f58",
+          "contentHash": "sha256:1468cdb1749bc5a4497152b4e8d3b40f651c49e6682f4f5715341bc69ecbb16f"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "celebration": {
+        "name": "33º Domingo do Tempo Comum",
+        "type": "SUNDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33,
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Pr 31,10-13.19-20.30-31",
+            "title": "Leitura do Livro dos Provérbios",
+            "text": "10 Uma mulher forte, quem a encontrará? Ela vale muito mais do que as joias. 11 Seu marido confia nela plenamente, e não terá falta de recursos. 12 Ela lhe dá só alegria e nenhum desgosto, todos os dias de sua vida. 13 Procura lã e linho, e com habilidade trabalham as suas mãos. 19 Estende a mão para a roca, e seus dedos seguram o fuso. 20 Abre suas mãos ao necessitado e estende suas mãos ao pobre. 30 O encanto é enganador e a beleza é passageira; a mulher que teme ao Senhor, essa sim, merece louvor. 31 Proclamem o êxito de suas mãos, e na praça louvem-na as suas obras! Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 127(128),1-2.3.4-5ab (R. cf. 1a)",
+            "title": "Salmo responsorial",
+            "response": "Felizes os que temem o Senhor e trilham seus caminhos!",
+            "text": "R. Felizes os que temem o Senhor e trilham seus caminhos! 1 Feliz és tu, se temes o Senhor * e trilhas seus caminhos! 2 Do trabalho de tuas mãos hás de viver, * serás feliz, tudo irá bem! R. 3 A tua esposa é uma videira bem fecunda * no coração da tua casa; os teus filhos são rebentos de oliveira * ao redor de tua mesa. R. 4 Será assim abençoado todo homem * que teme o Senhor. 5 O Senhor te abençoe de Sião, * cada dia de tua vida. R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "1Ts 5,1-6",
+            "title": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+            "text": "1 Quanto ao tempo e à hora, meus irmãos, não há por que vos escrever. 2 Vós mesmos sabeis perfeitamente que o dia do Senhor virá como ladrão, de noite. 3 Quando as pessoas disserem: \"Paz e segurança!\", então de repente sobrevirá a destruição, como as dores de parto sobre a mulher grávida. E não poderão escapar. 4 Mas vós, meus irmãos, não estais nas trevas, de modo que esse dia vos surpreenda como um ladrão. 5 Todos vós sois filhos da luz e filhos do dia. Não somos da noite, nem das trevas. 6 Portanto, não durmamos, como os outros, mas sejamos vigilantes e sóbrios. Palavra do Senhor."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-15",
+          "collectedAt": "2026-11-12T03:57:28.510631Z",
+          "sourceHash": "sha256:5193d6c996d9881090237e1256ab9899468e2d3e34146355ef00160d09edca49",
+          "contentHash": "sha256:4ed59ed3b7c8430b94cad7eed003c4c2e154c3416dad91182455e838b6700ccc"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/15.html",
+          "collectedAt": "2026-11-12T03:57:28.510804Z",
+          "sourceHash": "sha256:28e3401d6fa96a9a217aa2a917becd840e78bb858749ca882d1504fd4d97916a",
+          "contentHash": "sha256:feccb5bcd5fb294c3c12f800a5b08fe2a87398a054f1e0e07969e06b38e80a7b"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "GOSPEL_MISSING_IN_CNBB"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "celebration": {
+        "name": "33ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 1,1-4.2,1-5a",
+            "title": "Início do Livro do Apocalipse de São João",
+            "text": "1 Revelação que Deus confiou a Jesus Cristo, para que mostre aos seus servos as coisas que devem acontecer em breve. Jesus as deu a conhecer, através do seu anjo, ao seu servo João. 2 Este dá testemunho que tudo quanto viu é palavra de Deus e testemunho de Jesus Cristo. 3 Feliz aquele que lê e aqueles que escutam as palavras desta profecia e também praticam o que nela está escrito. Pois o momento está chegando. 4 João às sete Igrejas que estão na região da Ásia: A vós, graça e paz, da parte daquele que é, que era e que vem; da parte dos sete espíritos que estão diante do trono de Deus. 2,1 Ouvi o Senhor que me dizia: Escreve ao anjo da Igreja que está em Éfeso: Assim fala aquele que tem na mão direita as sete estrelas, aquele que está andando no meio dos sete candelabros de ouro: 2 Conheço a tua conduta, o teu esforço e a tua perseverança. Sei que não suportas os maus. Colocaste à prova alguns que se diziam apóstolos e descobriste que não eram apóstolos, mas mentirosos. 3 És perseverante. Sofreste por causa do meu nome e não desanimaste. 4 Todavia, há uma coisa que eu reprovo: abandonaste o teu primeiro amor. 5a Lembra-te de onde caíste! Converte-te e volta à tua prática inicial. Se, pelo contrário, não te converteres, virei depressa e arrancarei o teu candelabro do seu lugar. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 1,1-2.3.4 e 6 (R. Ap 2,7b)",
+            "title": "Salmo responsorial",
+            "response": "Ao vencedor concederei, comer da Árvore da Vida!",
+            "text": "R. Ao vencedor concederei, comer da Árvore da Vida! 1 Feliz é todo aquele que não anda* conforme os conselhos dos perversos; que não entra no caminho dos malvados,* nem junto aos zombadores vai sentar-se; 2 mas encontra seu prazer na lei de Deus* e a medita, dia e noite, sem cessar. R. 3 Eis que ele é semelhante a uma árvore,* que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, † e jamais as suas folhas vão murchar.* Eis que tudo o que ele faz vai prosperar. R. 4 Mas bem outra é a sorte dos perversos. † Ao contrário, são iguais à palha seca* espalhada e dispersada pelo vento. 6 Pois Deus vigia o caminho dos eleitos,* mas a estrada dos malvados leva à morte. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 18,35-43",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "35 Quando Jesus se aproximava de Jericó, um cego estava sentado à beira do caminho, pedindo esmolas. 36 Ouvindo a multidão passar, ele perguntou o que estava acontecendo. 37 Disseram-lhe que Jesus Nazareno estava passando por ali. 38 Então o cego gritou: \"Jesus, filho de Davi, tem piedade de mim!\" 39 As pessoas que iam na frente mandavam que ele ficasse calado. Mas ele gritava mais ainda: \"Filho de Davi, tem piedade de mim!\" 40 Jesus parou e mandou que levassem o cego até ele. Quando o cego chegou perto, Jesus perguntou: 41 \"O que queres que eu faça por ti?\" O cego respondeu: \"Senhor, eu quero enxergar de novo\". 42 Jesus disse: \"Enxerga, pois, de novo. A tua fé te salvou.\" 43 No mesmo instante, o cego começou a ver de novo e seguia Jesus, glorificando a Deus. Vendo isso, todo o povo deu louvores a Deus. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-16",
+          "collectedAt": "2026-11-12T03:57:29.098104Z",
+          "sourceHash": "sha256:f23b863b144c0835a665249ebd881d89c3c9e13105b93026fa38f2f461a87e80",
+          "contentHash": "sha256:b850165497408547a6e86202b91b5cb4dc472d1f6a0f5405116560b14e9fb05e"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/16.html",
+          "collectedAt": "2026-11-12T03:57:29.098183Z",
+          "sourceHash": "sha256:bb7da0fd3c52877cc9a2eddc2b3f00595be5c99fd11e3d2e121a229afeeca5e0",
+          "contentHash": "sha256:10a524feca34ac40803ef2943cf711c07e91174c8685ed3e604a35356f96f30b"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "celebration": {
+        "name": "Santa Isabel da Hungria, religiosa",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 3,1-6.14-22",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, ouvi o Senhor que me dizia: 1 \"Escreve ao anjo da Igreja que está em Sardes: Assim fala aquele que tem os sete espíritos de Deus e as sete estrelas: - Conheço a tua conduta. Tens fama de estar vivo, mas estás morto. 2 Acorda! Reaviva o que te resta, e que estava para se apagar! Pois não acho suficiente aos olhos do meu Deus aquilo que estás fazendo. 3 Lembra-te daquilo que tens aprendido e ouvido. Observa-o! Converte-te! Se não estiveres vigilante, eu virei como um ladrão, sem que tu saibas em que hora te vou surpreender! 4 Todavia, aí em Sardes existem algumas pessoas que não sujaram a roupa. Estas vão andar comigo, vestidas de branco, pois merecem isso. 5 O vencedor vestirá a roupa branca, e não apagarei o seu nome do livro da vida, mas o apresentarei diante de meu Pai e de seus anjos. 6 Quem tem ouvidos, ouça o que o Espírito diz às Igrejas. 14 Escreve ao anjo da Igreja que está em Laodicéia: Assim fala o Amém, a testemunha fiel e verdadeira, o princípio da criação de Deus: 15 Conheço a tua conduta. nem és frio, nem quente. Oxalá fosses frio ou quente! 16 Mas, porque és morno, nem frio nem quente, estou para vomitar-te de minha boca. 17 Tu dizes: 'Sou rico e abastado e não careço de nada', em vez de reconhecer que tu és infeliz, miserável, pobre, cego e nu! 18 Dou-te um conselho: compra de mim ouro purificado no fogo, para ficares rico, e vestes brancas, para vestires e não aparecer a tua nudez vergonhosa; e compra também um colírio para curar os teus olhos, para que enxergues. 19 Eu repreendo e educo os que eu amo. Esforça-te, pois, e converte-te. 20 Eis que estou à porta, e bato; se alguém ouvir minha voz e abrir a porta, eu entrarei na sua casa e tomaremos a refeição, eu com ele e ele comigo. 21 Ao vencedor farei sentar-se comigo no meu trono, como também eu venci e estou sentado com meu Pai no seu trono. 22 Quem tem ouvidos, ouça o que o Espírito diz às Igrejas\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 14(15),1a e 2-3ab.3cd-4ab.5 (R. Ap 3,21)",
+            "title": "Salmo responsorial",
+            "response": "Ao vencedor, dar-lhe-ei o direito de sentar-se comigo no meu trono.",
+            "text": "R. Ao vencedor, dar-lhe-ei o direito de sentar-se comigo no meu trono. 1a \"Senhor, quem morará em vossa casa?\" † 2 É aquele que caminha sem pecado * e pratica a justiça fielmente; 3a que pensa a verdade no seu íntimo * b e não solta em calúnias sua língua. R. c Que em nada prejudica o seu irmão,* d nem cobre de insultos seu vizinho; 4a que não dá valor algum ao homem ímpio,* b mas honra os que respeitam o Senhor; R. 5 não empresta o seu dinheiro com usura, † nem se deixa subornar contra o inocente.* Jamais vacilará quem vive assim! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 19,1-10",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 1 Jesus tinha entrado em Jericó e estava atravessando a cidade. 2 Havia ali um homem chamado Zaqueu, que era chefe dos cobradores de impostos e muito rico. 3 Zaqueu procurava ver quem era Jesus, mas não conseguia, por causa da multidão, pois era muito baixo. 4 Então ele correu à frente e subiu numa figueira para ver Jesus, que devia passar por ali. 5 Quando Jesus chegou ao lugar, olhou para cima e disse: \"Zaqueu, desce depressa! Hoje eu devo ficar na tua casa\". 6 Ele desceu depressa, e recebeu Jesus com alegria. 7 Ao ver isso, todos começaram a murmurar, dizendo: \"Ele foi hospedar-se na casa de um pecador!\" 8 Zaqueu ficou de pé, e disse ao Senhor: \"Senhor, eu dou a metade dos meus bens aos pobres, e se defraudei alguém, vou devolver quatro vezes mais\". 9 Jesus lhe disse: \"Hoje a salvação entrou nesta casa, porque também este homem é um filho de Abraão. 10 Com efeito, o Filho do Homem veio procurar e salvar o que estava perdido\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-17",
+          "collectedAt": "2026-11-12T03:57:29.379670Z",
+          "sourceHash": "sha256:2f8aa5612f0092c218c855e640ff4a19e0fb1073972d25387851f34217a787aa",
+          "contentHash": "sha256:ee47f97fbf3bb1ee96f19604b9e9ddd0ba396eda90541a23ff2e7a45c164d6ba"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/17.html",
+          "collectedAt": "2026-11-12T03:57:29.379758Z",
+          "sourceHash": "sha256:8e942c9104ed26fcdeeff7eb4f582e15db9a22db185589cf1b8fbc94e85b60c7",
+          "contentHash": "sha256:3cae6cf2898171e7b229c084dd500da4cdc1ead6ca3683411c87f80f30d29e4b"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "celebration": {
+        "name": "33ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 4,1-11",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 1 vi uma porta aberta no céu, e a voz que antes eu tinha ouvido falar-me como trombeta, disse: \"Sobe até aqui, para que eu te mostre as coisas que devem acontecer depois destas\". 2 Imediatamente, o Espírito tomou conta de mim. Havia no céu um trono e, no trono, alguém sentado. 3 Aquele que estava sentado parecia uma pedra de jaspe e cornalina; um arco-íris envolvia o trono com reflexos de esmeralda. 4 Ao redor do trono havia outros vinte e quatro tronos; neles estavam sentados vinte e quatro anciãos, todos eles vestidos de branco e com coroas de ouro nas cabeças. 5 Do trono saíam relâmpagos, vozes e trovões. Diante do trono estavam acesas sete lâmpadas de fogo, que são os sete espíritos de Deus. 6 Na frente do trono havia como que um mar de vidro cristalino. No meio, em redor do trono, estavam quatro Seres vivos, cheios de olhos pela frente e por detrás. 7 O primeiro Ser vivo parecia um leão; o segundo parecia um touro; o terceiro tinha rosto de homem; o quarto parecia uma águia em pleno voo. 8 Cada um dos quatro Seres vivos tinha seis asas, cobertas de olhos ao redor e por dentro. Dia e noite, sem parar, eles proclamavam: \"Santo! Santo! Santo! Senhor Deus Todo-poderoso! Aquele que é, que era e que vem!\" 9 Os seres vivos davam glória, honra e ação de graças ao que estava no trono e que vive para sempre. 10 E cada vez que os Seres vivos faziam isto, os vinte e quatro anciãos se prostravam diante daquele que estava sentado no trono, para adorar o que vive para sempre. Colocavam suas coroas diante do trono de Deus, e diziam: 11 \"Senhor, nosso Deus, tu és digno de receber a glória, a honra e o poder, porque tu criaste todas as coisas. Pela tua vontade é que elas existem e foram criadas\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 150,1-2.3-4.5-6 (R. Ap 4,8b)",
+            "title": "Salmo responsorial",
+            "response": "Santo, Santo, Santo Senhor Deus onipotente!",
+            "text": "R. Santo, Santo, Santo Senhor Deus onipotente! 1 Louvai o Senhor Deus no santuário, * louvai-o no alto céu de seu poder! 2 Louvai-o por seus feitos grandiosos, * louvai-o em sua grandeza majestosa! R. 3 Louvai-o com o toque da trombeta, * louvai-o com a harpa e com a cítara! 4 Louvai-o com a dança e o tambor, * louvai-o com as cordas e as flautas! R. 5 Louvai-o com os címbalos sonoros, * louvai-o com os címbalos de júbilo! 6 Louve a Deus tudo o que vive e que respira, * tudo cante os louvores do Senhor! R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 19,11-28",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 11 Jesus acrescentou uma parábola, porque estava perto de Jerusalém e eles pensavam que o Reino de Deus ia chegar logo. 12 Então Jesus disse: \"Um homem nobre partiu para um país distante, a fim de ser coroado rei e depois voltar. 13 Chamou então dez dos seus empregados, entregou cem moedas de prata a cada um, e disse: 'Procurai negociar até que eu volte'. 14 Seus concidadãos, porém, o odiavam, e enviaram uma embaixada atrás dele, dizendo: 'Nós não queremos que esse homem reine sobre nós'. 15 Mas o homem foi coroado rei e voltou. Mandou chamar os empregados, aos quais havia dado o dinheiro, a fim de saber quanto cada um havia lucrado. 16 O primeiro chegou e disse: 'Senhor, as cem moedas renderam dez vezes mais.' 17 O homem disse: 'Muito bem, servo bom. Como foste fiel em coisas pequenas, recebe o governo de dez cidades'. 18 O segundo chegou e disse: 'Senhor, as cem moedas renderam cinco vezes mais'. 19 O homem disse também a este: 'Recebe tu também o governo de cinco cidades'. 20 Chegou o outro empregado e disse: 'Senhor, aqui estão as tuas cem moedas que guardei num lenço, 21 pois eu tinha medo de ti, porque és um homem severo. Recebes o que não deste e colhes o que não semeaste'. 22 O homem disse: 'Servo mau, eu te julgo pela tua própria boca. Tu sabias que eu sou um homem severo, que recebo o que não dei e colho o que não semeei. 23 Então, porque tu não depositaste meu dinheiro no banco? Ao chegar, eu o retiraria com juros'. 24 Depois disse aos que estavam aí presentes: 'Tirai dele as cem moedas e dai-as àquele que tem mil'. 25 Os presentes disseram: 'Senhor, esse já tem mil moedas!' 26 Ele respondeu: 'Eu vos digo: a todo aquele que já possui, será dado mais ainda; mas àquele que nada tem, será tirado até mesmo o que tem. 27 E quanto a esses inimigos, que não queriam que eu reinasse sobre eles, trazei-os aqui e matai-os na minha frente' \". 28 Jesus caminhava à frente dos discípulos, subindo para Jerusalém. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-18",
+          "collectedAt": "2026-11-12T03:57:29.651988Z",
+          "sourceHash": "sha256:bf6fa7fd22ac2dea860db49c0acec87a6591547ff20882b4fc095013f4c79686",
+          "contentHash": "sha256:23d03e4a0006fa092ec1ff0d999888c04a3613a279e2ba2459a2be45c0869929"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/18.html",
+          "collectedAt": "2026-11-12T03:57:29.652079Z",
+          "sourceHash": "sha256:ab826101a842db134c038df9ff1d53b804ce6bfdb408c4d9d98808bd14c722be",
+          "contentHash": "sha256:10064bdd1611a738f744b766899e90fb4ac419fffdaa1c881365d436c09fa78f"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "celebration": {
+        "name": "Santos Roque González, Afonso Rodríguez e João de Castillo, presbíteros e mártires",
+        "type": "MEMORIAL",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 5,1-10",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 1 vi um livro na mão direita daquele que estava sentado no trono. Era um rolo escrito por dentro e por fora, e estava lacrado com sete selos. 2 Vi então um anjo forte, que proclamava em voz alta: \"Quem é digno de romper os selos e abrir o livro?\" 3 Ninguém no céu, nem na terra, nem debaixo da terra era digno de abrir o livro ou de ler o que nele estava escrito. 4 Eu chorava muito, porque ninguém foi considerado digno de abrir ou de ler o livro. 5 Um dos anciãos me consolou: \"Não chores! Eis que o Leão da tribo de Judá, o Rebento de Davi, saiu vencedor. Ele pode romper os selos e abrir o livro\". 6 De fato, vi um Cordeiro. Estava no centro do trono e dos quatro Seres vivos, no meio dos Anciãos. Estava de pé como que imolado. O Cordeiro tinha sete chifres e sete olhos, que são os sete Espíritos de Deus, enviados por toda a terra. 7 Então, o Cordeiro veio receber o livro da mão direita daquele que está sentado no trono. 8 Quando ele recebeu o livro, os quatro Seres vivos e os vinte e quatro Anciãos prostraram-se diante do Cordeiro. Todos tinham harpas e taças de ouro cheias de incenso, que são as orações dos santos. 9 E entoaram um cântico novo: \"Tu és digno de receber o livro e abrir seus selos, porque foste imolado, e com teu sangue adquiriste para Deus homens de toda a tribo, língua, povo e nação. 10 Deles fizeste para o nosso Deus um reino de sacerdotes. E eles reinarão sobre a terra.\" Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 149,1-2.3-4.5-6a e 9b (R. Ap 5,10)",
+            "title": "Salmo responsorial",
+            "response": "Fizestes de nós, para Deus, sacerdotes e povo de reis. Ou: Aleluia, Aleluia, Aleluia",
+            "text": "R. Fizestes de nós, para Deus, sacerdotes e povo de reis. Ou: Aleluia, Aleluia, Aleluia 1 Cantai ao Senhor Deus um canto novo, * e o seu louvor na assembleia dos fiéis! 2 Alegre-se Israel em Quem o fez, * e Sião se rejubile no seu Rei! R. 3 Com danças glorifiquem o seu nome, * toquem harpa e tambor em sua honra! 4 Porque, de fato, o Senhor ama seu povo * e coroa com vitória os seus humildes. R. 5 Exultem os fiéis por sua glória, * e cantando se levantem de seus leitos, 6a com louvores do Senhor em sua boca * 9b Eis a glória para todos os seus santos. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 19,41-44",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 41 quando Jesus se aproximou de Jerusalém e viu a cidade, começou a chorar. E disse: 42 \"Se tu também compreendesses hoje o que te pode trazer a paz! Agora, porém, isso está escondido aos teus olhos! 43 Dias virão em que os inimigos farão trincheiras contra ti e te cercarão de todos os lados. 44 Eles esmagarão a ti e a teus filhos. E não deixarão em ti pedra sobre pedra. Porque tu não reconheceste o tempo em que foste visitada\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-19",
+          "collectedAt": "2026-11-12T03:57:29.924474Z",
+          "sourceHash": "sha256:cf6fc25dd309d2cc61de23e255f04b1fc1acf432f77d3b9ff50d775d9cc7704f",
+          "contentHash": "sha256:103a71e226a8d48c9afc50ae46daa0e2a49ef0700b0324bf2b2142a710ca9b8d"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/19.html",
+          "collectedAt": "2026-11-12T03:57:29.924553Z",
+          "sourceHash": "sha256:b7036f12648b6ee303ee59adc0ec48063f848030c4e29f5aca9e07b0ebb45790",
+          "contentHash": "sha256:c35896a0cf20c7c4d93f9f1960b49745379721c16add8ea150542d361bcc7673"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "celebration": {
+        "name": "33ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "GREEN"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 10,8-11",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "8 Aquela mesma voz do céu, que eu, João, já tinha ouvido, tornou a falar comigo: \"Vai. Pega o livrinho aberto da mão do anjo que está de pé sobre o mar e a terra\". 9 Eu fui até ao anjo e pedi que me entregasse o livrinho. Ele me falou: \"Pega e come. Será amargo no estômago, mas na tua boca, será doce como mel\". 10 Peguei da mão do anjo o livrinho e comi-o. Na boca era doce como mel, mas quando o engoli, meu estômago tornou-se amargo. 11 Então ele me disse: \"Deves profetizar ainda contra outros povos e nações, línguas e reis\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 118(119),14.24.72.103.111.131 (R. 103a)",
+            "title": "Salmo responsorial",
+            "response": "Como é doce ao paladar vossa palavra, ó Senhor!",
+            "text": "R. Como é doce ao paladar vossa palavra, ó Senhor! 14 Seguindo vossa lei me rejubilo * muito mais do que em todas as riquezas. R. 24 Minha alegria é a vossa Aliança, * meus conselheiros são os vossos mandamentos. R. 72 A lei de vossa boca, para mim, * vale mais do que milhões em ouro e prata. R. 103 Como é doce ao paladar vossa palavra, * muito mais doce do que o mel na minha boca! R. 111 Vossa palavra é minha herança para sempre, * porque ela é que me alegra o coração! R. 131 Abro a boca e aspiro largamente, * pois estou ávido de vossos mandamentos. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 19,45-48",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 45 Jesus entrou no Templo e começou a expulsar os vendedores. 46 E disse: \"Está escrito: 'Minha casa será casa de oração'. No entanto, vós fizestes dela um antro de ladrões\". 47 Jesus ensinava todos os dias no Templo. Os sumos sacerdotes, os mestres da Lei e os notáveis do povo procuravam modo de matá-lo. 48 Mas não sabiam o que fazer, porque o povo todo ficava fascinado quando ouvia Jesus falar. Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-20",
+          "collectedAt": "2026-11-12T03:57:30.166650Z",
+          "sourceHash": "sha256:7f191feded67cab3629b28c1ae62a33bf70fa6842466cd809c788ebd5b03b856",
+          "contentHash": "sha256:4d8ae3432c2848ae094f56f46332857db0e861dccb3fc4fce38e334bc1b5dee0"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/20.html",
+          "collectedAt": "2026-11-12T03:57:30.166732Z",
+          "sourceHash": "sha256:4f7837c77d34cc408a38e9b080e25effba78e2bf4f1d2295a4373b7fda279307",
+          "contentHash": "sha256:9dba4b70cf7a57c4ca252a80b6b9c6669c3b26b4d451e69b4dd2334b244585a8"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "celebration": {
+        "name": "Apresentação da Bem-aventurada Virgem Maria",
+        "type": "MEMORIAL",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 33
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Zc 2,14-17",
+            "title": "Leitura da Profecia de Zacarias",
+            "text": "14 \"Rejubila, alegra-te, cidade de Sião, eis que venho para habitar no meio de ti, diz o Senhor. 15 Muitas nações se aproximarão do Senhor, naquele dia, e serão o seu povo. Habitarei no meio de ti, e saberás que o Senhor dos exércitos me enviou a ti. 16 O Senhor entrará em posse de Judá, como sua porção na terra santa, e escolherá de novo Jerusalém. 17 Emudeça todo mortal diante do Senhor, ele acaba de levantar-se de sua santa habitação\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. cf. 54b)",
+            "title": "Salmo responsorial",
+            "response": "O Poderoso fez por mim maravilhas, e Santo é o seu nome. Ou: Bendita sejais, ó Virgem Maria; trouxestes no ventre a Palavra eterna!",
+            "text": "R. O Poderoso fez por mim maravilhas, e Santo é o seu nome. Ou: Bendita sejais, ó Virgem Maria; trouxestes no ventre a Palavra eterna! 46 A minh'alma engrandece ao Senhor, * 47 e se alegrou o meu espírito em Deus, meu Salvador, R. 48 pois, ele viu a pequenez de sua serva, * eis que agora as gerações hão de chamar-me de bendita. 49 O Poderoso fez por mim maravilhas * e Santo é o seu nome! R. 50 Seu amor, de geração em geração, * chega a todos que o respeitam. 51 Demonstrou o poder de seu braço, * dispersou os orgulhosos. R. 52 Derrubou os poderosos de seus tronos * e os humildes exaltou. 53 De bens saciou os famintos * e despediu, sem nada, os ricos. R. 54 Acolheu Israel, seu servidor, * fiel ao seu amor, 55 como havia prometido aos nossos pais, * em favor de Abraão e de seus filhos, para sempre. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 12,46-50",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, 46 enquanto Jesus estava falando às multidões, sua mãe e seus irmãos ficaram do lado de fora, procurando falar com ele. 47 Alguém disse a Jesus: \"Olha! Tua mãe e teus irmãos estão aí fora, e querem falar contigo\". 48 Jesus perguntou àquele que tinha falado: \"Quem é minha mãe, e quem são meus irmãos?\" 49 E, estendendo a mão para os discípulos, Jesus disse: \"Eis minha mãe e meus irmãos. 50 Pois todo aquele que faz a vontade do meu Pai, que está nos céus, esse é meu irmão, minha irmã e minha mãe\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-21",
+          "collectedAt": "2026-11-12T03:57:30.437672Z",
+          "sourceHash": "sha256:4feb7f4c8d484b2e3e2d5f5b846bc83fbc147eadc03edb956d894a8db1998553",
+          "contentHash": "sha256:69efa97148a656d0f9fd9b62b87ebc9fcc72ab0635f5214cf722a75076d20923"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/21.html",
+          "collectedAt": "2026-11-12T03:57:30.437747Z",
+          "sourceHash": "sha256:0d5a4a5121139619c63e5adf35fb69dfce624a107559b63332f66812789a3635",
+          "contentHash": "sha256:c634b749e73d0e876fa01e6aaf4dad1721b2ca7802f6d91cedc73fe7258554d5"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "celebration": {
+        "name": "Nosso Senhor Jesus Cristo, Rei do Universo",
+        "type": "SOLEMNITY",
+        "liturgicalColor": "WHITE"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "liturgicalYear": "A"
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ez 34,11-12.15-17",
+            "title": "Leitura da Profecia de Ezequiel",
+            "text": "11 Assim diz o Senhor Deus: \"Vede! Eu mesmo vou procurar minhas ovelhas e tomar conta delas. 12 Como o pastor toma conta do rebanho, de dia, quando se encontra no meio das ovelhas dispersas, assim vou cuidar de minhas ovelhas e vou resgatá-las de todos os lugares em que foram dispersadas num dia de nuvens e escuridão. 15 Eu mesmo vou apascentar as minhas ovelhas e fazê-las repousar — oráculo do Senhor Deus —. 16 Vou procurar a ovelha perdida, reconduzir a extraviada, enfaixar a da perna quebrada, fortalecer a doente, e vigiar a ovelha gorda e forte. Vou apascentá-las conforme o direito. 17 Quanto a vós, minhas ovelhas, — assim diz o Senhor Deus — eu farei justiça entre uma ovelha e outra, entre carneiros e bodes\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 22(23),1-2a.2b-3.5-6 (R. 1)",
+            "title": "Salmo responsorial",
+            "response": "O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+            "text": "R. O Senhor é o pastor que me conduz; não me falta coisa alguma. 2 Pelos prados e campinas verdejantes * ele me leva a descansar. Para as águas repousantes me encaminha, * 3 e restaura as minhas forças. R. 5 Preparais à minha frente uma mesa, * bem à vista do inimigo, e com óleo vós ungis minha cabeça; * o meu cálice transborda. R. 6 Felicidade e todo bem hão de seguir-me * por toda a minha vida; e, na casa do Senhor, habitarei * pelos tempos infinitos. R."
+          },
+          {
+            "type": "SECOND_READING",
+            "reference": "1Cor 15,20-26.28",
+            "title": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+            "text": "Irmãos: 20 Na realidade, Cristo ressuscitou dos mortos como primícias dos que morreram. 21 Com efeito, por um homem veio a morte, e é também por um homem que vem a ressurreição dos mortos. 22 Como em Adão todos morrem, assim também em Cristo todos reviverão. 23 Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. 24 A seguir, será o fim, quando ele entregar a realeza a Deus-Pai, depois de destruir todo principado e todo poder e força. 25 Pois é preciso que ele reine, até que todos os seus inimigos estejam debaixo de seus pés. 26 O último inimigo a ser destruído é a morte. 28 E, quando todas as coisas estiverem submetidas a ele, então o próprio Filho se submeterá àquele que lhe submeteu todas as coisas, para que Deus seja tudo em todos. Palavra do Senhor."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Mt 25,31-46",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "text": "Naquele tempo, disse Jesus a seus discípulos: 31 \"Quando o Filho do Homem vier em sua glória, acompanhado de todos os anjos, então se assentará em seu trono glorioso. 32 Todos os povos da terra serão reunidos diante dele, e ele separará uns dos outros, assim como o pastor separa as ovelhas dos cabritos. 33 E colocará as ovelhas à sua direita e os cabritos à sua esquerda. 34 Então o Rei dirá aos que estiverem à sua direita: 'Vinde, benditos de meu Pai! Recebei como herança o Reino que meu Pai vos preparou desde a criação do mundo! 35 Pois eu estava com fome e me destes de comer; eu estava com sede e me destes de beber; eu era estrangeiro e me recebestes em casa; 36 eu estava nu e me vestistes; eu estava doente e cuidastes de mim; eu estava na prisão e fostes me visitar'. 37 Então os justos lhe perguntarão: 'Senhor, quando foi que te vimos com fome e te demos de comer? com sede e te demos de beber? 38 Quando foi que te vimos como estrangeiro e te recebemos em casa, e sem roupa e te vestimos? 39 Quando foi que te vimos doente ou preso, e fomos te visitar?' 40 Então o Rei lhes responderá: 'Em verdade eu vos digo, que todas as vezes que fizestes isso a um dos menores de meus irmãos, foi a mim que o fizestes!' 41 Depois o Rei dirá aos que estiverem à sua esquerda: 'Afastai-vos de mim, malditos! Ide para o fogo eterno, preparado para o diabo e para os seus anjos. 42 Pois eu estava com fome e não me destes de comer; eu estava com sede e não me destes de beber; 43 eu era estrangeiro e não me recebestes em casa; eu estava nu e não me vestistes; eu estava doente e na prisão e não fostes me visitar'. 44 E responderão também eles: 'Senhor, quando foi que te vimos com fome, ou com sede, como estrangeiro, ou nu, doente ou preso, e não te servimos?' 45 Então o Rei lhes responderá: 'Em verdade eu vos digo, todas as vezes que não fizestes isso a um desses pequeninos, foi a mim que não o fizestes!' 46 Portanto, estes irão para o castigo eterno, enquanto os justos irão para a vida eterna\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-22",
+          "collectedAt": "2026-11-12T03:57:30.734454Z",
+          "sourceHash": "sha256:4f06271da3d61f20f92a69c71f909ff9dc70f764092a45297abd65323cbd6d8a",
+          "contentHash": "sha256:772e512cf0992a525c20ccac8e6053595b8497c0ba47b608d2f9f0c4d8dae4ef"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/22.html",
+          "collectedAt": "2026-11-12T03:57:30.734542Z",
+          "sourceHash": "sha256:9d783be6d0930e838cc22cb630fc092c80964005fc8d68fba858fa87d8e16e40",
+          "contentHash": "sha256:b153c28b5fa7493124cb82ddb2a39f278bc2b18d74a6ca103485f181d8d8fb03"
+        }
+      ],
+      "validation": {
+        "status": "REVIEW_REQUIRED",
+        "sourcesCompared": 2,
+        "warnings": [
+          "SECOND_READING_MISSING_IN_VATICAN_NEWS"
+        ]
+      },
+      "note": "Hoje, omite-se a Memória de Santa Cecília, virgem e mártir"
+    },
+    {
+      "date": "2026-11-23",
+      "celebration": {
+        "name": "34ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 34
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 14,1-3.4b-5",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 1 tive esta visão: o Cordeiro estava de pé sobre o monte Sião. Com ele, os cento e quarenta e quatro mil que tinham a fronte marcada com o nome dele e o nome do seu Pai. 2 Ouvi uma voz que vinha do céu; parecia o barulho de águas torrenciais e o estrondo de um forte trovão. O ruído que ouvi era como o som de músicos tocando harpa. 3 Estavam diante do trono, diante dos quatro Seres vivos e dos Anciãos, e cantavam um cântico novo. Era um cântico que ninguém podia aprender; só os cento e quarenta e quatro mil marcados, que foram resgatados da terra. 4b Eles seguem o Cordeiro aonde quer que vá. Foram resgatados do meio dos homens, como primeira oferta a Deus a ao Cordeiro. 5 Na sua boca nunca foi encontrada mentira. São íntegros! Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 23(24),1-2.3-4ab.5-6 (R. cf. 6)",
+            "title": "Salmo responsorial",
+            "response": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+            "text": "R. É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel. 1 Ao Senhor pertence a terra e o que ela encerra, * o mundo inteiro com os seres que o povoam; 2 porque ele a tornou firme sobre os mares, * e sobre as águas a mantém inabalável. R. 3 \"Quem subirá até o monte do Senhor, * quem ficará em sua santa habitação?\" 4a \"Quem tem mãos puras e inocente coração, * b quem não dirige sua mente para o crime. R. 5 Sobre este desce a bênção do Senhor * e a recompensa de seu Deus e Salvador\". 6 \"É assim a geração dos que o procuram, * e do Deus de Israel buscam a face\". R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 21,1-4",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 1 Jesus ergueu os olhos e viu pessoas ricas depositando ofertas no tesouro do Templo. 2 Viu também uma pobre viúva que depositou duas pequenas moedas. 3 Diante disto, ele disse: \"Em verdade vos digo que essa pobre viúva ofertou mais do que todos. 4 Pois todos eles depositaram, como oferta feita a Deus, aquilo que lhes sobrava. Mas a viúva, na sua pobreza, ofertou tudo quanto tinha para viver\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-23",
+          "collectedAt": "2026-11-12T03:57:31.024474Z",
+          "sourceHash": "sha256:0c169c8fa2130f8eea132c6e83a83531d2e7c6e5e005b555ad67563cb532dfe7",
+          "contentHash": "sha256:94f702bc97deeba7b4dd04b65dd8c59d525002768364917e80d172aeded21402"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/23.html",
+          "collectedAt": "2026-11-12T03:57:31.024553Z",
+          "sourceHash": "sha256:a74d2d80a93c2404bff7d5e8b2532d32bc0a19bf3b9f78257f41aef87387e49f",
+          "contentHash": "sha256:4d5f7fc0e902526ca4f0a9ac3922844280d615e506d4e5ae572f8bca8d027efb"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "celebration": {
+        "name": "Santo André Dung-Lac, presbítero, e companheiros mártires",
+        "type": "MEMORIAL",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 34
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 14,14-19",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 14 na minha visão, vi uma nuvem branca e sentado na nuvem alguém que parecia um \"filho de homem\". Tinha na cabeça uma coroa de ouro e, nas mãos, uma foice afiada. 15 Saiu do Templo um outro anjo, gritando em alta voz para aquele que estava sentado na nuvem: \"Lança tua foice, e ceifa. Chegou a hora da colheita. A seara da terra está madura!\" 16 E aquele que estava sentado na nuvem lançou a foice, e a terra foi ceifada. 17 Então saiu do templo que está no céu mais um anjo. Também ele tinha nas mãos uma foice afiada. 18 E saiu, de junto do altar, outro anjo ainda, aquele que tem o poder sobre o fogo. Ele gritou em alta voz para aquele que segurava a foice afiada: \"Lança a foice e colhe os cachos da videira da terra, porque as uvas já estão maduras\". 19 E o anjo lançou a foice afiada na terra, e colheu as uvas da videira da terra. Depois, despejou as uvas no grande lagar do furor de Deus. Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 95(96),10.11-12.13 (R. 13b)",
+            "title": "Salmo responsorial",
+            "response": "O Senhor vem julgar nossa terra.",
+            "text": "R. O Senhor vem julgar nossa terra. 10 Publicai entre as nações: \"Reina o Senhor!\" † Ele firmou o universo inabalável, * e os povos ele julga com justiça. R. 11 O céu se rejubile e exulte a terra, * aplauda o mar com o que vive em suas águas; 12 os campos com seus frutos rejubilem * e exultem as florestas e as matas R. 13 na presença do Senhor, pois ele vem, * porque vem para julgar a terra inteira. Governará o mundo todo com justiça, * e os povos julgará com lealdade. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 21,5-11",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, 5 algumas pessoas comentavam a respeito do Templo que era enfeitado com belas pedras e com ofertas votivas. Jesus disse: 6 \"Vós admirais estas coisas? Dias virão em que não ficará pedra sobre pedra. Tudo será destruído\". 7 Mas eles perguntaram: \"Mestre, quando acontecerá isto? E qual vai ser o sinal de que estas coisas estão para acontecer?\" 8 Jesus respondeu: \"Cuidado para não serdes enganados, porque muitos virão em meu nome, dizendo: 'Sou eu!' E ainda: 'O tempo está próximo'. Não sigais essa gente! 9 Quando ouvirdes falar de guerras e revoluções, não fiqueis apavorados. É preciso que estas coisas aconteçam primeiro, mas não será logo o fim\". 10 E Jesus continuou: \"Um povo se levantará contra outro povo, um país atacará outro país. 11 Haverá grandes terremotos, fomes e pestes em muitos lugares; acontecerão coisas pavorosas e grandes sinais serão vistos no céu\". Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-24",
+          "collectedAt": "2026-11-12T03:57:31.617273Z",
+          "sourceHash": "sha256:77dba17511a51f913171590cf3d1ad00cf3e5bea4565c14d9e160745fc33f2a4",
+          "contentHash": "sha256:ac8a7b834ec4b8419033224704842ed65b3ad8bcca2c597ba04b1b942fd98350"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/24.html",
+          "collectedAt": "2026-11-12T03:57:31.617396Z",
+          "sourceHash": "sha256:72e87f4b29b4781d27f654761345a1c113a1b6299d3860dbd19f627e1340ce7e",
+          "contentHash": "sha256:4ba302e79b57a3e5abe0f43e97e0ab310af5a6147f6c2de70d80555dd774af69"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "celebration": {
+        "name": "34ª Semana do Tempo Comum",
+        "type": "WEEKDAY",
+        "liturgicalColor": "RED"
+      },
+      "liturgicalSeason": {
+        "name": "Tempo Comum",
+        "week": 34
+      },
+      "parts": {
+        "readings": [
+          {
+            "type": "FIRST_READING",
+            "reference": "Ap 15,1-4",
+            "title": "Leitura do Livro do Apocalipse de São João",
+            "text": "Eu, João, 1 vi no céu outro sinal, grande e admirável: sete anjos, com as sete últimas pragas. Com elas o furor de Deus ia-se consumar. 2 Vi também como que um mar de vidro misturado com fogo. Sobre este mar estavam, de pé, todos aqueles que saíram vitoriosos do confronto com a besta, com a imagem dela e com o número do nome da besta. Seguravam as harpas de Deus. 3 Entoavam o cântico de Moisés, o servo de Deus, e o cântico do Cordeiro, dizendo: \"Grandes e admiráveis são as tuas obras, Senhor Deus, Todo-poderoso! Justos e verdadeiros são os teus caminhos, ó Rei das nações! 4 Quem não temeria, Senhor, e não glorificaria o teu nome? Só tu és santo! Todas as nações virão prostrar-se diante de Ti, porque tuas justas decisões se tornaram manifestas\". Palavra do Senhor."
+          },
+          {
+            "type": "PSALM",
+            "reference": "Sl 97(98),1.2-3ab.7-8.9 (R. Ap 15,3b)",
+            "title": "Salmo responsorial",
+            "response": "Como são grandes e admiráveis vossas obras, ó Senhor e nosso Deus onipotente!",
+            "text": "R. Como são grandes e admiráveis vossas obras, ó Senhor e nosso Deus onipotente! 1 Cantai ao Senhor Deus um canto novo, * porque ele fez prodígios! Sua mão e o seu braço forte e santo * alcançaram-lhe a vitória. R . 2 O Senhor fez conhecer a salvação, * e às nações, sua justiça; 3a recordou o seu amor sempre fiel * b pela casa de Israel R. 7 Aplauda o mar com todo ser que nele vive, * o mundo inteiro e toda gente! 8 As montanhas e os rios batam palmas * e exultem de alegria. R. 9 na presença do Senhor, pois ele vem, * vem julgar a terra inteira. Julgará o universo com justiça * e as nações com equidade. R."
+          },
+          {
+            "type": "GOSPEL",
+            "reference": "Lc 21,12-19",
+            "title": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "text": "Naquele tempo, disse Jesus aos seus discípulos: 12 \"Antes que estas coisas aconteçam, sereis presos e perseguidos; sereis entregues às sinagogas e postos na prisão; sereis levados diante de reis e governadores por causa do meu nome. 13 Esta será a ocasião em que testemunhareis a vossa fé. 14 Fazei o firme propósito de não planejar com antecedência a própria defesa; 15 porque eu vos darei palavras tão acertadas, que nenhum dos inimigos vos poderá resistir ou rebater. 16 Sereis entregues até mesmo pelos próprios pais, irmãos, parentes e amigos. E eles matarão alguns de vós. 17 Todos vos odiarão por causa do meu nome. 18 Mas vós não perdereis um só fio de cabelo da vossa cabeça. 19 É permanecendo firmes que ireis ganhar a vida!\" Palavra da Salvação."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBB",
+          "role": "PRIMARY",
+          "url": "https://api-liturgia.edicoescnbb.com.br/contents/in/date/2026-11-25",
+          "collectedAt": "2026-11-12T03:57:31.888963Z",
+          "sourceHash": "sha256:046d72a1a839bd36c07b6412e2ba120abd25caddc93b0432e2e1d31f1c010ae2",
+          "contentHash": "sha256:c50fe85e4cb883454cc0e8795866588d6fd97df192d0d206146ce410be28a166"
+        },
+        {
+          "name": "VATICAN_NEWS",
+          "role": "VALIDATION",
+          "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/11/25.html",
+          "collectedAt": "2026-11-12T03:57:31.889066Z",
+          "sourceHash": "sha256:d24831f4e87c5a7fc7b88176a32f9043cfe73681766250f8341e06ab24382ba7",
+          "contentHash": "sha256:5570a016dca983e11dca279c493c9661473bd22dcaf45f09f78ff2bab9ff9d4f"
+        }
+      ],
+      "validation": {
+        "status": "VALID",
+        "sourcesCompared": 2,
+        "warnings": []
+      }
+    }
+  ]
+}
